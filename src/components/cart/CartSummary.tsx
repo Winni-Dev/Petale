@@ -131,57 +131,57 @@
 // }
 
 // components/cart/CartSummary.tsx
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import { useCart } from '../../contexts/CartContext'
 import { useWhatsAppOrder } from '../../hooks/useWhatsAppOrder'
 import { Button } from '../UI/Button'
 import { CartItem as CartItemType } from '../../types'
 import toast from 'react-hot-toast'
-import { createOrder } from '../../services/supabase'
+import { createOrder, promoService } from '../../services/supabase'
 import { OrderFormModal } from './OrderFormModal'
+import type { PromoInfo } from './OrderFormModal'
 
 export const CartSummary: React.FC = () => {
   const { items, totalPrice, clearCart } = useCart()
   const { openWhatsAppOrder } = useWhatsAppOrder()
   const [isFormOpen, setIsFormOpen] = useState(false)
+  const [promoEnabled, setPromoEnabled] = useState(false)
+
+  useEffect(() => {
+    if (isFormOpen && items.length > 0) {
+      promoService.getSettings().then((s) => setPromoEnabled(s?.promo_enabled ?? false))
+    }
+  }, [isFormOpen, items.length])
 
   const handleOrderClick = () => {
     setIsFormOpen(true)
   }
 
-  const handleFormConfirm = async (formData: { name: string; phone: string; deliveryAddress: string }) => {
-    try {
-      // First, persist the order in Supabase so it appears in the admin dashboard
-      const payload = {
-        items: items.map(i => ({ productId: i.id, name: i.name, price: i.price, quantity: i.quantity })),
-        total: totalPrice,
-        whatsapp_number: formData.phone,
-        customer_name: formData.name,
-        delivery_address: formData.deliveryAddress
-      }
+  const handleFormConfirm = (
+    formData: { name: string; phone: string; deliveryAddress: string },
+    totalFinal: number,
+    promoInfo?: PromoInfo
+  ) => {
+    // 1. Ouvrir WhatsApp IMMÉDIATEMENT (pas d'await avant - évite le blocage popup)
+    openWhatsAppOrder(items, totalFinal, formData, promoInfo)
 
-      await createOrder(payload)
-      toast.success('✅ Commande enregistrée')
+    // 2. Fermer le modal
+    setIsFormOpen(false)
 
-      // Fermer le modal d'abord
-      setIsFormOpen(false)
-      
-      // Attendre que le modal soit complètement fermé avant d'ouvrir WhatsApp
-      setTimeout(() => {
-        openWhatsAppOrder(items, totalPrice, formData)
-      }, 400)
-      
-      // Optionally clear the cart after opening WhatsApp
-      // clearCart()
-    } catch (err: any) {
-      console.error('Erreur enregistrement commande:', err)
-      toast.error('Impossible d\'enregistrer la commande (la conversation WhatsApp sera néanmoins ouverte)')
-      
-      setIsFormOpen(false)
-      setTimeout(() => {
-        openWhatsAppOrder(items, totalPrice, formData)
-      }, 400)
+    // 3. Enregistrer la commande en arrière-plan
+    const payload = {
+      items: items.map(i => ({ productId: i.id, name: i.name, price: i.price, quantity: i.quantity })),
+      total: totalFinal,
+      whatsapp_number: formData.phone,
+      customer_name: formData.name,
+      delivery_address: formData.deliveryAddress
     }
+    createOrder(payload)
+      .then(() => toast.success('✅ Commande enregistrée'))
+      .catch((err: unknown) => {
+        console.error('Erreur enregistrement commande:', err)
+        toast.error('Impossible d\'enregistrer la commande')
+      })
   }
 
   if (items.length === 0) {
@@ -261,6 +261,7 @@ export const CartSummary: React.FC = () => {
         onConfirm={handleFormConfirm}
         items={items}
         totalPrice={totalPrice}
+        promoEnabled={promoEnabled}
       />
     </div>
   )

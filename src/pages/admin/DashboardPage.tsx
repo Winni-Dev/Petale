@@ -874,10 +874,12 @@ import {
   Search,
   RefreshCw,
   BarChart3,
-  CheckCircle
+  CheckCircle,
+  ToggleLeft,
+  ToggleRight
 } from 'lucide-react'
 import { Product } from '../../types'
-import { productsService, ordersService } from '../../services/supabase'
+import { productsService, ordersService, promoService } from '../../services/supabase'
 import { Button } from '../../components/UI/Button'
 import { Card, CardContent, CardHeader } from '../../components/UI/Card'
 import { AdminHeader } from '../../components/admin/AdminHeader'
@@ -900,6 +902,14 @@ const DashboardContent: React.FC = () => {
   const [isDeleting, setIsDeleting] = useState(false)
   const [selectedOrder, setSelectedOrder] = useState<any | null>(null)
 
+  // Promo
+  const [promoEnabled, setPromoEnabled] = useState(false)
+  const [promoCodes, setPromoCodes] = useState<any[]>([])
+  const [promoNewCode, setPromoNewCode] = useState('')
+  const [promoNewPercent, setPromoNewPercent] = useState(10)
+  const [isLoadingPromo, setIsLoadingPromo] = useState(false)
+  const [isSavingPromo, setIsSavingPromo] = useState(false)
+
   useEffect(() => {
     loadProducts()
   }, [])
@@ -909,6 +919,75 @@ const DashboardContent: React.FC = () => {
       loadOrders()
     }
   }, [activeTab])
+
+  useEffect(() => {
+    if (activeTab === 'promo') {
+      loadPromo()
+    }
+  }, [activeTab])
+
+  const loadPromo = async () => {
+    try {
+      setIsLoadingPromo(true)
+      const [settings, codes] = await Promise.all([
+        promoService.getSettings(),
+        promoService.getAllCodes()
+      ])
+      setPromoEnabled(settings?.promo_enabled ?? false)
+      setPromoCodes(codes)
+    } catch (err: any) {
+      toast.error('Erreur chargement promo: ' + (err?.message || String(err)))
+    } finally {
+      setIsLoadingPromo(false)
+    }
+  }
+
+  const handleTogglePromo = async () => {
+    try {
+      setIsSavingPromo(true)
+      await promoService.setPromoEnabled(!promoEnabled)
+      setPromoEnabled(!promoEnabled)
+      toast.success('Système promo ' + (!promoEnabled ? 'activé' : 'désactivé'))
+    } catch (err: any) {
+      toast.error('Erreur: ' + (err?.message || String(err)))
+    } finally {
+      setIsSavingPromo(false)
+    }
+  }
+
+  const handleCreatePromoCode = async (e: React.FormEvent) => {
+    e.preventDefault()
+    if (!promoNewCode.trim()) {
+      toast.error('Code requis')
+      return
+    }
+    if (promoNewPercent < 1 || promoNewPercent > 100) {
+      toast.error('Pourcentage entre 1 et 100')
+      return
+    }
+    try {
+      setIsSavingPromo(true)
+      await promoService.createCode(promoNewCode.trim(), promoNewPercent)
+      toast.success('Code promo créé')
+      setPromoNewCode('')
+      setPromoNewPercent(10)
+      loadPromo()
+    } catch (err: any) {
+      toast.error('Erreur: ' + (err?.message || String(err)))
+    } finally {
+      setIsSavingPromo(false)
+    }
+  }
+
+  const handleToggleCodeActive = async (id: string, isActive: boolean) => {
+    try {
+      await promoService.toggleCodeActive(id, !isActive)
+      toast.success('Code ' + (!isActive ? 'activé' : 'désactivé'))
+      loadPromo()
+    } catch (err: any) {
+      toast.error('Erreur: ' + (err?.message || String(err)))
+    }
+  }
 
   const loadOrders = async () => {
     try {
@@ -1124,7 +1203,7 @@ const DashboardContent: React.FC = () => {
 
         {/* Navigation */}
         <div className="flex space-x-1 mb-6 bg-white p-1 rounded-xl shadow-sm">
-          {['products', 'orders', 'settings'].map((tab) => (
+          {['products', 'orders', 'promo', 'settings'].map((tab) => (
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
@@ -1136,6 +1215,7 @@ const DashboardContent: React.FC = () => {
             >
               {tab === 'products' && 'Produits'}
               {tab === 'orders' && 'Commandes'}
+              {tab === 'promo' && 'Promo'}
               {tab === 'settings' && 'Paramètres'}
             </button>
           ))}
@@ -1417,6 +1497,113 @@ const DashboardContent: React.FC = () => {
         )}
 
         <OrderDetailsModal isOpen={!!selectedOrder} order={selectedOrder} onClose={() => setSelectedOrder(null)} />
+
+        {activeTab === 'promo' && (
+          <Card className="border border-gray-200 shadow-sm">
+            <CardHeader className="border-b border-gray-200">
+              <div>
+                <h2 className="text-xl font-bold text-gray-900">Codes promo</h2>
+                <p className="text-gray-600 mt-1">Activez le système et gérez vos codes</p>
+              </div>
+            </CardHeader>
+            <CardContent className="p-6 space-y-6">
+              {/* Toggle global */}
+              <div className="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                <div>
+                  <h3 className="font-medium text-gray-900">Système promo</h3>
+                  <p className="text-sm text-gray-500">Afficher le champ code promo dans le formulaire de commande</p>
+                </div>
+                <button
+                  onClick={handleTogglePromo}
+                  disabled={isSavingPromo}
+                  className="flex items-center gap-2"
+                >
+                  {promoEnabled ? (
+                    <ToggleRight className="h-10 w-10 text-green-600" />
+                  ) : (
+                    <ToggleLeft className="h-10 w-10 text-gray-400" />
+                  )}
+                  <span className="font-medium">{promoEnabled ? 'Activé' : 'Désactivé'}</span>
+                </button>
+              </div>
+
+              {/* Formulaire création */}
+              <form onSubmit={handleCreatePromoCode} className="flex flex-wrap gap-4 items-end">
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">Code</label>
+                  <input
+                    type="text"
+                    value={promoNewCode}
+                    onChange={(e) => setPromoNewCode(e.target.value.toUpperCase())}
+                    placeholder="PROMO10"
+                    className="w-40 px-3 py-2.5 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary"
+                  />
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">Pourcentage (%)</label>
+                  <input
+                    type="number"
+                    min={1}
+                    max={100}
+                    value={promoNewPercent}
+                    onChange={(e) => setPromoNewPercent(Number(e.target.value) || 0)}
+                    className="w-24 px-3 py-2.5 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary"
+                  />
+                </div>
+                <Button type="submit" variant="primary" disabled={isSavingPromo || !promoNewCode.trim()}>
+                  Enregistrer
+                </Button>
+              </form>
+
+              {/* Liste des codes */}
+              <div>
+                <h3 className="font-medium text-gray-900 mb-3">Codes existants</h3>
+                {isLoadingPromo ? (
+                  <div className="py-8 text-center text-gray-500">Chargement...</div>
+                ) : promoCodes.length === 0 ? (
+                  <p className="text-gray-500 py-4">Aucun code promo</p>
+                ) : (
+                  <div className="border border-gray-200 rounded-lg overflow-hidden">
+                    <table className="min-w-full divide-y divide-gray-200">
+                      <thead className="bg-gray-50">
+                        <tr>
+                          <th className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">Code</th>
+                          <th className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">%</th>
+                          <th className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">Statut</th>
+                          <th className="px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase">Actions</th>
+                        </tr>
+                      </thead>
+                      <tbody className="bg-white divide-y divide-gray-200">
+                        {promoCodes.map((pc: any) => (
+                          <tr key={pc.id} className="hover:bg-gray-50">
+                            <td className="px-4 py-3 font-mono font-medium">{pc.code}</td>
+                            <td className="px-4 py-3">{pc.discount_percent}%</td>
+                            <td className="px-4 py-3">
+                              <span className={`inline-flex px-2 py-1 rounded text-xs font-medium ${
+                                pc.is_active ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
+                              }`}>
+                                {pc.is_active ? 'Actif' : 'Inactif'}
+                              </span>
+                            </td>
+                            <td className="px-4 py-3">
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                onClick={() => handleToggleCodeActive(pc.id, pc.is_active)}
+                              >
+                                {pc.is_active ? 'Désactiver' : 'Activer'}
+                              </Button>
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
 
         {activeTab === 'settings' && (
           <Card className="border border-gray-200 shadow-sm">

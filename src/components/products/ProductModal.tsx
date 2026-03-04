@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, ChevronLeft, ChevronRight, ShoppingBag, Star, Package, Tag, MessageCircle } from 'lucide-react'
+import { X, ChevronLeft, ChevronRight, ShoppingBag, Star, Tag, MessageCircle } from 'lucide-react'
 import { Product } from '../../types'
 import { useCart } from '../../contexts/CartContext'
 import { useWhatsAppOrder } from '../../hooks/useWhatsAppOrder'
@@ -318,12 +318,8 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, isOpen, onC
 
                     {/* Prix */}
                     <div>
-                      <div className="text-4xl font-bold text-primary mb-2">
+                      <div className="text-4xl font-bold text-primary">
                         {product.price.toLocaleString()} FCFA
-                      </div>
-                      <div className="text-sm text-gray-500 flex items-center gap-2">
-                        <Package className="h-4 w-4" />
-                       commander maintenant
                       </div>
                     </div>
 

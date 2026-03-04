@@ -1230,6 +1230,74 @@ export const ordersService = {
   }
 }
 
+// Service Promo
+export const promoService = {
+  async getSettings() {
+    const { data, error } = await supabase
+      .from('promo_settings')
+      .select('*')
+      .eq('id', 1)
+      .single()
+    if (error) {
+      console.error('❌ Erreur promo_settings:', error)
+      return { id: 1, promo_enabled: false }
+    }
+    return data || { id: 1, promo_enabled: false }
+  },
+
+  async setPromoEnabled(enabled: boolean) {
+    const { data, error } = await supabase
+      .from('promo_settings')
+      .update({ promo_enabled: enabled })
+      .eq('id', 1)
+      .select()
+      .single()
+    if (error) throw error
+    return data
+  },
+
+  async getAllCodes() {
+    const { data, error } = await supabase
+      .from('promo_codes')
+      .select('*')
+      .order('created_at', { ascending: false })
+    if (error) throw error
+    return data || []
+  },
+
+  async validateCode(code: string) {
+    const { data, error } = await supabase
+      .from('promo_codes')
+      .select('*')
+      .eq('code', code.trim().toUpperCase())
+      .eq('is_active', true)
+      .maybeSingle()
+    if (error) throw error
+    return data
+  },
+
+  async createCode(code: string, discount_percent: number) {
+    const { data, error } = await supabase
+      .from('promo_codes')
+      .insert([{ code: code.trim().toUpperCase(), discount_percent }])
+      .select()
+      .single()
+    if (error) throw error
+    return data
+  },
+
+  async toggleCodeActive(id: string, is_active: boolean) {
+    const { data, error } = await supabase
+      .from('promo_codes')
+      .update({ is_active })
+      .eq('id', id)
+      .select()
+      .single()
+    if (error) throw error
+    return data
+  }
+}
+
 // Create order
 export async function createOrder(payload: { items: any; total?: number; whatsapp_number?: string; customer_name?: string; delivery_address?: string }) {
   try {

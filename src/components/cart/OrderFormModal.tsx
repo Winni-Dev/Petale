@@ -1,16 +1,24 @@
-import React, { useState } from 'react'
+import React, { useState, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, User, Phone, MapPin } from 'lucide-react'
+import { X, User, Phone, MapPin, Tag } from 'lucide-react'
 import { Input } from '../UI/Input'
 import { Button } from '../UI/Button'
 import { CartItem } from '../../types'
+import { promoService } from '../../services/supabase'
+import toast from 'react-hot-toast'
+
+export interface PromoInfo {
+  code: string
+  discount_percent: number
+}
 
 interface OrderFormModalProps {
   isOpen: boolean
   onClose: () => void
-  onConfirm: (data: { name: string; phone: string; deliveryAddress: string }) => void
+  onConfirm: (data: { name: string; phone: string; deliveryAddress: string }, totalFinal: number, promoInfo?: PromoInfo) => void
   items: CartItem[]
   totalPrice: number
+  promoEnabled?: boolean
 }
 
 export const OrderFormModal: React.FC<OrderFormModalProps> = ({
@@ -18,13 +26,16 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
   onClose,
   onConfirm,
   items,
-  totalPrice
+  totalPrice,
+  promoEnabled = false
 }) => {
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
     deliveryAddress: ''
   })
+  const formDataRef = useRef(formData)
+  formDataRef.current = formData
   const [errors, setErrors] = useState({
     name: '',
     phone: '',
@@ -32,42 +43,68 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
   })
   const [isSubmitting, setIsSubmitting] = useState(false)
 
-  const validateForm = () => {
-    const newErrors = {
-      name: '',
-      phone: '',
-      deliveryAddress: ''
-    }
+  const [promoCodeInput, setPromoCodeInput] = useState('')
+  const [appliedPromo, setAppliedPromo] = useState<PromoInfo | null>(null)
+  const [promoError, setPromoError] = useState('')
+  const [isApplyingPromo, setIsApplyingPromo] = useState(false)
 
-    if (!formData.name.trim()) {
-      newErrors.name = 'Le nom est requis'
-    }
+  const totalAfterDiscount = appliedPromo
+    ? Math.round(totalPrice - (totalPrice * appliedPromo.discount_percent / 100))
+    : totalPrice
 
-    if (!formData.phone.trim()) {
-      newErrors.phone = 'Le numéro de téléphone est requis'
-    } else if (!/^(\+225|0)?[0-9]{9,10}$/.test(formData.phone.replace(/\s/g, ''))) {
-      newErrors.phone = 'Veuillez entrer un numéro valide'
+  const handleApplyPromo = async () => {
+    if (!promoCodeInput.trim()) return
+    setIsApplyingPromo(true)
+    setPromoError('')
+    try {
+      const promo = await promoService.validateCode(promoCodeInput.trim())
+      if (promo) {
+        setAppliedPromo({ code: promo.code, discount_percent: promo.discount_percent })
+        toast.success(`Code ${promo.code} appliqué : -${promo.discount_percent}%`)
+      } else {
+        setAppliedPromo(null)
+        setPromoError('Code invalide')
+        toast.error('Code invalide')
+      }
+    } catch {
+      setAppliedPromo(null)
+      setPromoError('Code invalide')
+      toast.error('Code invalide')
+    } finally {
+      setIsApplyingPromo(false)
     }
-
-    if (!formData.deliveryAddress.trim()) {
-      newErrors.deliveryAddress = 'Le lieu de livraison est requis'
-    }
-
-    setErrors(newErrors)
-    return !newErrors.name && !newErrors.phone && !newErrors.deliveryAddress
   }
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    if (validateForm()) {
-      setIsSubmitting(true)
-      onConfirm(formData)
-      setIsSubmitting(false)
+    const data = formDataRef.current
+    const valid = Boolean(
+      data.name.trim() &&
+      data.phone.trim() &&
+      /^(\+225|0)?[0-9]{9,10}$/.test(data.phone.replace(/\s/g, '')) &&
+      data.deliveryAddress.trim()
+    )
+    if (!valid) {
+      setErrors({
+        name: !data.name.trim() ? 'Le nom est requis' : '',
+        phone: !data.phone.trim() ? 'Le numéro est requis' : !/^(\+225|0)?[0-9]{9,10}$/.test(data.phone.replace(/\s/g, '')) ? 'Numéro invalide' : '',
+        deliveryAddress: !data.deliveryAddress.trim() ? 'Le lieu de livraison est requis' : ''
+      })
+      return
     }
+    setErrors({ name: '', phone: '', deliveryAddress: '' })
+    const totalFinal = appliedPromo
+      ? Math.round(totalPrice - (totalPrice * appliedPromo.discount_percent / 100))
+      : totalPrice
+    setIsSubmitting(true)
+    onConfirm(data, totalFinal, appliedPromo ?? undefined)
+    setIsSubmitting(false)
   }
 
   const handleChange = (field: keyof typeof formData, value: string) => {
-    setFormData(prev => ({ ...prev, [field]: value }))
+    const next = { ...formDataRef.current, [field]: value }
+    formDataRef.current = next
+    setFormData(next)
     if (errors[field]) {
       setErrors(prev => ({ ...prev, [field]: '' }))
     }
@@ -116,9 +153,29 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
                       <span className="font-medium">{(item.price * item.quantity).toLocaleString()} FCFA</span>
                     </div>
                   ))}
-                  <div className="border-t pt-2 mt-2 flex justify-between font-bold text-primary">
-                    <span>Total</span>
-                    <span>{totalPrice.toLocaleString()} FCFA</span>
+                  <div className="border-t pt-2 mt-2 space-y-1">
+                    <div className="flex justify-between text-gray-600">
+                      <span>Total initial</span>
+                      <span>{totalPrice.toLocaleString()} FCFA</span>
+                    </div>
+                    {appliedPromo && (
+                      <>
+                        <div className="flex justify-between text-green-600">
+                          <span>Réduction ({appliedPromo.code})</span>
+                          <span>-{appliedPromo.discount_percent}%</span>
+                        </div>
+                        <div className="flex justify-between font-bold text-primary">
+                          <span>Total final</span>
+                          <span>{totalAfterDiscount.toLocaleString()} FCFA</span>
+                        </div>
+                      </>
+                    )}
+                    {!appliedPromo && (
+                      <div className="flex justify-between font-bold text-primary">
+                        <span>Total</span>
+                        <span>{totalPrice.toLocaleString()} FCFA</span>
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>
@@ -172,6 +229,44 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
                 )}
               </div>
 
+              {/* Code promo (si activé) */}
+              {promoEnabled && (
+                <div className="space-y-2">
+                  <label className="text-sm font-medium text-gray-700">Code promo</label>
+                  <div className="flex gap-2">
+                    <div className="relative flex-1">
+                      <div className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
+                        <Tag className="h-4 w-4" />
+                      </div>
+                      <input
+                        type="text"
+                        value={promoCodeInput}
+                        onChange={(e) => {
+                          setPromoCodeInput(e.target.value.toUpperCase())
+                          setPromoError('')
+                        }}
+                        placeholder="Entrez votre code"
+                        className={`w-full rounded-lg border px-3 py-2 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-primary ${
+                          promoError ? 'border-red-500' : 'border-gray-300'
+                        }`}
+                      />
+                    </div>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      onClick={handleApplyPromo}
+                      disabled={isApplyingPromo || !promoCodeInput.trim()}
+                    >
+                      Appliquer
+                    </Button>
+                  </div>
+                  {promoError && <p className="text-sm text-red-600">{promoError}</p>}
+                  {appliedPromo && (
+                    <p className="text-sm text-green-600">Code {appliedPromo.code} appliqué : -{appliedPromo.discount_percent}%</p>
+                  )}
+                </div>
+              )}
+
               {/* Buttons */}
               <div className="flex gap-3 pt-4">
                 <Button
@@ -188,6 +283,11 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
                   variant="primary"
                   className="flex-1"
                   isLoading={isSubmitting}
+                  disabled={
+                    !formData.name.trim() ||
+                    !formData.phone.trim() ||
+                    !formData.deliveryAddress.trim()
+                  }
                 >
                   Confirmer la commande
                 </Button>

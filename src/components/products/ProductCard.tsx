@@ -275,8 +275,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, viewMode = 'g
             <div className="text-base sm:text-2xl font-bold text-primary">
               {product.price.toLocaleString()} FCFA
             </div>
-            {/* Livraison incluse - visible sur mobile avec texte petit */}
-            <div className="text-[10px] sm:text-xs text-gray-500">commander maintenant</div>
           </div>
           
           <Button
