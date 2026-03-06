@@ -141,6 +141,9 @@ interface PromoInfo {
   discount_percent: number
 }
 
+/** Limite URL ~2000 caractères - on garde ~1800 pour le texte encodé */
+const MAX_ENCODED_LENGTH = 1800
+
 export const useWhatsAppOrder = () => {
   const formatOrderMessage = (
     items: CartItem[],
@@ -149,34 +152,35 @@ export const useWhatsAppOrder = () => {
     promoInfo?: PromoInfo
   ): string => {
     const totalInitial = items.reduce((sum, i) => sum + i.price * i.quantity, 0)
-    let message = '🌟 *NOUVELLE COMMANDE*\n\n'
 
+    // 1. TOUS LES CHAMPS DU FORMULAIRE - jamais de champ oublié
+    let message = '*NOUVELLE COMMANDE*\n\n'
     if (formData) {
       const name = String(formData.name ?? '').trim()
       const phone = String(formData.phone ?? '').trim()
-      const location = String(formData.deliveryAddress ?? '').trim()
-
-      message += `📝 Nom: ${name || '-'}\n`
-      message += `📱 Téléphone: ${phone || '-'}\n`
-      message += `📍 Lieu de livraison: ${location || '-'}\n\n`
+      const lieu = String(formData.deliveryAddress ?? '').trim()
+      message += '--- Informations client ---\n'
+      message += `Nom: ${name}\n`
+      message += `Telephone: ${phone}\n`
+      message += `Lieu de livraison: ${lieu}\n\n`
     }
 
-    message += '━━━━━━━━━━━━━━━━━━━━\n'
-
+    // 2. Détails de la commande
+    message += '--- Détails ---\n'
     items.forEach((item, index) => {
       const itemTotal = item.price * item.quantity
-      message += `${index + 1}. ${item.quantity}x ${item.name}\n`
-      message += `   💰 ${item.price.toLocaleString()} FCFA × ${item.quantity} = ${itemTotal.toLocaleString()} FCFA\n\n`
+      message += `${index + 1}. ${item.quantity}x ${item.name} - ${itemTotal.toLocaleString()} FCFA\n`
     })
 
-    message += '━━━━━━━━━━━━━━━━━━━━\n'
-    message += `💰 *Total initial: ${totalInitial.toLocaleString()} FCFA*\n`
+    // 3. Total et promo
+    message += '\n--- Total ---\n'
+    message += `Sous-total: ${totalInitial.toLocaleString()} FCFA\n`
     if (promoInfo) {
-      message += `🎟️ Réduction (${promoInfo.code}): -${promoInfo.discount_percent}%\n`
+      message += `Reduction (${promoInfo.code}): -${promoInfo.discount_percent}%\n`
     }
-    message += `✅ *TOTAL FINAL: ${totalFinal.toLocaleString()} FCFA*\n\n`
+    message += `*TOTAL FINAL: ${totalFinal.toLocaleString()} FCFA*\n\n`
     message += 'Merci pour votre commande elle sera traitée dans les plus brefs délais.\n'
-    message += '💳 le Paiement des soins et de la livraison se fera à la réception'
+    message += 'le Paiement des soins et de la livraison se fera à la réception'
 
     return message
   }
@@ -187,71 +191,43 @@ export const useWhatsAppOrder = () => {
     formData?: OrderFormData,
     promoInfo?: PromoInfo
   ): void => {
-    // 1. Générer le message
     const rawMessage = formatOrderMessage(items, totalFinal, formData, promoInfo)
-    
-    // 2. Normaliser le message en Unicode NFC (forme canonique composée)
-    //    Cela garantit que les émojis sont correctement représentés
-    const normalizedMessage = rawMessage.normalize('NFC')
-    
-    // 3. Encoder l'URI en préservant les caractères Unicode
-    //    On utilise encodeURIComponent puis on restaure certains caractères
-    //    pour assurer la compatibilité avec WhatsApp
-    let encodedText = encodeURIComponent(normalizedMessage)
-    
-    // 4. Ajustements pour WhatsApp (optionnel mais recommandé)
-    encodedText = encodedText
-      .replace(/%2A/g, '*')     // Préserver les astérisques pour le gras
-      .replace(/%0A/g, '%0A')    // Garder les sauts de ligne explicites
-      .replace(/%20/g, '%20')    // Garder les espaces
-      // Note: ne pas remplacer %20 par + car WhatsApp gère mieux %20
-    
+    const normalized = rawMessage.normalize('NFC')
+
+    // Encodage simple et fiable - pas de remplacement %2A qui peut casser l'URL
+    let encodedText = encodeURIComponent(normalized)
+
+    // Si l'URL dépasse la limite, version courte mais TOUS les champs du formulaire gardés
+    if (encodedText.length > MAX_ENCODED_LENGTH && formData) {
+      const name = String(formData.name ?? '').trim()
+      const phone = String(formData.phone ?? '').trim()
+      const lieu = String(formData.deliveryAddress ?? '').trim()
+      let shortMsg = '*NOUVELLE COMMANDE*\n\n'
+      shortMsg += '--- Informations client ---\n'
+      shortMsg += `Nom: ${name}\n`
+      shortMsg += `Telephone: ${phone}\n`
+      shortMsg += `Lieu de livraison: ${lieu}\n\n`
+      shortMsg += '--- Articles ---\n'
+      shortMsg += items.map((i, idx) => `${idx + 1}. ${i.quantity}x ${i.name}`).join('\n')
+      shortMsg += '\n\n--- Total ---\n'
+      if (promoInfo) {
+        shortMsg += `Reduction (${promoInfo.code}): -${promoInfo.discount_percent}%\n`
+      }
+      shortMsg += `*TOTAL FINAL: ${totalFinal.toLocaleString()} FCFA*\n\n`
+      shortMsg += 'Merci pour votre commande elle sera traitée dans les plus brefs délais.\n'
+      shortMsg += 'le Paiement des soins et de la livraison se fera à la réception'
+      encodedText = encodeURIComponent(shortMsg.normalize('NFC'))
+    }
+
     const phoneNumber = '2250701781701'
-    
-    // 5. Utiliser l'API WhatsApp send au lieu de wa.me
-    //    L'API /send gère mieux les caractères Unicode
-    const url = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodedText}`
-    
-    // 6. Ouvrir dans un nouvel onglet
-    window.open(url, '_blank', 'noopener,noreferrer')
-  }
-  
-  // Version alternative avec gestion améliorée pour les anciens navigateurs
-  const openWhatsAppOrderLegacy = (
-    items: CartItem[],
-    totalFinal: number,
-    formData?: OrderFormData,
-    promoInfo?: PromoInfo
-  ): void => {
-    const rawMessage = formatOrderMessage(items, totalFinal, formData, promoInfo)
-    
-    // Pour les navigateurs qui ne supportent pas bien normalize()
-    try {
-      const normalizedMessage = rawMessage.normalize ? rawMessage.normalize('NFC') : rawMessage
-      
-      // Double encodage pour garantir l'intégrité des caractères
-      const encodedText = encodeURIComponent(encodeURIComponent(normalizedMessage))
-      
-      const phoneNumber = '2250701781701'
-      const url = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodedText}`
-      
-      window.open(url, '_blank', 'noopener,noreferrer')
-    } catch (error) {
-      // Fallback en cas d'erreur d'encodage
-      console.error('Erreur lors de l\'encodage du message WhatsApp:', error)
-      
-      // Solution de repli sans émojis
-      const fallbackMessage = rawMessage.replace(/[^\x00-\x7F]/g, '') // Supprime les caractères non-ASCII
-      const encodedText = encodeURIComponent(fallbackMessage)
-      const phoneNumber = '2250701781701'
-      const url = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodedText}`
-      
-      window.open(url, '_blank', 'noopener,noreferrer')
+    const url = `https://wa.me/${phoneNumber}?text=${encodedText}`
+
+    // Ouverture directe - window.open peut être bloqué; fallback sur location pour garantir l'ouverture
+    const w = window.open(url, '_blank', 'noopener,noreferrer')
+    if (!w || w.closed) {
+      window.location.href = url
     }
   }
-
-  return { 
-    openWhatsAppOrder,
-    openWhatsAppOrderLegacy // Optionnel: à utiliser si des problèmes persistent
-  }
+  
+  return { openWhatsAppOrder }
 }

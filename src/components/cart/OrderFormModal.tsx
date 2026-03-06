@@ -78,12 +78,10 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     const data = formDataRef.current
-    const valid = Boolean(
-      data.name.trim() &&
-      data.phone.trim() &&
-      /^(\+225|0)?[0-9]{9,10}$/.test(data.phone.replace(/\s/g, '')) &&
-      data.deliveryAddress.trim()
-    )
+    const nameOk = Boolean(data.name?.trim())
+    const phoneOk = Boolean(data.phone?.trim()) && /^(\+225|0)?[0-9]{9,10}$/.test(data.phone.replace(/\s/g, ''))
+    const addressOk = Boolean(data.deliveryAddress?.trim())
+    const valid = nameOk && phoneOk && addressOk
     if (!valid) {
       setErrors({
         name: !data.name.trim() ? 'Le nom est requis' : '',
@@ -267,6 +265,7 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
                 </div>
               )}
 
+              <p className="text-xs text-gray-500 -mt-2">Tous les champs sont obligatoires. WhatsApp s'ouvrira directement avec votre message complet.</p>
               {/* Buttons */}
               <div className="flex gap-3 pt-4">
                 <Button
@@ -284,12 +283,13 @@ export const OrderFormModal: React.FC<OrderFormModalProps> = ({
                   className="flex-1"
                   isLoading={isSubmitting}
                   disabled={
-                    !formData.name.trim() ||
-                    !formData.phone.trim() ||
-                    !formData.deliveryAddress.trim()
+                    !formData.name?.trim() ||
+                    !formData.phone?.trim() ||
+                    !/^(\+225|0)?[0-9]{9,10}$/.test((formData.phone || '').replace(/\s/g, '')) ||
+                    !formData.deliveryAddress?.trim()
                   }
                 >
-                  Confirmer la commande
+                  Envoyer sur WhatsApp
                 </Button>
               </div>
             </form>
