@@ -850,8 +850,10 @@ console.log('🔗 Connexion à Supabase...')
 // Créer le client Supabase
 export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
   auth: {
-    persistSession: false,
-    autoRefreshToken: false,
+    // Needed so the admin Supabase Auth session remains available for RLS checks
+    // across navigation and refresh.
+    persistSession: true,
+    autoRefreshToken: true,
     detectSessionInUrl: false
   }
 })

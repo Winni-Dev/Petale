@@ -366,18 +366,9 @@
 // }
 
 
-// IMPORTANT: Ne pas importer depuis supabase.ts, créer un client séparé
-import { createClient } from '@supabase/supabase-js'
-
-// Créer un client dédié pour l'auth
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY
-
-if (!supabaseUrl || !supabaseAnonKey) {
-  throw new Error('Variables d\'environnement Supabase manquantes')
-}
-
-const supabase = createClient(supabaseUrl, supabaseAnonKey)
+// Admin Auth must reuse the same Supabase client used by your DB services
+// so that the JWT session is attached to subsequent `.from(...)` requests.
+import { supabase } from './supabase'
 
 // Clé de session dans localStorage
 const ADMIN_SESSION_KEY = 'petal_admin_session_v3'
@@ -400,63 +391,49 @@ export const adminAuthService = {
     try {
       console.log('🔐 Tentative de connexion admin:', email)
       
-      // Appeler la fonction PostgreSQL pour vérifier les identifiants
-      const { data, error } = await supabase.rpc('admin_login', {
-        p_email: email,
-        p_password: password
+      // Supabase Auth: valide email/password et crée une session JWT
+      const { data: signInData, error: signInError } = await supabase.auth.signInWithPassword({
+        email,
+        password
       })
 
-      console.log('📡 Réponse de admin_login:', data, error)
-
-      if (error) {
-        console.error('❌ Erreur RPC:', error)
+      if (signInError || !signInData?.session) {
+        console.error('❌ Erreur Auth signIn:', signInError)
         return {
           success: false,
-          message: 'Erreur technique: ' + error.message
+          message: signInError?.message || 'Identifiants incorrects'
         }
       }
 
-      if (!data || data.length === 0) {
+      // Vérification: l'utilisateur doit être un admin actif dans `admin_config`
+      const { data: adminRow, error: adminRowErr } = await supabase
+        .from('admin_config')
+        .select('id')
+        .limit(1)
+        .maybeSingle()
+
+      if (adminRowErr || !adminRow) {
+        await supabase.auth.signOut()
         return {
           success: false,
-          message: 'Aucune réponse du serveur'
+          message: 'Accès admin refusé'
         }
       }
 
-      // Supabase RPC may return a single object or an array of rows.
-      const result = Array.isArray(data) ? data[0] : data
-
-      if (!result) {
-        console.error('Login failed: unexpected RPC result shape', data)
-        return {
-          success: false,
-          message: 'Réponse inattendue du serveur'
-        }
-      }
-
-      if (!result.success) {
-        return {
-          success: false,
-          message: result.message || 'Identifiants incorrects'
-        }
-      }
-
-      // Créer la session
       const session: AdminSession = {
         email,
-        shopName: result.shop_name || 'Petal',
-        whatsappNumber: result.whatsapp_number || '+2250701781701',
+        shopName: 'Petal',
+        whatsappNumber: '+2250701781701',
         loggedInAt: new Date().toISOString(),
         isAuthenticated: true
       }
 
-      // Sauvegarder la session
       this.saveSession(session)
 
-      console.log('✅ Connexion réussie pour:', email)
+      console.log('✅ Connexion admin réussie pour:', email)
       return {
         success: true,
-        message: result.message,
+        message: 'Connexion réussie',
         session
       }
 
@@ -511,6 +488,8 @@ export const adminAuthService = {
 
   // Se déconnecter
   logout(): void {
+    // Sign out from Supabase Auth (JWT)
+    supabase.auth.signOut()
     localStorage.removeItem(ADMIN_SESSION_KEY)
     console.log('🚪 Déconnexion')
     window.location.href = '/admin/login'
