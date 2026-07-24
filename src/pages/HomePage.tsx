@@ -41,27 +41,27 @@
       
 // //       {/* Hero Section */}
 // //       <section className="relative pt-20 pb-32 overflow-hidden">
-// //         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+// //         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 // //           <motion.div
 // //             initial={{ opacity: 0, y: 20 }}
 // //             animate={{ opacity: 1, y: 0 }}
 // //             transition={{ duration: 0.8 }}
 // //             className="text-center"
 // //           >
-// //             <div className="inline-flex items-center justify-center w-20 h-20 bg-primary/10 rounded-full mb-6">
-// //               <Leaf className="h-10 w-10 text-primary" />
+// //             <div className="inline-flex items-center justify-center w-20 h-20 mb-6 rounded-full bg-primary/10">
+// //               <Leaf className="w-10 h-10 text-primary" />
 // //             </div>
             
-// //             <h1 className="text-5xl md:text-6xl font-bold text-secondary mb-6">
+// //             <h1 className="mb-6 text-5xl font-bold md:text-6xl text-secondary">
 // //               Bienvenue chez <span className="text-primary">Petal</span>
 // //             </h1>
             
-// //             <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-10">
+// //             <p className="max-w-3xl mx-auto mb-10 text-xl text-gray-600">
 // //               Découvrez notre collection de soins naturels et bio pour une peau 
 // //               rayonnante et un bien-être optimal. Commandez facilement via WhatsApp !
 // //             </p>
             
-// //             <div className="flex flex-col sm:flex-row gap-4 justify-center">
+// //             <div className="flex flex-col justify-center gap-4 sm:flex-row">
 // //               <Link to="/produits">
 // //                 <Button variant="primary" size="lg">
 // //                   Voir nos produits
@@ -84,17 +84,17 @@
 
 // //       {/* Categories Section */}
 // //       <section className="py-20 bg-gray-50">
-// //         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-// //           <div className="text-center mb-12">
-// //             <h2 className="text-3xl font-bold text-secondary mb-4">
+// //         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+// //           <div className="mb-12 text-center">
+// //             <h2 className="mb-4 text-3xl font-bold text-secondary">
 // //               Nos Gammes de Produits
 // //             </h2>
-// //             <p className="text-gray-600 max-w-2xl mx-auto">
+// //             <p className="max-w-2xl mx-auto text-gray-600">
 // //               Explorez nos différentes catégories de soins naturels adaptés à tous vos besoins
 // //             </p>
 // //           </div>
 
-// //           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+// //           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 // //             {categories.map((category, index) => (
 // //               <motion.div
 // //                 key={category.name}
@@ -107,23 +107,23 @@
 // //                   to={category.path}
 // //                   className="block group"
 // //                 >
-// //                   <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow h-full">
-// //                     <div className="inline-flex items-center justify-center w-12 h-12 bg-primary/10 rounded-lg mb-4">
-// //                       <category.icon className="h-6 w-6 text-primary" />
+// //                   <div className="h-full p-6 transition-shadow bg-white shadow-lg rounded-xl hover:shadow-xl">
+// //                     <div className="inline-flex items-center justify-center w-12 h-12 mb-4 rounded-lg bg-primary/10">
+// //                       <category.icon className="w-6 h-6 text-primary" />
 // //                     </div>
                     
-// //                     <h3 className="text-xl font-semibold text-secondary mb-2">
+// //                     <h3 className="mb-2 text-xl font-semibold text-secondary">
 // //                       {category.name}
 // //                     </h3>
                     
-// //                     <p className="text-gray-600 mb-4">
+// //                     <p className="mb-4 text-gray-600">
 // //                       {category.description}
 // //                     </p>
                     
-// //                     <span className="inline-flex items-center text-primary font-medium group-hover:underline">
+// //                     <span className="inline-flex items-center font-medium text-primary group-hover:underline">
 // //                       Découvrir
 // //                       <svg
-// //                         className="ml-2 h-4 w-4"
+// //                         className="w-4 h-4 ml-2"
 // //                         fill="none"
 // //                         viewBox="0 0 24 24"
 // //                         stroke="currentColor"
@@ -146,12 +146,12 @@
 
 // //       {/* Features Section */}
 // //       <section className="py-20">
-// //         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-// //           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+// //         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+// //           <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
 // //             <div className="text-center">
-// //               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-6">
+// //               <div className="inline-flex items-center justify-center w-16 h-16 mb-6 rounded-full bg-primary/10">
 // //                 <svg
-// //                   className="h-8 w-8 text-primary"
+// //                   className="w-8 h-8 text-primary"
 // //                   fill="none"
 // //                   viewBox="0 0 24 24"
 // //                   stroke="currentColor"
@@ -164,7 +164,7 @@
 // //                   />
 // //                 </svg>
 // //               </div>
-// //               <h3 className="text-xl font-semibold text-secondary mb-3">
+// //               <h3 className="mb-3 text-xl font-semibold text-secondary">
 // //                 Rapide & Facile
 // //               </h3>
 // //               <p className="text-gray-600">
@@ -173,10 +173,10 @@
 // //             </div>
 
 // //             <div className="text-center">
-// //               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-6">
-// //                 <Leaf className="h-8 w-8 text-primary" />
+// //               <div className="inline-flex items-center justify-center w-16 h-16 mb-6 rounded-full bg-primary/10">
+// //                 <Leaf className="w-8 h-8 text-primary" />
 // //               </div>
-// //               <h3 className="text-xl font-semibold text-secondary mb-3">
+// //               <h3 className="mb-3 text-xl font-semibold text-secondary">
 // //                 100% Naturel
 // //               </h3>
 // //               <p className="text-gray-600">
@@ -185,9 +185,9 @@
 // //             </div>
 
 // //             <div className="text-center">
-// //               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-6">
+// //               <div className="inline-flex items-center justify-center w-16 h-16 mb-6 rounded-full bg-primary/10">
 // //                 <svg
-// //                   className="h-8 w-8 text-primary"
+// //                   className="w-8 h-8 text-primary"
 // //                   fill="none"
 // //                   viewBox="0 0 24 24"
 // //                   stroke="currentColor"
@@ -200,7 +200,7 @@
 // //                   />
 // //                 </svg>
 // //               </div>
-// //               <h3 className="text-xl font-semibold text-secondary mb-3">
+// //               <h3 className="mb-3 text-xl font-semibold text-secondary">
 // //                 Sécurisé
 // //               </h3>
 // //               <p className="text-gray-600">
@@ -327,55 +327,55 @@
 //     <div className="relative min-h-screen overflow-hidden">
 //       {/* Background Elements */}
 //       <div className="absolute inset-0 bg-gradient-to-br from-rose-50/20 via-white to-emerald-50/20" />
-//       <div className="absolute top-0 left-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
-//       <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl translate-x-1/3 translate-y-1/3" />
+//       <div className="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 rounded-full w-72 h-72 bg-primary/5 blur-3xl" />
+//       <div className="absolute bottom-0 right-0 rounded-full w-96 h-96 bg-secondary/5 blur-3xl translate-x-1/3 translate-y-1/3" />
       
 //       <PetalsDecoration />
 //       <VinesDecoration />
       
 //       {/* Hero Section */}
 //       <section className="relative pt-24 pb-40 overflow-hidden">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="grid lg:grid-cols-2 gap-12 items-center">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="grid items-center gap-12 lg:grid-cols-2">
 //             <motion.div
 //               initial={{ opacity: 0, x: -20 }}
 //               animate={{ opacity: 1, x: 0 }}
 //               transition={{ duration: 0.8 }}
 //               className="relative z-10"
 //             >
-//               <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full mb-6">
-//                 <Sparkles className="h-4 w-4 text-primary" />
+//               <div className="inline-flex items-center gap-2 px-4 py-2 mb-6 rounded-full bg-primary/10">
+//                 <Sparkles className="w-4 h-4 text-primary" />
 //                 <span className="text-sm font-medium text-primary">Nouvelle collection disponible</span>
 //               </div>
               
-//               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+//               <h1 className="mb-6 text-5xl font-bold leading-tight text-gray-900 md:text-6xl lg:text-7xl">
 //                 La beauté{' '}
 //                 <span className="relative inline-block">
 //                   <span className="relative z-10 text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
 //                     naturelle
 //                   </span>
-//                   <div className="absolute -bottom-2 left-0 right-0 h-3 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-full" />
+//                   <div className="absolute left-0 right-0 h-3 rounded-full -bottom-2 bg-gradient-to-r from-primary/20 to-secondary/20" />
 //                 </span>
 //                 {' '}à portée de main
 //               </h1>
               
-//               <p className="text-xl text-gray-600 mb-10 max-w-2xl">
+//               <p className="max-w-2xl mb-10 text-xl text-gray-600">
 //                 Découvrez notre collection exclusive de soins bio 100% naturels. 
 //                 Commandez facilement via WhatsApp et recevez vos produits en 24h.
 //               </p>
               
-//               <div className="flex flex-col sm:flex-row gap-4">
+//               <div className="flex flex-col gap-4 sm:flex-row">
 //                 <Link to="/produits">
 //                   <Button 
 //                     variant="primary" 
 //                     size="lg"
-//                     className="group relative overflow-hidden"
+//                     className="relative overflow-hidden group"
 //                   >
 //                     <span className="relative z-10 flex items-center gap-2">
 //                       Explorer la boutique
-//                       <ChevronRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
+//                       <ChevronRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
 //                     </span>
-//                     <div className="absolute inset-0 bg-gradient-to-r from-primary to-secondary opacity-0 group-hover:opacity-100 transition-opacity" />
+//                     <div className="absolute inset-0 transition-opacity opacity-0 bg-gradient-to-r from-primary to-secondary group-hover:opacity-100" />
 //                   </Button>
 //                 </Link>
                 
@@ -389,7 +389,7 @@
 //                     size="lg"
 //                     className="border-2"
 //                   >
-//                     <WhatsAppLogo className="h-5 w-5 mr-2" />
+//                     <WhatsAppLogo className="w-5 h-5 mr-2" />
 //                     Commander sur WhatsApp
 //                   </Button>
 //                 </a>
@@ -415,14 +415,14 @@
 //               <div className="relative h-[500px] rounded-3xl overflow-hidden shadow-2xl">
 //                 {/* Product showcase */}
 //                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20" />
-//                 <div className="absolute top-8 right-8 w-48 h-48 bg-white/10 backdrop-blur-sm rounded-3xl rotate-12" />
-//                 <div className="absolute bottom-8 left-8 w-64 h-64 bg-white/10 backdrop-blur-sm rounded-3xl -rotate-6" />
+//                 <div className="absolute w-48 h-48 top-8 right-8 bg-white/10 backdrop-blur-sm rounded-3xl rotate-12" />
+//                 <div className="absolute w-64 h-64 bottom-8 left-8 bg-white/10 backdrop-blur-sm rounded-3xl -rotate-6" />
                 
 //                 {/* Floating products */}
 //                 <motion.div
 //                   animate={{ y: [0, -10, 0] }}
 //                   transition={{ duration: 3, repeat: Infinity }}
-//                   className="absolute top-16 left-16 w-32 h-32 bg-white rounded-2xl shadow-xl p-4"
+//                   className="absolute w-32 h-32 p-4 bg-white shadow-xl top-16 left-16 rounded-2xl"
 //                 >
 //                   <div className="w-full h-full bg-gradient-to-br from-pink-100 to-rose-100 rounded-xl" />
 //                 </motion.div>
@@ -430,7 +430,7 @@
 //                 <motion.div
 //                   animate={{ y: [0, 10, 0] }}
 //                   transition={{ duration: 3, repeat: Infinity, delay: 0.5 }}
-//                   className="absolute bottom-24 right-20 w-40 h-40 bg-white rounded-2xl shadow-xl p-4"
+//                   className="absolute w-40 h-40 p-4 bg-white shadow-xl bottom-24 right-20 rounded-2xl"
 //                 >
 //                   <div className="w-full h-full bg-gradient-to-br from-emerald-100 to-teal-100 rounded-xl" />
 //                 </motion.div>
@@ -441,29 +441,29 @@
 //       </section>
 
 //       {/* Categories Section */}
-//       <section className="py-20 relative">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
+//       <section className="relative py-20">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
 //             <motion.div
 //               initial={{ opacity: 0, y: 20 }}
 //               whileInView={{ opacity: 1, y: 0 }}
 //               viewport={{ once: true }}
 //               className="inline-block"
 //             >
-//               <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+//               <h2 className="mb-4 text-4xl font-bold text-gray-900 md:text-5xl">
 //                 Explorez nos{' '}
 //                 <span className="relative">
 //                   <span className="relative z-10">univers</span>
-//                   <div className="absolute -bottom-1 left-0 right-0 h-2 bg-primary/20 rounded-full" />
+//                   <div className="absolute left-0 right-0 h-2 rounded-full -bottom-1 bg-primary/20" />
 //                 </span>
 //               </h2>
-//               <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+//               <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //                 Des soins naturels soigneusement formulés pour chaque besoin spécifique
 //               </p>
 //             </motion.div>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
 //             {categories.map((category, index) => (
 //               <motion.div
 //                 key={category.name}
@@ -476,28 +476,28 @@
 //               >
 //                 <Link to={category.path}>
 //                   <div className={`absolute inset-0 ${category.color} rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
-//                   <div className="relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 h-full border border-gray-100 group-hover:border-transparent">
+//                   <div className="relative h-full p-8 transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl group-hover:border-transparent">
 //                     <div className="relative">
 //                       <div className={`absolute -top-2 -left-2 w-12 h-12 ${category.highlight} rounded-xl blur-lg opacity-60`} />
-//                       <div className="relative inline-flex items-center justify-center w-16 h-16 bg-white rounded-xl shadow-md mb-6">
-//                         <category.icon className="h-8 w-8 text-gray-700" />
+//                       <div className="relative inline-flex items-center justify-center w-16 h-16 mb-6 bg-white shadow-md rounded-xl">
+//                         <category.icon className="w-8 h-8 text-gray-700" />
 //                       </div>
 //                     </div>
                     
-//                     <h3 className="text-2xl font-bold text-gray-900 mb-3">
+//                     <h3 className="mb-3 text-2xl font-bold text-gray-900">
 //                       {category.name}
 //                     </h3>
                     
-//                     <p className="text-gray-600 mb-6">
+//                     <p className="mb-6 text-gray-600">
 //                       {category.description}
 //                     </p>
                     
 //                     <div className="flex items-center justify-between">
-//                       <span className="inline-flex items-center text-primary font-semibold group-hover:underline">
+//                       <span className="inline-flex items-center font-semibold text-primary group-hover:underline">
 //                         Découvrir
-//                         <ChevronRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+//                         <ChevronRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
 //                       </span>
-//                       <div className="text-xs font-medium px-3 py-1 bg-gray-100 text-gray-600 rounded-full">
+//                       <div className="px-3 py-1 text-xs font-medium text-gray-600 bg-gray-100 rounded-full">
 //                         +15 produits
 //                       </div>
 //                     </div>
@@ -511,24 +511,24 @@
 
 //       {/* Testimonials Section */}
 //       <section className="py-20 bg-gradient-to-b from-white to-gray-50">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <h2 className="text-4xl font-bold text-gray-900 mb-4">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <h2 className="mb-4 text-4xl font-bold text-gray-900">
 //               Ils{' '}
 //               <span className="relative">
 //                 <span className="relative z-10 text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
 //                   adorent
 //                 </span>
-//                 <div className="absolute -bottom-1 left-0 right-0 h-2 bg-primary/20 rounded-full" />
+//                 <div className="absolute left-0 right-0 h-2 rounded-full -bottom-1 bg-primary/20" />
 //               </span>{' '}
 //               Petal
 //             </h2>
-//             <p className="text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-gray-600">
 //               Découvrez les retours de notre communauté de clients satisfaits
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
 //             {testimonials.map((testimonial, index) => (
 //               <motion.div
 //                 key={testimonial.name}
@@ -538,9 +538,9 @@
 //                 transition={{ duration: 0.5, delay: index * 0.2 }}
 //                 className="relative"
 //               >
-//                 <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow h-full">
+//                 <div className="h-full p-8 transition-shadow bg-white shadow-lg rounded-2xl hover:shadow-xl">
 //                   <div className="flex items-center gap-4 mb-6">
-//                     <div className="w-14 h-14 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-full flex items-center justify-center text-lg font-bold text-primary">
+//                     <div className="flex items-center justify-center text-lg font-bold rounded-full w-14 h-14 bg-gradient-to-br from-primary/20 to-secondary/20 text-primary">
 //                       {testimonial.avatar}
 //                     </div>
 //                     <div>
@@ -551,15 +551,15 @@
                   
 //                   <div className="flex mb-4">
 //                     {[...Array(testimonial.rating)].map((_, i) => (
-//                       <Star key={i} className="h-5 w-5 text-amber-400 fill-current" />
+//                       <Star key={i} className="w-5 h-5 fill-current text-amber-400" />
 //                     ))}
 //                   </div>
                   
-//                   <p className="text-gray-700 italic mb-6">"{testimonial.content}"</p>
+//                   <p className="mb-6 italic text-gray-700">"{testimonial.content}"</p>
                   
 //                   <div className="flex items-center justify-between pt-6 border-t border-gray-100">
 //                     <span className="text-sm text-gray-500">Avis vérifié</span>
-//                     <CheckCircle className="h-5 w-5 text-emerald-500" />
+//                     <CheckCircle className="w-5 h-5 text-emerald-500" />
 //                   </div>
 //                 </div>
 //               </motion.div>
@@ -569,28 +569,28 @@
 //       </section>
 
 //       {/* CTA Section */}
-//       <section className="py-20 relative overflow-hidden">
+//       <section className="relative py-20 overflow-hidden">
 //         <div className="absolute inset-0 bg-gradient-to-r from-primary/10 to-secondary/10" />
-//         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+//         <div className="relative max-w-4xl px-4 mx-auto sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, scale: 0.95 }}
 //             whileInView={{ opacity: 1, scale: 1 }}
 //             viewport={{ once: true }}
-//             className="bg-white rounded-3xl p-12 shadow-2xl text-center"
+//             className="p-12 text-center bg-white shadow-2xl rounded-3xl"
 //           >
-//             <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-primary to-secondary rounded-full mb-8">
-//               <Sparkles className="h-10 w-10 text-white" />
+//             <div className="inline-flex items-center justify-center w-20 h-20 mb-8 rounded-full bg-gradient-to-br from-primary to-secondary">
+//               <Sparkles className="w-10 h-10 text-white" />
 //             </div>
             
-//             <h2 className="text-4xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900">
 //               Prêt à transformer votre routine beauté ?
 //             </h2>
             
-//             <p className="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto mb-10 text-xl text-gray-600">
 //               Rejoignez notre communauté et bénéficiez de 10% de réduction sur votre première commande
 //             </p>
             
-//             <div className="flex flex-col sm:flex-row gap-4 justify-center">
+//             <div className="flex flex-col justify-center gap-4 sm:flex-row">
 //               <a
 //                 href="https://wa.me/+2250701781701"
 //                 target="_blank"
@@ -601,7 +601,7 @@
 //                   size="lg"
 //                   className="px-8 py-4 text-lg"
 //                 >
-//                   <WhatsAppLogo className="h-6 w-6 mr-3" />
+//                   <WhatsAppLogo className="w-6 h-6 mr-3" />
 //                   Commander maintenant
 //                 </Button>
 //               </a>
@@ -617,17 +617,17 @@
 //               </Link>
 //             </div>
             
-//             <div className="mt-8 flex items-center justify-center gap-6 text-sm text-gray-500">
+//             <div className="flex items-center justify-center gap-6 mt-8 text-sm text-gray-500">
 //               <div className="flex items-center gap-2">
-//                 <Shield className="h-4 w-4" />
+//                 <Shield className="w-4 h-4" />
 //                 <span>Paiement sécurisé</span>
 //               </div>
 //               <div className="flex items-center gap-2">
-//                 <Truck className="h-4 w-4" />
+//                 <Truck className="w-4 h-4" />
 //                 <span>Livraison 24h</span>
 //               </div>
 //               <div className="flex items-center gap-2">
-//                 <Leaf className="h-4 w-4" />
+//                 <Leaf className="w-4 h-4" />
 //                 <span>100% naturel</span>
 //               </div>
 //             </div>
@@ -811,16 +811,16 @@
 //   ]
 
 //   return (
-//     <div className="relative min-h-screen bg-white overflow-hidden">
+//     <div className="relative min-h-screen overflow-hidden bg-white">
 //       {/* Background decorative elements */}
 //       <div className="absolute top-0 left-0 w-full h-[600px] bg-gradient-to-b from-primary/10 to-transparent" />
-//       <div className="absolute top-40 right-10 w-64 h-64 bg-emerald-100 rounded-full blur-3xl opacity-20" />
-//       <div className="absolute bottom-40 left-10 w-80 h-80 bg-primary/10 rounded-full blur-3xl opacity-20" />
+//       <div className="absolute w-64 h-64 rounded-full top-40 right-10 bg-emerald-100 blur-3xl opacity-20" />
+//       <div className="absolute rounded-full bottom-40 left-10 w-80 h-80 bg-primary/10 blur-3xl opacity-20" />
 
 //       {/* Hero Section */}
-//       <section className="relative pt-16 lg:pt-24 pb-20 lg:pb-32">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+//       <section className="relative pt-16 pb-20 lg:pt-24 lg:pb-32">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
 //             {/* Text Content */}
 //             <motion.div
 //               initial={{ opacity: 0, x: -30 }}
@@ -834,13 +834,13 @@
 //                 transition={{ duration: 0.6, delay: 0.2 }}
 //                 className="inline-flex items-center gap-3 px-4 py-2.5 bg-white rounded-full shadow-lg mb-8"
 //               >
-//                 <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+//                 <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
 //                 <span className="text-sm font-semibold text-gray-800">
 //                   🎉 Offre spéciale : -15% sur la première commande
 //                 </span>
 //               </motion.div>
 
-//               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+//               <h1 className="mb-6 text-4xl font-bold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
 //                 Beauté{' '}
 //                 <span className="relative inline-block">
 //                   <span className="relative z-10 text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
@@ -850,29 +850,29 @@
 //                     initial={{ width: 0 }}
 //                     animate={{ width: "100%" }}
 //                     transition={{ duration: 1, delay: 0.5 }}
-//                     className="absolute -bottom-2 left-0 h-3 bg-gradient-to-r from-primary/20 to-emerald-200 rounded-full"
+//                     className="absolute left-0 h-3 rounded-full -bottom-2 bg-gradient-to-r from-primary/20 to-emerald-200"
 //                   />
 //                 </span>
 //                 , résultats{' '}
 //                 <span className="text-primary">exceptionnels</span>
 //               </h1>
 
-//               <p className="text-lg sm:text-xl text-gray-700 mb-10 max-w-2xl leading-relaxed">
+//               <p className="max-w-2xl mb-10 text-lg leading-relaxed text-gray-700 sm:text-xl">
 //                 Découvrez des soins peau et corps 100% naturels, formulés avec des ingrédients 
 //                 actifs d'origine végétale. Une beauté responsable qui prend soin de vous et de la planète.
 //               </p>
 
-//               <div className="flex flex-col sm:flex-row gap-4 mb-12">
+//               <div className="flex flex-col gap-4 mb-12 sm:flex-row">
 //                 <Link to="/produits">
 //                   <Button 
 //                     variant="primary" 
 //                     size="xl"
-//                     className="group relative overflow-hidden px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-xl"
+//                     className="relative px-8 py-4 overflow-hidden text-lg font-semibold shadow-lg group hover:shadow-xl"
 //                   >
 //                     <span className="relative z-10 flex items-center gap-3">
-//                       <ShoppingBag className="h-5 w-5" />
+//                       <ShoppingBag className="w-5 h-5" />
 //                       Découvrir la boutique
-//                       <ChevronRight className="h-5 w-5 group-hover:translate-x-2 transition-transform duration-300" />
+//                       <ChevronRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-2" />
 //                     </span>
 //                     <motion.div
 //                       whileHover={{ scale: 1.1 }}
@@ -890,7 +890,7 @@
 //                   <Button 
 //                     variant="outline" 
 //                     size="xl"
-//                     className="border-2 border-gray-300 hover:border-emerald-500 px-8 py-4 text-lg font-semibold"
+//                     className="px-8 py-4 text-lg font-semibold border-2 border-gray-300 hover:border-emerald-500"
 //                   >
 //                     <div className="flex items-center gap-3">
 //                       <WhatsAppIcon />
@@ -901,7 +901,7 @@
 //               </div>
 
 //               {/* Stats */}
-//               <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
+//               <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
 //                 {stats.map((stat, index) => (
 //                   <motion.div
 //                     key={stat.label}
@@ -910,7 +910,7 @@
 //                     transition={{ duration: 0.5, delay: 0.8 + index * 0.1 }}
 //                     className="text-center"
 //                   >
-//                     <div className="text-2xl sm:text-3xl font-bold text-gray-900 mb-1">
+//                     <div className="mb-1 text-2xl font-bold text-gray-900 sm:text-3xl">
 //                       {stat.value}
 //                     </div>
 //                     <div className="text-sm text-gray-600">{stat.label}</div>
@@ -928,7 +928,7 @@
 //             >
 //               <div className="relative">
 //                 {/* Main image container */}
-//                 <div className="relative rounded-3xl overflow-hidden shadow-2xl">
+//                 <div className="relative overflow-hidden shadow-2xl rounded-3xl">
 //                   <img
 //                     src={images.hero}
 //                     alt="Produits de beauté naturels Petal"
@@ -941,11 +941,11 @@
 //                     initial={{ opacity: 0, y: 20 }}
 //                     animate={{ opacity: 1, y: 0 }}
 //                     transition={{ duration: 0.6, delay: 1 }}
-//                     className="absolute top-6 left-6 bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-xl"
+//                     className="absolute p-4 shadow-xl top-6 left-6 bg-white/95 backdrop-blur-sm rounded-2xl"
 //                   >
 //                     <div className="flex items-center gap-3">
-//                       <div className="w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center">
-//                         <Leaf className="h-6 w-6 text-white" />
+//                       <div className="flex items-center justify-center w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-xl">
+//                         <Leaf className="w-6 h-6 text-white" />
 //                       </div>
 //                       <div>
 //                         {/* <div className="font-bold text-gray-900">100% Vegan</div>
@@ -956,9 +956,9 @@
 
 //                   {/* Best seller tag */}
 //                   <div className="absolute bottom-6 right-6">
-//                     <div className="bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-lg">
+//                     <div className="px-4 py-2 rounded-full shadow-lg bg-white/95 backdrop-blur-sm">
 //                       <div className="flex items-center gap-2">
-//                         <Star className="h-4 w-4 text-amber-400 fill-current" />
+//                         <Star className="w-4 h-4 fill-current text-amber-400" />
 //                         <span className="font-semibold text-gray-900">Best-seller</span>
 //                       </div>
 //                     </div>
@@ -969,16 +969,16 @@
 //                 <motion.div
 //                   animate={{ y: [0, -15, 0] }}
 //                   transition={{ duration: 3, repeat: Infinity }}
-//                   className="absolute -bottom-6 -left-6 w-40 h-40 bg-white rounded-2xl shadow-2xl p-3 hidden lg:block"
+//                   className="absolute hidden w-40 h-40 p-3 bg-white shadow-2xl -bottom-6 -left-6 rounded-2xl lg:block"
 //                 >
-//                   <div className="relative w-full h-full rounded-xl overflow-hidden">
+//                   <div className="relative w-full h-full overflow-hidden rounded-xl">
 //                     <img
 //                       src={images.product1}
 //                       alt="Sérum Éclat"
-//                       className="w-full h-full object-cover"
+//                       className="object-cover w-full h-full"
 //                     />
-//                     <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent p-3">
-//                       <div className="text-white font-semibold text-sm">Sérum Éclat</div>
+//                     <div className="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/50 to-transparent">
+//                       <div className="text-sm font-semibold text-white">Sérum Éclat</div>
 //                     </div>
 //                   </div>
 //                 </motion.div>
@@ -986,13 +986,13 @@
 //                 <motion.div
 //                   animate={{ y: [0, 10, 0] }}
 //                   transition={{ duration: 3, repeat: Infinity, delay: 0.5 }}
-//                   className="absolute -top-6 -right-6 w-32 h-32 bg-white rounded-2xl shadow-2xl p-3 hidden lg:block"
+//                   className="absolute hidden w-32 h-32 p-3 bg-white shadow-2xl -top-6 -right-6 rounded-2xl lg:block"
 //                 >
-//                   <div className="relative w-full h-full rounded-xl overflow-hidden">
+//                   <div className="relative w-full h-full overflow-hidden rounded-xl">
 //                     <img
 //                       src={images.product2}
 //                       alt="Huile Corporelle"
-//                       className="w-full h-full object-cover"
+//                       className="object-cover w-full h-full"
 //                     />
 //                   </div>
 //                 </motion.div>
@@ -1003,24 +1003,24 @@
 //       </section>
 
 //       {/* Features Section */}
-//       <section className="py-16  relative lg:py-24 bg-gray-50/50">
+//       <section className="relative py-16 lg:py-24 bg-gray-50/50">
 //       {/* <img src={Lianeg} alt="" className=' absolute z-10 hidden w-72   lg:block left-[-75px] animate-float delay-1000 pointer-events-none top-[-120px] ' /> */}
 //       <img src={Lianed} alt="" className=' absolute z-10 hidden w-72 rotate-6 lg:block right-[-75px] animate-float delay-1000 pointer-events-none top-[-120px] ' />
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <h2 className="mb-6 text-3xl font-bold text-gray-900 lg:text-4xl">
 //               Pourquoi choisir{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
 //                 Petal
 //               </span>
 //               ?
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+//             <p className="max-w-3xl mx-auto text-lg text-gray-600">
 //               Notre engagement pour votre bien-être et celui de la planète
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
 //             {features.map((feature, index) => (
 //               <motion.div
 //                 key={feature.title}
@@ -1030,11 +1030,11 @@
 //                 transition={{ duration: 0.5, delay: index * 0.1 }}
 //                 className="relative group"
 //               >
-//                 <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 h-full">
+//                 <div className="h-full p-6 transition-all duration-300 bg-white shadow-lg rounded-2xl lg:p-8 hover:shadow-2xl">
 //                   <div className={`inline-flex items-center justify-center w-14 h-14 rounded-xl ${feature.color} mb-6`}>
 //                     <feature.icon className="h-7 w-7" />
 //                   </div>
-//                   <h3 className="text-xl font-bold text-gray-900 mb-3">
+//                   <h3 className="mb-3 text-xl font-bold text-gray-900">
 //                     {feature.title}
 //                   </h3>
 //                   <p className="text-gray-600">
@@ -1048,28 +1048,28 @@
 //       </section>
 
 //       {/* Categories Section */}
-//       <section className="py-16 lg:py-28 relative">
+//       <section className="relative py-16 lg:py-28">
 //         {/* <img src="/src/IMAGES/OIPL.png" alt="" className=' absolute z-10 hidden w-72   lg:block left-[-75px] animate-float delay-1000 pointer-events-none top-[120px] ' /> */}
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
 //             <div className="inline-block mb-4">
-//               <div className="inline-flex items-center gap-2 text-emerald-600 font-semibold">
-//                 <div className="w-2 h-2 bg-emerald-500 rounded-full" />
+//               <div className="inline-flex items-center gap-2 font-semibold text-emerald-600">
+//                 <div className="w-2 h-2 rounded-full bg-emerald-500" />
 //                 Nos Univers
 //               </div>
 //             </div>
-//             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
 //               Des soins pour{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
 //                 chaque besoin
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+//             <p className="max-w-3xl mx-auto text-lg text-gray-600">
 //               Découvrez nos collections spécialement formulées pour prendre soin de vous
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
 //             {categories.map((category, index) => (
 //               <motion.div
 //                 key={category.name}
@@ -1077,7 +1077,7 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ duration: 0.6, delay: index * 0.2 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
 //                 <Link to={category.path} className="block">
 //                   <div className={`relative overflow-hidden rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-500 ${category.bgColor}`}>
@@ -1085,7 +1085,7 @@
 //                       <img
 //                         src={category.image}
 //                         alt={category.name}
-//                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+//                         className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
 //                       />
 //                       <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/20 to-transparent" />
                       
@@ -1093,24 +1093,24 @@
 //                       <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
 //                         <div className="flex items-center justify-between mb-4">
 //                           <div className={`w-12 h-12 rounded-xl bg-gradient-to-r ${category.color} flex items-center justify-center`}>
-//                             <category.icon className="h-6 w-6 text-white" />
+//                             <category.icon className="w-6 h-6 text-white" />
 //                           </div>
-//                           <span className="text-sm font-semibold text-white px-3 py-1 bg-black/30 backdrop-blur-sm rounded-full">
+//                           <span className="px-3 py-1 text-sm font-semibold text-white rounded-full bg-black/30 backdrop-blur-sm">
 //                             {category.stats}
 //                           </span>
 //                         </div>
                         
-//                         <h3 className="text-2xl lg:text-3xl font-bold text-white mb-2">
+//                         <h3 className="mb-2 text-2xl font-bold text-white lg:text-3xl">
 //                           {category.name}
 //                         </h3>
                         
-//                         <p className="text-white/90 mb-4">
+//                         <p className="mb-4 text-white/90">
 //                           {category.description}
 //                         </p>
                         
-//                         <div className="flex items-center text-white font-semibold">
+//                         <div className="flex items-center font-semibold text-white">
 //                           Explorer
-//                           <ChevronRight className="ml-2 h-5 w-5 group-hover:translate-x-2 transition-transform" />
+//                           <ChevronRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-2" />
 //                         </div>
 //                       </div>
 //                     </div>
@@ -1124,20 +1124,20 @@
 
 //       {/* Best Sellers Preview */}
 //       <section className="py-16 lg:py-24 bg-gradient-to-b from-white to-gray-50">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <h2 className="mb-6 text-3xl font-bold text-gray-900 lg:text-4xl">
 //               Nos{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
 //                 best-sellers
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Les produits préférés de notre communauté
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+//           <div className="grid max-w-4xl grid-cols-1 gap-8 mx-auto md:grid-cols-2">
 //             {bestSellers.map((product, index) => (
 //               <motion.div
 //                 key={product.name}
@@ -1145,26 +1145,26 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ duration: 0.5, delay: index * 0.2 }}
-//                 className="bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-shadow overflow-hidden"
+//                 className="overflow-hidden transition-shadow bg-white shadow-xl rounded-2xl hover:shadow-2xl"
 //               >
 //                 <div className="relative h-48 md:h-56">
 //                   <img
 //                     src={product.image}
 //                     alt={product.name}
-//                     className="w-full h-full object-cover"
+//                     className="object-cover w-full h-full"
 //                   />
-//                   <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-full px-3 py-1">
+//                   <div className="absolute px-3 py-1 rounded-full top-4 right-4 bg-white/90 backdrop-blur-sm">
 //                     <div className="flex items-center gap-1">
-//                       <Star className="h-4 w-4 text-amber-400 fill-current" />
+//                       <Star className="w-4 h-4 fill-current text-amber-400" />
 //                       <span className="font-semibold text-gray-900">{product.rating}</span>
 //                     </div>
 //                   </div>
 //                 </div>
 //                 <div className="p-6">
-//                   <div className="text-sm text-emerald-600 font-semibold mb-2">
+//                   <div className="mb-2 text-sm font-semibold text-emerald-600">
 //                     {product.category}
 //                   </div>
-//                   <h3 className="text-xl font-bold text-gray-900 mb-2">
+//                   <h3 className="mb-2 text-xl font-bold text-gray-900">
 //                     {product.name}
 //                   </h3>
 //                   <div className="flex items-center justify-between">
@@ -1172,7 +1172,7 @@
 //                       {product.price}
 //                     </div>
 //                     <Button variant="primary" size="sm">
-//                       <ShoppingBag className="h-4 w-4 mr-2" />
+//                       <ShoppingBag className="w-4 h-4 mr-2" />
 //                       Acheter
 //                     </Button>
 //                   </div>
@@ -1185,20 +1185,20 @@
 
 //       {/* Testimonials Section */}
 //       <section className="py-16 lg:py-28">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <h2 className="mb-6 text-3xl font-bold text-gray-900 lg:text-4xl">
 //               Ils nous{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
 //                 font confiance
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Les avis de notre communauté de clients satisfaits
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
 //             {testimonials.map((testimonial, index) => (
 //               <motion.div
 //                 key={testimonial.name}
@@ -1208,30 +1208,30 @@
 //                 transition={{ duration: 0.5, delay: index * 0.2 }}
 //                 className="relative"
 //               >
-//                 <div className="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-shadow h-full">
+//                 <div className="h-full p-8 transition-shadow bg-white shadow-xl rounded-2xl hover:shadow-2xl">
 //                   {/* Rating */}
 //                   <div className="flex mb-6">
 //                     {[...Array(testimonial.rating)].map((_, i) => (
 //                       <Star 
 //                         key={i} 
-//                         className="h-5 w-5 text-amber-400 fill-current" 
+//                         className="w-5 h-5 fill-current text-amber-400" 
 //                       />
 //                     ))}
 //                   </div>
                   
 //                   {/* Testimonial text */}
-//                   <p className="text-gray-700 text-lg mb-8 leading-relaxed">
+//                   <p className="mb-8 text-lg leading-relaxed text-gray-700">
 //                     "{testimonial.content}"
 //                   </p>
                   
 //                   {/* Author */}
 //                   <div className="flex items-center gap-4 pt-6 border-t border-gray-100">
-//                     <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-200">
+//                     <div className="w-12 h-12 overflow-hidden bg-gray-200 rounded-full">
 //                       {testimonial.image && (
 //                         <img
 //                           src={testimonial.image}
 //                           alt={testimonial.name}
-//                           className="w-full h-full object-cover"
+//                           className="object-cover w-full h-full"
 //                         />
 //                       )}
 //                     </div>
@@ -1249,26 +1249,26 @@
 
 //       {/* Final CTA Section */}
 //       <section className="py-16 lg:py-28 bg-gradient-to-r from-primary/5 to-emerald-50">
-//         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+//         <div className="max-w-4xl px-4 mx-auto text-center sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, scale: 0.95 }}
 //             whileInView={{ opacity: 1, scale: 1 }}
 //             viewport={{ once: true }}
 //           >
-//             <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-primary to-emerald-600 rounded-full mb-8">
-//               <Sparkles className="h-10 w-10 text-white" />
+//             <div className="inline-flex items-center justify-center w-20 h-20 mb-8 rounded-full bg-gradient-to-r from-primary to-emerald-600">
+//               <Sparkles className="w-10 h-10 text-white" />
 //             </div>
             
-//             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-3xl font-bold text-gray-900 lg:text-4xl">
 //               Prêt(e) à commencer votre voyage vers une peau plus saine ?
 //             </h2>
             
-//             <p className="text-lg text-gray-700 mb-10 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto mb-10 text-lg text-gray-700">
 //               Rejoignez nos milliers de clients satisfaits et découvrez la différence 
 //               des soins 100% naturels Petal.
 //             </p>
             
-//             <div className="flex flex-col sm:flex-row gap-4 justify-center">
+//             <div className="flex flex-col justify-center gap-4 sm:flex-row">
 //               <a
 //                 href="https://wa.me/+2250701781701"
 //                 target="_blank"
@@ -1288,29 +1288,29 @@
 //                 <Button 
 //                   variant="outline" 
 //                   size="xl"
-//                   className="px-8 py-4 text-lg font-semibold border-2 border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white"
+//                   className="px-8 py-4 text-lg font-semibold text-gray-800 border-2 border-gray-800 hover:bg-gray-800 hover:text-white"
 //                 >
 //                   Voir tous les produits
 //                 </Button>
 //               </Link>
 //             </div>
             
-//             <div className="mt-12 pt-8 border-t border-gray-200/50">
-//               <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+//             <div className="pt-8 mt-12 border-t border-gray-200/50">
+//               <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
 //                 <div className="flex flex-col items-center">
-//                   <CheckCircle className="h-6 w-6 text-emerald-600 mb-2" />
+//                   <CheckCircle className="w-6 h-6 mb-2 text-emerald-600" />
 //                   <span className="text-sm font-medium text-gray-700">Paiement sécurisé</span>
 //                 </div>
 //                 <div className="flex flex-col items-center">
-//                   <Truck className="h-6 w-6 text-emerald-600 mb-2" />
+//                   <Truck className="w-6 h-6 mb-2 text-emerald-600" />
 //                   <span className="text-sm font-medium text-gray-700">Livraison 24/48h</span>
 //                 </div>
 //                 <div className="flex flex-col items-center">
-//                   <Shield className="h-6 w-6 text-emerald-600 mb-2" />
+//                   <Shield className="w-6 h-6 mb-2 text-emerald-600" />
 //                   <span className="text-sm font-medium text-gray-700">Satisfait ou remboursé</span>
 //                 </div>
 //                 <div className="flex flex-col items-center">
-//                   <Leaf className="h-6 w-6 text-emerald-600 mb-2" />
+//                   <Leaf className="w-6 h-6 mb-2 text-emerald-600" />
 //                   <span className="text-sm font-medium text-gray-700">100% naturel</span>
 //                 </div>
 //               </div>
@@ -1531,15 +1531,15 @@
 //   ]
 
 //   return (
-//     <div className="min-h-screen bg-white overflow-hidden">
+//     <div className="min-h-screen overflow-hidden bg-white">
 //       {/* Hero Section - Design épuré et élégant */}
-//       <section className="relative min-h-screen flex items-center">
+//       <section className="relative flex items-center min-h-screen">
 //         {/* Background simple avec overlay */}
 //         <div className="absolute inset-0">
 //           <img 
 //             src={images.hero}
 //             alt="Femme rayonnante avec des produits de beauté naturels"
-//             className="w-full h-full object-cover"
+//             className="object-cover w-full h-full"
 //             loading="eager"
 //           />
 //           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent" />
@@ -1547,7 +1547,7 @@
 //         </div>
 
 //         {/* Contenu Hero */}
-//         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+//         <div className="relative w-full px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 40 }}
 //             animate={{ opacity: 1, y: 0 }}
@@ -1559,16 +1559,16 @@
 //               initial={{ opacity: 0, x: -20 }}
 //               animate={{ opacity: 1, x: 0 }}
 //               transition={{ delay: 0.2 }}
-//               className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 mb-8 border border-white/20"
+//               className="inline-flex items-center gap-3 px-6 py-3 mb-8 border rounded-full bg-white/10 backdrop-blur-sm border-white/20"
 //             >
-//               <div className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />
-//               <span className="text-white font-medium">
+//               <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+//               <span className="font-medium text-white">
 //                 🎉 Offre exclusive : -20% avec le code BIENVENUE
 //               </span>
 //             </motion.div>
 
 //             {/* Titre principal */}
-//             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+//             <h1 className="mb-6 text-5xl font-bold leading-tight text-white md:text-6xl lg:text-7xl">
 //               La Beauté{' '}
 //               <span className="relative inline-block">
 //                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-pink-400 to-rose-400">
@@ -1578,27 +1578,27 @@
 //                   initial={{ width: 0 }}
 //                   animate={{ width: "100%" }}
 //                   transition={{ delay: 0.5, duration: 1 }}
-//                   className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-primary via-pink-400 to-rose-400 rounded-full"
+//                   className="absolute left-0 h-1 rounded-full -bottom-2 bg-gradient-to-r from-primary via-pink-400 to-rose-400"
 //                 />
 //               </span>
 //             </h1>
 
-//             <p className="text-xl text-white/90 mb-10 leading-relaxed max-w-xl">
+//             <p className="max-w-xl mb-10 text-xl leading-relaxed text-white/90">
 //               Des soins d'exception, 100% naturels, formulés pour révéler 
 //               votre éclat naturel. Parce que votre beauté mérite le meilleur.
 //             </p>
 
 //             {/* CTA Buttons */}
-//             <div className="flex flex-col sm:flex-row gap-4 mb-16">
+//             <div className="flex flex-col gap-4 mb-16 sm:flex-row">
 //               <Link to="/produits">
 //                 <Button
 //                   size="xl"
-//                   className="group bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 text-white px-10 py-5 text-lg font-semibold rounded-xl shadow-2xl hover:shadow-3xl transition-all duration-300"
+//                   className="px-10 py-5 text-lg font-semibold text-white transition-all duration-300 shadow-2xl group bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 rounded-xl hover:shadow-3xl"
 //                 >
 //                   <span className="flex items-center gap-3">
-//                     <ShoppingBag className="h-6 w-6" />
+//                     <ShoppingBag className="w-6 h-6" />
 //                     Explorer la collection
-//                     <ArrowRight className="h-5 w-5 group-hover:translate-x-2 transition-transform" />
+//                     <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-2" />
 //                   </span>
 //                 </Button>
 //               </Link>
@@ -1607,10 +1607,10 @@
 //                 <Button
 //                   variant="outline"
 //                   size="xl"
-//                   className="bg-white/10 backdrop-blur-sm border-2 border-white/30 hover:bg-white/20 hover:border-white/40 text-white px-10 py-5 text-lg font-semibold rounded-xl"
+//                   className="px-10 py-5 text-lg font-semibold text-white border-2 bg-white/10 backdrop-blur-sm border-white/30 hover:bg-white/20 hover:border-white/40 rounded-xl"
 //                 >
 //                   <div className="flex items-center gap-3">
-//                     <MessageCircle className="h-6 w-6" />
+//                     <MessageCircle className="w-6 h-6" />
 //                     Commander sur WhatsApp
 //                   </div>
 //                 </Button>
@@ -1618,7 +1618,7 @@
 //             </div>
 
 //             {/* Stats élégantes */}
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+//             <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
 //               {[
 //                 { value: "98%", label: "Satisfaction", icon: Heart },
 //                 { value: "24h", label: "Livraison", icon: Truck },
@@ -1632,11 +1632,11 @@
 //                   transition={{ delay: 0.8 + index * 0.1 }}
 //                   className="text-center"
 //                 >
-//                   <div className="text-3xl font-bold text-white mb-2 flex items-center justify-center gap-2">
-//                     <stat.icon className="h-6 w-6 text-primary" />
+//                   <div className="flex items-center justify-center gap-2 mb-2 text-3xl font-bold text-white">
+//                     <stat.icon className="w-6 h-6 text-primary" />
 //                     {stat.value}
 //                   </div>
-//                   <div className="text-sm text-white/70 font-medium">{stat.label}</div>
+//                   <div className="text-sm font-medium text-white/70">{stat.label}</div>
 //                 </motion.div>
 //               ))}
 //             </div>
@@ -1647,34 +1647,34 @@
 //         <motion.div
 //           animate={{ y: [0, 10, 0] }}
 //           transition={{ duration: 2, repeat: Infinity }}
-//           className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+//           className="absolute transform -translate-x-1/2 bottom-8 left-1/2"
 //         >
-//           <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
-//             <div className="w-1 h-3 bg-white/50 rounded-full mt-2" />
+//           <div className="flex justify-center w-6 h-10 border-2 rounded-full border-white/30">
+//             <div className="w-1 h-3 mt-2 rounded-full bg-white/50" />
 //           </div>
 //         </motion.div>
 //       </section>
 
 //       {/* Section: Nos Valeurs */}
 //       <section className="py-24 bg-gradient-to-b from-white to-gray-50/30">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <div className="inline-flex items-center gap-2 text-primary mb-4">
-//               <Sparkle className="h-5 w-5" />
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <div className="inline-flex items-center gap-2 mb-4 text-primary">
+//               <Sparkle className="w-5 h-5" />
 //               <span className="font-semibold">Notre Philosophie</span>
 //             </div>
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Plus qu'une marque,{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
 //                 un engagement
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Nous croyons en une beauté responsable, transparente et efficace
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 //             {values.map((value, index) => (
 //               <motion.div
 //                 key={value.title}
@@ -1682,25 +1682,25 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 h-full border border-gray-100">
+//                 <div className="relative h-full p-8 transition-all duration-500 bg-white border border-gray-100 shadow-xl rounded-2xl hover:shadow-2xl">
 //                   {/* Icon background */}
 //                   <div className={`absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-20 h-20 rounded-2xl bg-gradient-to-r ${value.color} flex items-center justify-center shadow-lg`}>
-//                     <value.icon className="h-10 w-10 text-white" />
+//                     <value.icon className="w-10 h-10 text-white" />
 //                   </div>
                   
 //                   <div className="pt-10">
-//                     <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">
+//                     <h3 className="mb-4 text-xl font-bold text-center text-gray-900">
 //                       {value.title}
 //                     </h3>
-//                     <p className="text-gray-600 text-center">
+//                     <p className="text-center text-gray-600">
 //                       {value.description}
 //                     </p>
 //                   </div>
                   
 //                   {/* Hover effect */}
-//                   <div className="absolute inset-0 rounded-2xl border-2 border-transparent group-hover:border-primary/20 transition-all duration-500" />
+//                   <div className="absolute inset-0 transition-all duration-500 border-2 border-transparent rounded-2xl group-hover:border-primary/20" />
 //                 </div>
 //               </motion.div>
 //             ))}
@@ -1710,22 +1710,22 @@
 
 //       {/* Section: Processus de Fabrication */}
 //       <section className="py-24 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-20">
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-20 text-center">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Un processus{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
 //                 rigoureux
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               De la sélection des ingrédients à votre porte, chaque étape compte
 //             </p>
 //           </div>
 
 //           <div className="relative">
 //             {/* Timeline */}
-//             <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-primary via-pink-400 to-emerald-400" />
+//             <div className="absolute hidden w-1 h-full transform -translate-x-1/2 lg:block left-1/2 bg-gradient-to-b from-primary via-pink-400 to-emerald-400" />
             
 //             <div className="space-y-20">
 //               {processSteps.map((step, index) => (
@@ -1740,18 +1740,18 @@
 //                 >
 //                   {/* Step number */}
 //                   <div className="relative">
-//                     <div className="w-24 h-24 bg-gradient-to-r from-primary to-pink-500 rounded-full flex items-center justify-center shadow-2xl">
+//                     <div className="flex items-center justify-center w-24 h-24 rounded-full shadow-2xl bg-gradient-to-r from-primary to-pink-500">
 //                       <span className="text-3xl font-bold text-white">{step.step}</span>
 //                     </div>
-//                     <div className="absolute inset-0 rounded-full border-4 border-primary/20 animate-ping" />
+//                     <div className="absolute inset-0 border-4 rounded-full border-primary/20 animate-ping" />
 //                   </div>
 
 //                   {/* Content */}
 //                   <div className={`flex-1 ${index % 2 === 0 ? 'lg:text-right' : ''}`}>
-//                     <div className="bg-white rounded-2xl p-8 shadow-xl border border-gray-100">
+//                     <div className="p-8 bg-white border border-gray-100 shadow-xl rounded-2xl">
 //                       <div className={`inline-flex items-center gap-3 mb-4 ${index % 2 === 0 ? 'lg:ml-auto' : ''}`}>
-//                         <div className="p-2 bg-gradient-to-r from-emerald-50 to-teal-50 rounded-lg">
-//                           <step.icon className="h-6 w-6 text-emerald-600" />
+//                         <div className="p-2 rounded-lg bg-gradient-to-r from-emerald-50 to-teal-50">
+//                           <step.icon className="w-6 h-6 text-emerald-600" />
 //                         </div>
 //                         <h3 className="text-2xl font-bold text-gray-900">{step.title}</h3>
 //                       </div>
@@ -1767,24 +1767,24 @@
 
 //       {/* Section: Collections - Cartes améliorées */}
 //       <section className="py-24 bg-gradient-to-b from-gray-50/50 to-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-20">
-//             <div className="inline-flex items-center gap-2 text-primary mb-4">
-//               <Flower className="h-5 w-5" />
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-20 text-center">
+//             <div className="inline-flex items-center gap-2 mb-4 text-primary">
+//               <Flower className="w-5 h-5" />
 //               <span className="font-semibold">Nos Univers</span>
 //             </div>
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Des soins{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-500">
 //                 sur mesure
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Découvrez nos collections spécialement conçues pour vos besoins
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 //             {[
 //               {
 //                 name: 'Soins Visage',
@@ -1829,21 +1829,21 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
 //                 <Link to={`/produits?category=${category.name.toLowerCase().replace(' ', '-')}`}>
-//                   <div className="relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 h-full">
+//                   <div className="relative h-full overflow-hidden transition-all duration-500 shadow-xl rounded-2xl hover:shadow-2xl">
 //                     {/* Image avec overlay */}
 //                     <div className="relative h-64 overflow-hidden">
 //                       <img
 //                         src={category.image}
 //                         alt={category.name}
-//                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+//                         className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
 //                       />
 //                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
                       
 //                       {/* Badge produits */}
-//                       <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-full px-3 py-1">
+//                       <div className="absolute px-3 py-1 rounded-full top-4 right-4 bg-white/90 backdrop-blur-sm">
 //                         <span className="text-sm font-semibold text-gray-900">
 //                           {category.products} produits
 //                         </span>
@@ -1851,26 +1851,26 @@
                       
 //                       {/* Icon */}
 //                       <div className={`absolute top-4 left-4 w-14 h-14 rounded-xl bg-gradient-to-r ${category.color} flex items-center justify-center shadow-lg`}>
-//                         <category.icon className="h-7 w-7 text-white" />
+//                         <category.icon className="text-white h-7 w-7" />
 //                       </div>
 //                     </div>
 
 //                     {/* Content */}
 //                     <div className={`relative p-6 ${category.gradient}`}>
-//                       <h3 className="text-xl font-bold text-gray-900 mb-3">
+//                       <h3 className="mb-3 text-xl font-bold text-gray-900">
 //                         {category.name}
 //                       </h3>
-//                       <p className="text-gray-600 text-sm mb-6">
+//                       <p className="mb-6 text-sm text-gray-600">
 //                         {category.description}
 //                       </p>
                       
 //                       {/* CTA avec effet */}
 //                       <div className="flex items-center justify-between">
-//                         <span className="text-primary font-semibold text-sm">
+//                         <span className="text-sm font-semibold text-primary">
 //                           Découvrir →
 //                         </span>
-//                         <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center shadow-md group-hover:bg-primary group-hover:text-white transition-colors">
-//                           <ArrowRight className="h-4 w-4" />
+//                         <div className="flex items-center justify-center w-8 h-8 transition-colors bg-white rounded-full shadow-md group-hover:bg-primary group-hover:text-white">
+//                           <ArrowRight className="w-4 h-4" />
 //                         </div>
 //                       </div>
 //                     </div>
@@ -1884,24 +1884,24 @@
 
 //       {/* Section: Produits Phares - Cartes premium */}
 //       <section className="py-24 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-20">
-//             <div className="inline-flex items-center gap-2 text-amber-600 mb-4">
-//               <Star className="h-5 w-5 fill-current" />
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-20 text-center">
+//             <div className="inline-flex items-center gap-2 mb-4 text-amber-600">
+//               <Star className="w-5 h-5 fill-current" />
 //               <span className="font-semibold">Les Préférés</span>
 //             </div>
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Nos{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-orange-500">
 //                 Best-Sellers
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Les produits que nos clientes adorent et recommandent
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 //             {featuredProducts.map((product, index) => (
 //               <motion.div
 //                 key={product.id}
@@ -1909,15 +1909,15 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-gray-100">
+//                 <div className="relative overflow-hidden transition-all duration-500 bg-white border border-gray-100 shadow-xl rounded-2xl hover:shadow-2xl">
 //                   {/* Badges */}
-//                   <div className="absolute top-4 left-4 z-10 flex gap-2">
+//                   <div className="absolute z-10 flex gap-2 top-4 left-4">
 //                     {product.badges.map((badge, i) => (
 //                       <span
 //                         key={i}
-//                         className="px-3 py-1 bg-white/90 backdrop-blur-sm rounded-full text-xs font-semibold text-gray-900"
+//                         className="px-3 py-1 text-xs font-semibold text-gray-900 rounded-full bg-white/90 backdrop-blur-sm"
 //                       >
 //                         {badge}
 //                       </span>
@@ -1929,14 +1929,14 @@
 //                     <img
 //                       src={product.image}
 //                       alt={product.name}
-//                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
                     
 //                     {/* Rating */}
-//                     <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm rounded-full px-3 py-1">
+//                     <div className="absolute px-3 py-1 rounded-full bottom-4 right-4 bg-white/90 backdrop-blur-sm">
 //                       <div className="flex items-center gap-1">
-//                         <Star className="h-4 w-4 text-amber-400 fill-current" />
+//                         <Star className="w-4 h-4 fill-current text-amber-400" />
 //                         <span className="font-bold text-gray-900">{product.rating}</span>
 //                         <span className="text-xs text-gray-600">({product.reviews})</span>
 //                       </div>
@@ -1945,10 +1945,10 @@
 
 //                   {/* Content */}
 //                   <div className="p-6">
-//                     <div className="text-sm text-primary font-semibold mb-2">
+//                     <div className="mb-2 text-sm font-semibold text-primary">
 //                       {product.category}
 //                     </div>
-//                     <h3 className="text-xl font-bold text-gray-900 mb-3">
+//                     <h3 className="mb-3 text-xl font-bold text-gray-900">
 //                       {product.name}
 //                     </h3>
                     
@@ -1957,7 +1957,7 @@
 //                       {product.features.map((feature, i) => (
 //                         <span
 //                           key={i}
-//                           className="px-3 py-1 bg-gray-50 rounded-full text-xs text-gray-600"
+//                           className="px-3 py-1 text-xs text-gray-600 rounded-full bg-gray-50"
 //                         >
 //                           {feature}
 //                         </span>
@@ -1978,29 +1978,29 @@
 //                         variant="primary"
 //                         className="bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90"
 //                       >
-//                         <ShoppingBag className="h-4 w-4 mr-2" />
+//                         <ShoppingBag className="w-4 h-4 mr-2" />
 //                         Ajouter
 //                       </Button>
 //                     </div>
 //                   </div>
 
 //                   {/* Hover effect */}
-//                   <div className="absolute inset-0 border-2 border-transparent group-hover:border-primary/20 rounded-2xl transition-all duration-300" />
+//                   <div className="absolute inset-0 transition-all duration-300 border-2 border-transparent group-hover:border-primary/20 rounded-2xl" />
 //                 </div>
 //               </motion.div>
 //             ))}
 //           </div>
 
 //           {/* View all products */}
-//           <div className="text-center mt-12">
+//           <div className="mt-12 text-center">
 //             <Link to="/produits">
 //               <Button
 //                 variant="outline"
 //                 size="lg"
-//                 className="border-2 border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white px-8"
+//                 className="px-8 text-gray-800 border-2 border-gray-800 hover:bg-gray-800 hover:text-white"
 //               >
 //                 Voir tous les produits
-//                 <ArrowRight className="ml-2 h-5 w-5" />
+//                 <ArrowRight className="w-5 h-5 ml-2" />
 //               </Button>
 //             </Link>
 //           </div>
@@ -2009,37 +2009,37 @@
 
 //       {/* Section: Abonnement Premium */}
 //       <section className="py-24 bg-gradient-to-r from-primary/5 via-pink-50/30 to-emerald-50/30">
-//         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="max-w-4xl px-4 mx-auto sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, scale: 0.95 }}
 //             whileInView={{ opacity: 1, scale: 1 }}
 //             viewport={{ once: true }}
-//             className="bg-white rounded-3xl p-12 shadow-2xl border border-gray-100"
+//             className="p-12 bg-white border border-gray-100 shadow-2xl rounded-3xl"
 //           >
 //             <div className="text-center">
-//               <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-primary to-pink-500 rounded-full mb-8 shadow-lg">
-//                 <CrownIcon className="h-10 w-10 text-white" />
+//               <div className="inline-flex items-center justify-center w-20 h-20 mb-8 rounded-full shadow-lg bg-gradient-to-r from-primary to-pink-500">
+//                 <CrownIcon className="w-10 h-10 text-white" />
 //               </div>
               
-//               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+//               <h2 className="mb-6 text-3xl font-bold text-gray-900 md:text-4xl">
 //                 Rejoignez le Club{' '}
 //                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-500">
 //                   Petal Privilège
 //                 </span>
 //               </h2>
               
-//               <p className="text-gray-700 mb-10 max-w-2xl mx-auto">
+//               <p className="max-w-2xl mx-auto mb-10 text-gray-700">
 //                 Profitez d'avantages exclusifs et faites des économies sur tous vos achats
 //               </p>
               
 //               {/* Benefits grid */}
-//               <div className="grid grid-cols-2 md:grid-cols-5 gap-6 mb-12">
+//               <div className="grid grid-cols-2 gap-6 mb-12 md:grid-cols-5">
 //                 {subscriptionBenefits.map((benefit, index) => (
 //                   <div key={index} className="flex flex-col items-center">
-//                     <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-3">
-//                       <CheckCircle className="h-6 w-6 text-primary" />
+//                     <div className="flex items-center justify-center w-12 h-12 mb-3 rounded-full bg-primary/10">
+//                       <CheckCircle className="w-6 h-6 text-primary" />
 //                     </div>
-//                     <span className="text-sm font-medium text-gray-700 text-center">
+//                     <span className="text-sm font-medium text-center text-gray-700">
 //                       {benefit}
 //                     </span>
 //                   </div>
@@ -2048,10 +2048,10 @@
               
 //               <Button
 //                 size="xl"
-//                 className="bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 px-12 py-6 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl"
+//                 className="px-12 py-6 text-lg font-semibold shadow-lg bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 rounded-xl hover:shadow-xl"
 //               >
 //                 Découvrir le club privilège
-//                 <ArrowRight className="ml-3 h-5 w-5" />
+//                 <ArrowRight className="w-5 h-5 ml-3" />
 //               </Button>
 //             </div>
 //           </motion.div>
@@ -2060,20 +2060,20 @@
 
 //       {/* Section: Blog Preview */}
 //       <section className="py-24 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-20">
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-20 text-center">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Notre{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
 //                 Magazine
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Conseils, actualités et inspirations beauté
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
 //             {blogPosts.map((post, index) => (
 //               <motion.div
 //                 key={post.title}
@@ -2083,16 +2083,16 @@
 //                 transition={{ delay: index * 0.1 }}
 //                 className="group"
 //               >
-//                 <article className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100">
+//                 <article className="overflow-hidden transition-all duration-300 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl">
 //                   {/* Image */}
 //                   <div className="relative h-48 overflow-hidden">
 //                     <img
 //                       src={post.image}
 //                       alt={post.title}
-//                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
 //                     />
 //                     <div className="absolute top-4 left-4">
-//                       <span className="px-3 py-1 bg-white/90 backdrop-blur-sm rounded-full text-xs font-semibold text-primary">
+//                       <span className="px-3 py-1 text-xs font-semibold rounded-full bg-white/90 backdrop-blur-sm text-primary">
 //                         {post.category}
 //                       </span>
 //                     </div>
@@ -2100,19 +2100,19 @@
 
 //                   {/* Content */}
 //                   <div className="p-6">
-//                     <div className="flex items-center text-sm text-gray-500 mb-3">
-//                       <Clock className="h-4 w-4 mr-1" />
+//                     <div className="flex items-center mb-3 text-sm text-gray-500">
+//                       <Clock className="w-4 h-4 mr-1" />
 //                       {post.readTime} de lecture
 //                     </div>
-//                     <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+//                     <h3 className="mb-3 text-xl font-bold text-gray-900 transition-colors group-hover:text-primary">
 //                       {post.title}
 //                     </h3>
-//                     <p className="text-gray-600 mb-6">
+//                     <p className="mb-6 text-gray-600">
 //                       {post.excerpt}
 //                     </p>
-//                     <div className="flex items-center text-primary font-semibold">
+//                     <div className="flex items-center font-semibold text-primary">
 //                       Lire l'article
-//                       <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-2 transition-transform" />
+//                       <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-2" />
 //                     </div>
 //                   </div>
 //                 </article>
@@ -2124,14 +2124,14 @@
 
 //       {/* Section: CTA Final avec garanties */}
 //       <section className="py-24 bg-gradient-to-br from-gray-900 to-gray-800">
-//         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="max-w-6xl px-4 mx-auto sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
 //             className="text-center"
 //           >
-//             <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
+//             <h2 className="mb-8 text-4xl font-bold text-white md:text-5xl">
 //               Prête à révéler{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-400">
 //                 votre éclat
@@ -2139,18 +2139,18 @@
 //               {' '}?
 //             </h2>
             
-//             <p className="text-xl text-white/80 mb-12 max-w-3xl mx-auto">
+//             <p className="max-w-3xl mx-auto mb-12 text-xl text-white/80">
 //               Rejoignez des milliers de femmes qui ont déjà fait le choix 
 //               d'une beauté naturelle et efficace
 //             </p>
             
-//             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-16">
+//             <div className="flex flex-col justify-center gap-6 mb-16 sm:flex-row">
 //               <Link to="/produits">
 //                 <Button
 //                   size="xl"
-//                   className="bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 text-white px-12 py-6 text-lg font-semibold rounded-xl shadow-2xl"
+//                   className="px-12 py-6 text-lg font-semibold text-white shadow-2xl bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 rounded-xl"
 //                 >
-//                   <ShoppingBag className="h-6 w-6 mr-3" />
+//                   <ShoppingBag className="w-6 h-6 mr-3" />
 //                   Commencer mes achats
 //                 </Button>
 //               </Link>
@@ -2159,16 +2159,16 @@
 //                 <Button
 //                   variant="outline"
 //                   size="xl"
-//                   className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-12 py-6 text-lg font-semibold rounded-xl"
+//                   className="px-12 py-6 text-lg font-semibold text-white border-2 border-white hover:bg-white hover:text-gray-900 rounded-xl"
 //                 >
-//                   <MessageCircle className="h-6 w-6 mr-3" />
+//                   <MessageCircle className="w-6 h-6 mr-3" />
 //                   Discuter avec un expert
 //                 </Button>
 //               </a>
 //             </div>
             
 //             {/* Garanties */}
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto pt-12 border-t border-white/10">
+//             <div className="grid max-w-4xl grid-cols-2 gap-8 pt-12 mx-auto border-t md:grid-cols-4 border-white/10">
 //               {[
 //                 { icon: ShieldCheck, text: "Satisfait ou remboursé 30 jours", color: "text-emerald-400" },
 //                 { icon: Truck, text: "Livraison offerte dès 50€", color: "text-blue-400" },
@@ -2177,7 +2177,7 @@
 //               ].map((guarantee, index) => (
 //                 <div key={index} className="flex flex-col items-center">
 //                   <guarantee.icon className={`h-8 w-8 mb-4 ${guarantee.color}`} />
-//                   <span className="text-sm text-white/70 text-center">{guarantee.text}</span>
+//                   <span className="text-sm text-center text-white/70">{guarantee.text}</span>
 //                 </div>
 //               ))}
 //             </div>
@@ -2447,15 +2447,15 @@
 //   ]
 
 //   return (
-//     <div className="min-h-screen bg-white overflow-hidden">
+//     <div className="min-h-screen overflow-hidden bg-white">
 //       {/* Hero Section */}
-//       <section className="relative min-h-screen flex items-center">
+//       <section className="relative flex items-center min-h-screen">
 //         {/* Background */}
 //         <div className="absolute inset-0">
 //           <img 
 //             src={images.hero}
 //             alt="Femme rayonnante avec des produits de beauté naturels"
-//             className="w-full h-full object-cover"
+//             className="object-cover w-full h-full"
 //             loading="eager"
 //           />
 //           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-transparent" />
@@ -2463,7 +2463,7 @@
 //         </div>
 
 //         {/* Contenu Hero */}
-//         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+//         <div className="relative w-full px-4 py-20 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 40 }}
 //             animate={{ opacity: 1, y: 0 }}
@@ -2475,16 +2475,16 @@
 //               initial={{ opacity: 0, x: -20 }}
 //               animate={{ opacity: 1, x: 0 }}
 //               transition={{ delay: 0.2 }}
-//               className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 mb-8 border border-white/20"
+//               className="inline-flex items-center gap-3 px-6 py-3 mb-8 border rounded-full bg-white/10 backdrop-blur-sm border-white/20"
 //             >
-//               <div className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />
-//               <span className="text-white font-medium">
+//               <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+//               <span className="font-medium text-white">
 //                 🎉 Offre exclusive : -20% avec le code BIENVENUE
 //               </span>
 //             </motion.div>
 
 //             {/* Titre */}
-//             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+//             <h1 className="mb-6 text-5xl font-bold leading-tight text-white md:text-6xl lg:text-7xl">
 //               La Beauté{' '}
 //               <span className="relative inline-block">
 //                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-pink-400 to-rose-400">
@@ -2494,27 +2494,27 @@
 //                   initial={{ width: 0 }}
 //                   animate={{ width: "100%" }}
 //                   transition={{ delay: 0.5, duration: 1 }}
-//                   className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-primary via-pink-400 to-rose-400 rounded-full"
+//                   className="absolute left-0 h-1 rounded-full -bottom-2 bg-gradient-to-r from-primary via-pink-400 to-rose-400"
 //                 />
 //               </span>
 //             </h1>
 
-//             <p className="text-xl text-white/90 mb-10 leading-relaxed max-w-xl">
+//             <p className="max-w-xl mb-10 text-xl leading-relaxed text-white/90">
 //               Des soins d'exception, 100% naturels, formulés pour révéler 
 //               votre éclat naturel. Parce que votre beauté mérite le meilleur.
 //             </p>
 
 //             {/* CTA Buttons */}
-//             <div className="flex flex-col sm:flex-row gap-4 mb-16">
+//             <div className="flex flex-col gap-4 mb-16 sm:flex-row">
 //               <Link to="/produits">
 //                 <Button
 //                   size="xl"
-//                   className="group bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 text-white px-10 py-5 text-lg font-semibold rounded-xl shadow-2xl hover:shadow-3xl transition-all duration-300"
+//                   className="px-10 py-5 text-lg font-semibold text-white transition-all duration-300 shadow-2xl group bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 rounded-xl hover:shadow-3xl"
 //                 >
 //                   <span className="flex items-center gap-3">
-//                     <ShoppingBag className="h-6 w-6" />
+//                     <ShoppingBag className="w-6 h-6" />
 //                     Explorer la collection
-//                     <ArrowRight className="h-5 w-5 group-hover:translate-x-2 transition-transform" />
+//                     <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-2" />
 //                   </span>
 //                 </Button>
 //               </Link>
@@ -2523,10 +2523,10 @@
 //                 <Button
 //                   variant="outline"
 //                   size="xl"
-//                   className="bg-white/10 backdrop-blur-sm border-2 border-white/30 hover:bg-white/20 hover:border-white/40 text-white px-10 py-5 text-lg font-semibold rounded-xl"
+//                   className="px-10 py-5 text-lg font-semibold text-white border-2 bg-white/10 backdrop-blur-sm border-white/30 hover:bg-white/20 hover:border-white/40 rounded-xl"
 //                 >
 //                   <div className="flex items-center gap-3">
-//                     <MessageCircle className="h-6 w-6" />
+//                     <MessageCircle className="w-6 h-6" />
 //                     Commander sur WhatsApp
 //                   </div>
 //                 </Button>
@@ -2534,7 +2534,7 @@
 //             </div>
 
 //             {/* Stats */}
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+//             <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
 //               {[
 //                 { value: "98%", label: "Satisfaction", icon: Heart },
 //                 { value: "24h", label: "Livraison", icon: Truck },
@@ -2548,11 +2548,11 @@
 //                   transition={{ delay: 0.8 + index * 0.1 }}
 //                   className="text-center"
 //                 >
-//                   <div className="text-3xl font-bold text-white mb-2 flex items-center justify-center gap-2">
-//                     <stat.icon className="h-6 w-6 text-primary" />
+//                   <div className="flex items-center justify-center gap-2 mb-2 text-3xl font-bold text-white">
+//                     <stat.icon className="w-6 h-6 text-primary" />
 //                     {stat.value}
 //                   </div>
-//                   <div className="text-sm text-white/70 font-medium">{stat.label}</div>
+//                   <div className="text-sm font-medium text-white/70">{stat.label}</div>
 //                 </motion.div>
 //               ))}
 //             </div>
@@ -2563,30 +2563,30 @@
 //         <motion.div
 //           animate={{ y: [0, 10, 0] }}
 //           transition={{ duration: 2, repeat: Infinity }}
-//           className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+//           className="absolute transform -translate-x-1/2 bottom-8 left-1/2"
 //         >
-//           <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
-//             <div className="w-1 h-3 bg-white/50 rounded-full mt-2" />
+//           <div className="flex justify-center w-6 h-10 border-2 rounded-full border-white/30">
+//             <div className="w-1 h-3 mt-2 rounded-full bg-white/50" />
 //           </div>
 //         </motion.div>
 //       </section>
 
 //       {/* Features Section */}
 //       <section className="py-20 bg-gradient-to-b from-white to-gray-50/30">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <h2 className="mb-4 text-3xl font-bold text-gray-900 md:text-4xl">
 //               Pourquoi choisir{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-600">
 //                 Petal
 //               </span>
 //             </h2>
-//             <p className="text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-gray-600">
 //               Notre engagement pour votre bien-être
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 //             {features.map((feature, index) => (
 //               <motion.div
 //                 key={feature.title}
@@ -2594,20 +2594,20 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100 h-full">
+//                 <div className="relative h-full p-8 transition-all duration-300 bg-white border border-gray-100 shadow-xl rounded-2xl hover:shadow-2xl">
 //                   <div className={`inline-flex items-center justify-center w-14 h-14 rounded-xl ${feature.color} mb-6`}>
 //                     <feature.icon className="h-7 w-7" />
 //                   </div>
-//                   <h3 className="text-xl font-bold text-gray-900 mb-3">
+//                   <h3 className="mb-3 text-xl font-bold text-gray-900">
 //                     {feature.title}
 //                   </h3>
 //                   <p className="text-gray-600">
 //                     {feature.description}
 //                   </p>
-//                   <div className="absolute bottom-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity">
-//                     <ChevronRight className="h-5 w-5 text-gray-400" />
+//                   <div className="absolute transition-opacity opacity-0 bottom-6 right-6 group-hover:opacity-100">
+//                     <ChevronRight className="w-5 h-5 text-gray-400" />
 //                   </div>
 //                 </div>
 //               </motion.div>
@@ -2618,31 +2618,31 @@
 
 //       {/* Section: Processus Rigoureux */}
 //       <section className="py-24 bg-gradient-to-b from-white to-gray-50/30">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 20 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="text-center mb-20"
+//             className="mb-20 text-center"
 //           >
-//             <div className="inline-flex items-center gap-2 text-primary mb-4">
-//               <AwardIcon className="h-5 w-5" />
-//               <span className="font-semibold text-sm uppercase tracking-wider">Excellence</span>
+//             <div className="inline-flex items-center gap-2 mb-4 text-primary">
+//               <AwardIcon className="w-5 h-5" />
+//               <span className="text-sm font-semibold tracking-wider uppercase">Excellence</span>
 //             </div>
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Un processus{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
 //                 d'excellence
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               De la sélection à la formulation, chaque étape reflète notre engagement qualité
 //             </p>
 //           </motion.div>
 
 //           {/* Timeline */}
 //           <div className="relative">
-//             <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-gradient-to-b from-transparent via-gray-300/50 to-transparent" />
+//             <div className="absolute hidden w-px h-full transform -translate-x-1/2 lg:block left-1/2 bg-gradient-to-b from-transparent via-gray-300/50 to-transparent" />
 
 //             <div className="space-y-32">
 //               {processSteps.map((step, index) => (
@@ -2662,9 +2662,9 @@
 //                       <div className="flex items-center gap-4 mb-8">
 //                         <div className={`relative w-16 h-16 rounded-full bg-gradient-to-r ${step.color} flex items-center justify-center shadow-xl`}>
 //                           <span className="text-2xl font-bold text-white">{step.step}</span>
-//                           <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-pulse" />
+//                           <div className="absolute inset-0 border-2 rounded-full border-white/30 animate-pulse" />
 //                         </div>
-//                         <div className="h-px flex-1 bg-gradient-to-r from-gray-300/50 to-transparent" />
+//                         <div className="flex-1 h-px bg-gradient-to-r from-gray-300/50 to-transparent" />
 //                       </div>
 
 //                       <div className="mb-8">
@@ -2672,11 +2672,11 @@
 //                           <div className={`p-3 rounded-xl bg-gradient-to-r ${step.color} bg-opacity-10`}>
 //                             <step.icon className={`h-6 w-6 ${step.color.replace('from-', 'text-').split(' ')[0]}`} />
 //                           </div>
-//                           <h3 className="text-2xl lg:text-3xl font-bold text-gray-900">
+//                           <h3 className="text-2xl font-bold text-gray-900 lg:text-3xl">
 //                             {step.title}
 //                           </h3>
 //                         </div>
-//                         <p className="text-gray-600 leading-relaxed">
+//                         <p className="leading-relaxed text-gray-600">
 //                           {step.description}
 //                         </p>
 //                       </div>
@@ -2685,7 +2685,7 @@
 //                         {step.features.map((feature, i) => (
 //                           <div key={i} className="flex items-center gap-3">
 //                             <div className={`w-2 h-2 rounded-full bg-gradient-to-r ${step.color}`} />
-//                             <span className="text-gray-700 font-medium">{feature}</span>
+//                             <span className="font-medium text-gray-700">{feature}</span>
 //                           </div>
 //                         ))}
 //                       </div>
@@ -2693,30 +2693,30 @@
 //                   </div>
 
 //                   {/* Image */}
-//                   <div className="flex-1 relative">
+//                   <div className="relative flex-1">
 //                     <motion.div
 //                       whileHover={{ scale: 1.02 }}
 //                       transition={{ duration: 0.3 }}
 //                       className="relative group"
 //                     >
 //                       <div className={`absolute -inset-4 rounded-3xl bg-gradient-to-r ${step.color} opacity-10 blur-xl group-hover:opacity-20 transition-opacity`} />
-//                       <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+//                       <div className="relative overflow-hidden shadow-2xl rounded-2xl">
 //                         <img
 //                           src={step.image}
 //                           alt={step.title}
-//                           className="w-full h-80 lg:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
+//                           className="object-cover w-full transition-transform duration-700 h-80 lg:h-96 group-hover:scale-105"
 //                         />
 //                         <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
                         
 //                         <div className="absolute bottom-0 left-0 right-0 p-8">
-//                           <div className="bg-white/90 backdrop-blur-sm rounded-xl p-6 transform -translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+//                           <div className="p-6 transition-transform duration-300 transform -translate-y-4 bg-white/90 backdrop-blur-sm rounded-xl group-hover:translate-y-0">
 //                             <div className="flex items-center justify-between">
 //                               <span className="text-sm font-semibold text-gray-900">
 //                                 Étape {step.step}
 //                               </span>
 //                               <div className="flex items-center gap-2">
 //                                 {[...Array(3)].map((_, i) => (
-//                                   <div key={i} className="w-2 h-2 rounded-full bg-gray-300" />
+//                                   <div key={i} className="w-2 h-2 bg-gray-300 rounded-full" />
 //                                 ))}
 //                               </div>
 //                             </div>
@@ -2735,9 +2735,9 @@
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="mt-24 bg-gradient-to-r from-gray-50 to-white rounded-2xl p-12 border border-gray-100 shadow-lg"
+//             className="p-12 mt-24 border border-gray-100 shadow-lg bg-gradient-to-r from-gray-50 to-white rounded-2xl"
 //           >
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+//             <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
 //               {[
 //                 { value: "100%", label: "Naturel", icon: Leaf, color: "text-emerald-600" },
 //                 { value: "72h", label: "Tests qualité", icon: ShieldCheck, color: "text-blue-600" },
@@ -2749,7 +2749,7 @@
 //                     {stat.value}
 //                   </div>
 //                   <div className="flex items-center justify-center gap-2 text-gray-700">
-//                     <stat.icon className="h-4 w-4" />
+//                     <stat.icon className="w-4 h-4" />
 //                     <span className="font-medium">{stat.label}</span>
 //                   </div>
 //                 </div>
@@ -2760,27 +2760,27 @@
 //       </section>
 
 //       {/* Section: Soins sur Mesure */}
-//       <section className="py-24 relative overflow-hidden">
+//       <section className="relative py-24 overflow-hidden">
 //         {/* Fond gradient */}
 //         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-white to-emerald-50/30" />
         
 //         {/* Éléments décoratifs */}
-//         <div className="absolute top-20 left-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
-//         <div className="absolute bottom-20 right-10 w-80 h-80 bg-emerald-500/5 rounded-full blur-3xl" />
+//         <div className="absolute w-64 h-64 rounded-full top-20 left-10 bg-primary/5 blur-3xl" />
+//         <div className="absolute rounded-full bottom-20 right-10 w-80 h-80 bg-emerald-500/5 blur-3xl" />
         
-//         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="relative px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 20 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="text-center mb-20"
+//             className="mb-20 text-center"
 //           >
-//             <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-gray-200">
-//               <Flower className="h-5 w-5 text-primary" />
+//             <div className="inline-flex items-center gap-2 px-6 py-3 mb-6 border border-gray-200 rounded-full bg-white/80 backdrop-blur-sm">
+//               <Flower className="w-5 h-5 text-primary" />
 //               <span className="font-semibold text-gray-900">Collections Exclusives</span>
 //             </div>
             
-//             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-8">
+//             <h2 className="mb-8 text-4xl font-bold text-gray-900 md:text-5xl lg:text-6xl">
 //               Des soins{' '}
 //               <span className="relative inline-block">
 //                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-500">
@@ -2791,19 +2791,19 @@
 //                   whileInView={{ width: "100%" }}
 //                   viewport={{ once: true }}
 //                   transition={{ duration: 1, delay: 0.3 }}
-//                   className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-primary to-pink-500 rounded-full"
+//                   className="absolute left-0 h-1 rounded-full -bottom-2 bg-gradient-to-r from-primary to-pink-500"
 //                 />
 //               </span>
 //             </h2>
             
-//             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+//             <p className="max-w-3xl mx-auto text-xl leading-relaxed text-gray-600">
 //               Découvrez nos collections spécialement formulées pour répondre 
 //               aux besoins spécifiques de chaque type de peau
 //             </p>
 //           </motion.div>
 
 //           {/* Grid des catégories */}
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
 //             {categories.map((category, index) => (
 //               <motion.div
 //                 key={category.name}
@@ -2811,12 +2811,12 @@
 //                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
 //                 viewport={{ once: true }}
 //                 transition={{ duration: 0.5, delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative h-full bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-gray-100">
+//                 <div className="relative h-full overflow-hidden transition-all duration-500 bg-white border border-gray-100 shadow-xl rounded-2xl hover:shadow-2xl">
 //                   {/* Badge de quantité */}
-//                   <div className="absolute top-4 left-4 z-20">
-//                     <div className="bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-lg">
+//                   <div className="absolute z-20 top-4 left-4">
+//                     <div className="px-4 py-2 rounded-full shadow-lg bg-white/95 backdrop-blur-sm">
 //                       <span className="text-sm font-bold text-gray-900">
 //                         {category.products} produits
 //                       </span>
@@ -2824,28 +2824,28 @@
 //                   </div>
 
 //                   {/* Image */}
-//                   <div className="relative h-72 overflow-hidden">
+//                   <div className="relative overflow-hidden h-72">
 //                     <img
 //                       src={category.image}
 //                       alt={category.name}
-//                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
 //                       loading="lazy"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/20 to-transparent" />
                     
 //                     {/* Icon */}
 //                     <div className={`absolute bottom-6 left-6 w-16 h-16 rounded-2xl bg-gradient-to-r ${category.color} flex items-center justify-center shadow-2xl`}>
-//                       <category.icon className="h-8 w-8 text-white" />
+//                       <category.icon className="w-8 h-8 text-white" />
 //                     </div>
 //                   </div>
 
 //                   {/* Contenu */}
 //                   <div className="p-8">
-//                     <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors">
+//                     <h3 className="mb-4 text-2xl font-bold text-gray-900 transition-colors group-hover:text-primary">
 //                       {category.name}
 //                     </h3>
                     
-//                     <p className="text-gray-600 mb-6 leading-relaxed">
+//                     <p className="mb-6 leading-relaxed text-gray-600">
 //                       {category.description}
 //                     </p>
 
@@ -2865,22 +2865,22 @@
 
 //                     {/* CTA */}
 //                     <Link to={category.path}>
-//                       <div className="flex items-center justify-between p-4 bg-gradient-to-r from-gray-50 to-white rounded-xl group-hover:from-primary/5 group-hover:to-primary/5 transition-all duration-300 border border-gray-200 group-hover:border-primary/20">
+//                       <div className="flex items-center justify-between p-4 transition-all duration-300 border border-gray-200 bg-gradient-to-r from-gray-50 to-white rounded-xl group-hover:from-primary/5 group-hover:to-primary/5 group-hover:border-primary/20">
 //                         <div>
-//                           <div className="text-sm text-gray-600 mb-1">Découvrir</div>
+//                           <div className="mb-1 text-sm text-gray-600">Découvrir</div>
 //                           <div className="text-lg font-bold text-gray-900">
 //                             {category.name}
 //                           </div>
 //                         </div>
-//                         <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-md group-hover:bg-primary group-hover:text-white transition-colors duration-300">
-//                           <ArrowRight className="h-5 w-5" />
+//                         <div className="flex items-center justify-center w-12 h-12 transition-colors duration-300 bg-white rounded-full shadow-md group-hover:bg-primary group-hover:text-white">
+//                           <ArrowRight className="w-5 h-5" />
 //                         </div>
 //                       </div>
 //                     </Link>
 //                   </div>
 
 //                   {/* Effet hover */}
-//                   <div className="absolute inset-0 border-2 border-transparent group-hover:border-primary/10 rounded-2xl transition-all duration-500 pointer-events-none" />
+//                   <div className="absolute inset-0 transition-all duration-500 border-2 border-transparent pointer-events-none group-hover:border-primary/10 rounded-2xl" />
 //                 </div>
 //               </motion.div>
 //             ))}
@@ -2894,9 +2894,9 @@
 //             transition={{ delay: 0.5 }}
 //             className="mt-20 text-center"
 //           >
-//             <div className="inline-flex items-center gap-4 bg-white/80 backdrop-blur-sm rounded-2xl px-8 py-6 border border-gray-200 shadow-lg">
+//             <div className="inline-flex items-center gap-4 px-8 py-6 border border-gray-200 shadow-lg bg-white/80 backdrop-blur-sm rounded-2xl">
 //               <div className="text-left">
-//                 <div className="text-sm text-gray-600 mb-1">Besoin d'aide pour choisir ?</div>
+//                 <div className="mb-1 text-sm text-gray-600">Besoin d'aide pour choisir ?</div>
 //                 <div className="text-xl font-bold text-gray-900">
 //                   Nos experts vous accompagnent
 //                 </div>
@@ -2904,9 +2904,9 @@
 //               <Link to="/conseils">
 //                 <Button
 //                   variant="primary"
-//                   className="bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 px-8 py-3"
+//                   className="px-8 py-3 bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90"
 //                 >
-//                   <UserCheck className="h-5 w-5 mr-2" />
+//                   <UserCheck className="w-5 h-5 mr-2" />
 //                   Obtenir un conseil
 //                 </Button>
 //               </Link>
@@ -2917,24 +2917,24 @@
 
 //       {/* Section: Best Sellers */}
 //       <section className="py-24 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-20">
-//             <div className="inline-flex items-center gap-2 text-amber-600 mb-4">
-//               <Star className="h-5 w-5 fill-current" />
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-20 text-center">
+//             <div className="inline-flex items-center gap-2 mb-4 text-amber-600">
+//               <Star className="w-5 h-5 fill-current" />
 //               <span className="font-semibold">Les Préférés</span>
 //             </div>
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Nos{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-orange-500">
 //                 Best-Sellers
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Les produits que nos clientes adorent et recommandent
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 //             {featuredProducts.map((product, index) => (
 //               <motion.div
 //                 key={product.id}
@@ -2942,15 +2942,15 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-gray-100">
+//                 <div className="relative overflow-hidden transition-all duration-500 bg-white border border-gray-100 shadow-xl rounded-2xl hover:shadow-2xl">
 //                   {/* Badges */}
-//                   <div className="absolute top-4 left-4 z-10 flex gap-2">
+//                   <div className="absolute z-10 flex gap-2 top-4 left-4">
 //                     {product.badges.map((badge, i) => (
 //                       <span
 //                         key={i}
-//                         className="px-3 py-1 bg-white/90 backdrop-blur-sm rounded-full text-xs font-semibold text-gray-900"
+//                         className="px-3 py-1 text-xs font-semibold text-gray-900 rounded-full bg-white/90 backdrop-blur-sm"
 //                       >
 //                         {badge}
 //                       </span>
@@ -2962,14 +2962,14 @@
 //                     <img
 //                       src={product.image}
 //                       alt={product.name}
-//                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
                     
 //                     {/* Rating */}
-//                     <div className="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm rounded-full px-3 py-1">
+//                     <div className="absolute px-3 py-1 rounded-full bottom-4 right-4 bg-white/90 backdrop-blur-sm">
 //                       <div className="flex items-center gap-1">
-//                         <Star className="h-4 w-4 text-amber-400 fill-current" />
+//                         <Star className="w-4 h-4 fill-current text-amber-400" />
 //                         <span className="font-bold text-gray-900">{product.rating}</span>
 //                         <span className="text-xs text-gray-600">({product.reviews})</span>
 //                       </div>
@@ -2978,10 +2978,10 @@
 
 //                   {/* Content */}
 //                   <div className="p-6">
-//                     <div className="text-sm text-primary font-semibold mb-2">
+//                     <div className="mb-2 text-sm font-semibold text-primary">
 //                       {product.category}
 //                     </div>
-//                     <h3 className="text-xl font-bold text-gray-900 mb-3">
+//                     <h3 className="mb-3 text-xl font-bold text-gray-900">
 //                       {product.name}
 //                     </h3>
                     
@@ -2990,7 +2990,7 @@
 //                       {product.features.map((feature, i) => (
 //                         <span
 //                           key={i}
-//                           className="px-3 py-1 bg-gray-50 rounded-full text-xs text-gray-600"
+//                           className="px-3 py-1 text-xs text-gray-600 rounded-full bg-gray-50"
 //                         >
 //                           {feature}
 //                         </span>
@@ -3011,7 +3011,7 @@
 //                         variant="primary"
 //                         className="bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90"
 //                       >
-//                         <ShoppingBag className="h-4 w-4 mr-2" />
+//                         <ShoppingBag className="w-4 h-4 mr-2" />
 //                         Ajouter
 //                       </Button>
 //                     </div>
@@ -3022,15 +3022,15 @@
 //           </div>
 
 //           {/* View all products */}
-//           <div className="text-center mt-12">
+//           <div className="mt-12 text-center">
 //             <Link to="/produits">
 //               <Button
 //                 variant="outline"
 //                 size="lg"
-//                 className="border-2 border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white px-8"
+//                 className="px-8 text-gray-800 border-2 border-gray-800 hover:bg-gray-800 hover:text-white"
 //               >
 //                 Voir tous les produits
-//                 <ArrowRight className="ml-2 h-5 w-5" />
+//                 <ArrowRight className="w-5 h-5 ml-2" />
 //               </Button>
 //             </Link>
 //           </div>
@@ -3039,20 +3039,20 @@
 
 //       {/* Section: Testimonials */}
 //       <section className="py-24 bg-gradient-to-b from-gray-50/50 to-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-20">
-//             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-20 text-center">
+//             <h2 className="mb-6 text-4xl font-bold text-gray-900 md:text-5xl">
 //               Ils{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-500">
 //                 Recommandent
 //               </span>
 //             </h2>
-//             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-lg text-gray-600">
 //               Les avis de notre communauté de clientes satisfaites
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+//           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
 //             {testimonials.map((testimonial, index) => (
 //               <motion.div
 //                 key={testimonial.name}
@@ -3062,9 +3062,9 @@
 //                 transition={{ delay: index * 0.2 }}
 //                 className="relative"
 //               >
-//                 <div className="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100 h-full">
+//                 <div className="h-full p-8 transition-all duration-300 bg-white border border-gray-100 shadow-xl rounded-2xl hover:shadow-2xl">
 //                   {/* Quote icon */}
-//                   <div className="text-primary/20 mb-6">
+//                   <div className="mb-6 text-primary/20">
 //                     <svg className="w-12 h-12" fill="currentColor" viewBox="0 0 24 24">
 //                       <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
 //                     </svg>
@@ -3073,23 +3073,23 @@
 //                   {/* Rating */}
 //                   <div className="flex mb-4">
 //                     {[...Array(testimonial.rating)].map((_, i) => (
-//                       <Star key={i} className="h-4 w-4 text-amber-400 fill-current mr-1" />
+//                       <Star key={i} className="w-4 h-4 mr-1 fill-current text-amber-400" />
 //                     ))}
 //                   </div>
                   
 //                   {/* Content */}
-//                   <p className="text-gray-700 mb-8 italic">
+//                   <p className="mb-8 italic text-gray-700">
 //                     "{testimonial.content}"
 //                   </p>
                   
 //                   {/* Author */}
 //                   <div className="flex items-center gap-4">
 //                     <div className="w-12 h-12 rounded-full overflow-hidden bg-gradient-to-r from-primary to-pink-400 p-0.5">
-//                       <div className="w-full h-full rounded-full bg-white">
+//                       <div className="w-full h-full bg-white rounded-full">
 //                         <img
 //                           src={testimonial.avatar}
 //                           alt={testimonial.name}
-//                           className="w-full h-full object-cover rounded-full"
+//                           className="object-cover w-full h-full rounded-full"
 //                         />
 //                       </div>
 //                     </div>
@@ -3107,13 +3107,13 @@
 
 //       {/* Section: CTA Final */}
 //       <section className="py-24 bg-gradient-to-br from-gray-900 to-gray-800">
-//         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+//         <div className="max-w-6xl px-4 mx-auto text-center sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
 //           >
-//             <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
+//             <h2 className="mb-8 text-4xl font-bold text-white md:text-5xl">
 //               Prête à révéler{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-400">
 //                 votre éclat
@@ -3121,18 +3121,18 @@
 //               {' '}?
 //             </h2>
             
-//             <p className="text-xl text-white/80 mb-12 max-w-3xl mx-auto">
+//             <p className="max-w-3xl mx-auto mb-12 text-xl text-white/80">
 //               Rejoignez des milliers de femmes qui ont déjà fait le choix 
 //               d'une beauté naturelle et efficace
 //             </p>
             
-//             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-16">
+//             <div className="flex flex-col justify-center gap-6 mb-16 sm:flex-row">
 //               <Link to="/produits">
 //                 <Button
 //                   size="xl"
-//                   className="bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 text-white px-12 py-6 text-lg font-semibold rounded-xl shadow-2xl"
+//                   className="px-12 py-6 text-lg font-semibold text-white shadow-2xl bg-gradient-to-r from-primary to-pink-500 hover:from-primary/90 hover:to-pink-500/90 rounded-xl"
 //                 >
-//                   <ShoppingBag className="h-6 w-6 mr-3" />
+//                   <ShoppingBag className="w-6 h-6 mr-3" />
 //                   Commencer mes achats
 //                 </Button>
 //               </Link>
@@ -3141,16 +3141,16 @@
 //                 <Button
 //                   variant="outline"
 //                   size="xl"
-//                   className="border-2 border-white text-white hover:bg-white hover:text-gray-900 px-12 py-6 text-lg font-semibold rounded-xl"
+//                   className="px-12 py-6 text-lg font-semibold text-white border-2 border-white hover:bg-white hover:text-gray-900 rounded-xl"
 //                 >
-//                   <MessageCircle className="h-6 w-6 mr-3" />
+//                   <MessageCircle className="w-6 h-6 mr-3" />
 //                   Discuter avec un expert
 //                 </Button>
 //               </a>
 //             </div>
             
 //             {/* Garanties */}
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto pt-12 border-t border-white/10">
+//             <div className="grid max-w-4xl grid-cols-2 gap-8 pt-12 mx-auto border-t md:grid-cols-4 border-white/10">
 //               {[
 //                 { icon: ShieldCheck, text: "Satisfait ou remboursé 30 jours", color: "text-emerald-400" },
 //                 { icon: Truck, text: "Livraison offerte dès 50€", color: "text-blue-400" },
@@ -3159,7 +3159,7 @@
 //               ].map((guarantee, index) => (
 //                 <div key={index} className="flex flex-col items-center">
 //                   <guarantee.icon className={`h-8 w-8 mb-4 ${guarantee.color}`} />
-//                   <span className="text-sm text-white/70 text-center">{guarantee.text}</span>
+//                   <span className="text-sm text-center text-white/70">{guarantee.text}</span>
 //                 </div>
 //               ))}
 //             </div>
@@ -3526,16 +3526,16 @@
 //       >
 //         <button
 //           onClick={onClose}
-//           className="absolute top-4 right-4 z-10 p-2 rounded-full bg-gray-800 hover:bg-gray-700 shadow-lg transition-colors"
+//           className="absolute z-10 p-2 transition-colors bg-gray-800 rounded-full shadow-lg top-4 right-4 hover:bg-gray-700"
 //         >
-//           <X className="h-5 w-5 text-gray-300" />
+//           <X className="w-5 h-5 text-gray-300" />
 //         </button>
 
 //         <div className="h-64 overflow-hidden">
 //           <img
 //             src={feature.image}
 //             alt={feature.title}
-//             className="w-full h-full object-cover"
+//             className="object-cover w-full h-full"
 //           />
 //           <div className="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent" />
 //           <div className="absolute bottom-6 left-6">
@@ -3546,12 +3546,12 @@
 //         </div>
 
 //         <div className="p-8">
-//           <h3 className="text-2xl font-bold text-white mb-3">{feature.title}</h3>
-//           <p className="text-gray-300 mb-8 text-lg leading-relaxed">{feature.description}</p>
+//           <h3 className="mb-3 text-2xl font-bold text-white">{feature.title}</h3>
+//           <p className="mb-8 text-lg leading-relaxed text-gray-300">{feature.description}</p>
 
 //           <div className="space-y-6">
 //             <div>
-//               <h4 className="font-semibold text-white mb-4 text-lg">Avantages Premium :</h4>
+//               <h4 className="mb-4 text-lg font-semibold text-white">Avantages Premium :</h4>
 //               <div className="space-y-3">
 //                 {feature.details.map((detail, index) => (
 //                   <div key={index} className="flex items-start gap-3">
@@ -3563,7 +3563,7 @@
 //             </div>
 
 //             <div className="pt-6 border-t border-gray-700">
-//               <h4 className="font-semibold text-white mb-3">Notre Engagement :</h4>
+//               <h4 className="mb-3 font-semibold text-white">Notre Engagement :</h4>
 //               <p className="text-gray-300">
 //                 Chez Petal, nous redéfinissons l'excellence en cosmétique naturelle avec une attention particulière aux détails, garantissant une expérience premium à chaque étape.
 //               </p>
@@ -3573,7 +3573,7 @@
 //           <div className="flex gap-4 mt-8">
 //             <Button 
 //               variant="outline" 
-//               className="flex-1 border-gray-700 text-gray-300 hover:bg-gray-800"
+//               className="flex-1 text-gray-300 border-gray-700 hover:bg-gray-800"
 //               onClick={onClose}
 //             >
 //               Fermer
@@ -3590,7 +3590,7 @@
 //   )
 
 //   return (
-//     <div className="min-h-screen bg-gray-50 overflow-hidden">
+//     <div className="min-h-screen overflow-hidden bg-gray-50">
 //       {/* Carrousel Header */}
 //       <section className="relative h-screen overflow-hidden">
 //         {/* Carrousel */}
@@ -3613,7 +3613,7 @@
 //                 <img
 //                   src={slide.image}
 //                   alt={slide.title}
-//                   className="w-full h-full object-cover"
+//                   className="object-cover w-full h-full"
 //                   loading="eager"
 //                 />
 //                 <div className={`absolute inset-0 bg-gradient-to-r ${slide.color} mix-blend-multiply`} />
@@ -3622,8 +3622,8 @@
 //               </div>
 
 //               {/* Contenu */}
-//               <div className="relative h-full flex items-center">
-//                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+//               <div className="relative flex items-center h-full">
+//                 <div className="w-full px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //                   <motion.div
 //                     initial={{ opacity: 0, y: 40 }}
 //                     animate={{ opacity: 1, y: 0 }}
@@ -3635,10 +3635,10 @@
 //                       initial={{ opacity: 0, x: 20 }}
 //                       animate={{ opacity: 1, x: 0 }}
 //                       transition={{ delay: 0.6 }}
-//                       className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-6 py-3 mb-8 border border-white/20 ml-auto"
+//                       className="inline-flex items-center gap-3 px-6 py-3 mb-8 ml-auto border rounded-full bg-white/10 backdrop-blur-sm border-white/20"
 //                     >
-//                       <div className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />
-//                       <span className="text-white font-medium text-sm">
+//                       <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+//                       <span className="text-sm font-medium text-white">
 //                         🏆 Collection Premium -20% avec le code LUXE
 //                       </span>
 //                     </motion.div>
@@ -3648,7 +3648,7 @@
 //                       initial={{ opacity: 0, y: 30 }}
 //                       animate={{ opacity: 1, y: 0 }}
 //                       transition={{ delay: 0.8 }}
-//                       className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight text-right"
+//                       className="mb-6 text-4xl font-bold leading-tight text-right text-white md:text-5xl lg:text-6xl"
 //                     >
 //                       {slide.title}
 //                     </motion.h1>
@@ -3657,7 +3657,7 @@
 //                       initial={{ opacity: 0 }}
 //                       animate={{ opacity: 1 }}
 //                       transition={{ delay: 1.0 }}
-//                       className="text-lg text-white/90 mb-10 leading-relaxed max-w-xl ml-auto text-right"
+//                       className="max-w-xl mb-10 ml-auto text-lg leading-relaxed text-right text-white/90"
 //                     >
 //                       {slide.subtitle}
 //                     </motion.p>
@@ -3667,17 +3667,17 @@
 //                       initial={{ opacity: 0, y: 20 }}
 //                       animate={{ opacity: 1, y: 0 }}
 //                       transition={{ delay: 1.2 }}
-//                       className="flex flex-col sm:flex-row gap-4 mb-16 justify-end"
+//                       className="flex flex-col justify-end gap-4 mb-16 sm:flex-row"
 //                     >
 //                       <Link to="/produits">
 //                         <Button
 //                           size="lg"
-//                           className="group bg-gradient-to-r from-gray-800 to-gray-700 hover:from-gray-700 hover:to-gray-600 text-white px-8 py-4 font-medium rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-600"
+//                           className="px-8 py-4 font-medium text-white transition-all duration-300 border border-gray-600 rounded-lg shadow-lg group bg-gradient-to-r from-gray-800 to-gray-700 hover:from-gray-700 hover:to-gray-600 hover:shadow-xl"
 //                         >
 //                           <span className="flex items-center gap-2">
-//                             <Sparkle className="h-5 w-5" />
+//                             <Sparkle className="w-5 h-5" />
 //                             {slide.cta}
-//                             <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
+//                             <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
 //                           </span>
 //                         </Button>
 //                       </Link>
@@ -3686,10 +3686,10 @@
 //                         <Button
 //                           variant="outline"
 //                           size="lg"
-//                           className="bg-transparent backdrop-blur-sm border border-white/30 hover:bg-white/10 text-white px-8 py-4 font-medium rounded-lg"
+//                           className="px-8 py-4 font-medium text-white bg-transparent border rounded-lg backdrop-blur-sm border-white/30 hover:bg-white/10"
 //                         >
 //                           <div className="flex items-center gap-2">
-//                             <MessageCircle className="h-5 w-5" />
+//                             <MessageCircle className="w-5 h-5" />
 //                             <span className="hidden sm:inline">Commander sur WhatsApp</span>
 //                             <span className="sm:hidden">WhatsApp</span>
 //                           </div>
@@ -3704,26 +3704,26 @@
 //         </div>
 
 //         {/* Contrôles du carrousel sur les côtés */}
-//         <div className="absolute inset-y-0 left-4 right-4 flex items-center justify-between z-10 pointer-events-none">
+//         <div className="absolute inset-y-0 z-10 flex items-center justify-between pointer-events-none left-4 right-4">
 //           <button
 //             onClick={prevSlide}
-//             className="p-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-all hover:scale-110 pointer-events-auto"
+//             className="p-3 transition-all border rounded-full pointer-events-auto bg-white/10 backdrop-blur-sm border-white/20 hover:bg-white/20 hover:scale-110"
 //             aria-label="Précédent"
 //           >
-//             <ChevronLeft className="h-6 w-6 text-white" />
+//             <ChevronLeft className="w-6 h-6 text-white" />
 //           </button>
 
 //           <button
 //             onClick={nextSlide}
-//             className="p-3 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-all hover:scale-110 pointer-events-auto"
+//             className="p-3 transition-all border rounded-full pointer-events-auto bg-white/10 backdrop-blur-sm border-white/20 hover:bg-white/20 hover:scale-110"
 //             aria-label="Suivant"
 //           >
-//             <ChevronRightIcon className="h-6 w-6 text-white" />
+//             <ChevronRightIcon className="w-6 h-6 text-white" />
 //           </button>
 //         </div>
 
 //         {/* Indicateurs centrés en bas */}
-//         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex items-center gap-3 z-10">
+//         <div className="absolute z-10 flex items-center gap-3 transform -translate-x-1/2 bottom-8 left-1/2">
 //           {carouselImages.map((_, index) => (
 //             <button
 //               key={index}
@@ -3741,30 +3741,30 @@
 
 //       {/* Features Section avec images */}
 //       <section className="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
 //             <motion.div
 //               initial={{ opacity: 0, y: 20 }}
 //               whileInView={{ opacity: 1, y: 0 }}
 //               viewport={{ once: true }}
 //             >
-//               <div className="inline-flex items-center gap-2 text-emerald-400 mb-4">
-//                 <Crown className="h-5 w-5" />
-//                 <span className="font-semibold text-sm uppercase tracking-wider">Excellence Petal</span>
+//               <div className="inline-flex items-center gap-2 mb-4 text-emerald-400">
+//                 <Crown className="w-5 h-5" />
+//                 <span className="text-sm font-semibold tracking-wider uppercase">Excellence Petal</span>
 //               </div>
-//               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+//               <h2 className="mb-4 text-3xl font-bold text-white md:text-4xl lg:text-5xl">
 //                 L'Art de la{' '}
 //                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">
 //                   Beauté Naturelle
 //                 </span>
 //               </h2>
-//               <p className="text-gray-300 max-w-2xl mx-auto text-lg">
+//               <p className="max-w-2xl mx-auto text-lg text-gray-300">
 //                 Découvrez notre engagement premium pour votre beauté et bien-être
 //               </p>
 //             </motion.div>
 //           </div>
 
-//           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+//           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
 //             {features.map((feature, index) => (
 //               <motion.div
 //                 key={feature.title}
@@ -3772,10 +3772,10 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1, duration: 0.6 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
 //                 <div 
-//                   className="relative bg-gray-800 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 border border-gray-700 cursor-pointer h-full transform hover:-translate-y-1"
+//                   className="relative h-full overflow-hidden transition-all duration-500 transform bg-gray-800 border border-gray-700 cursor-pointer rounded-xl hover:shadow-2xl hover:-translate-y-1"
 //                   onClick={() => setActiveFeature(index)}
 //                 >
 //                   {/* Image */}
@@ -3783,7 +3783,7 @@
 //                     <img
 //                       src={feature.image}
 //                       alt={feature.title}
-//                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
 //                       loading="lazy"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-gray-900/50 to-transparent" />
@@ -3794,42 +3794,42 @@
 //                     </div>
 
 //                     {/* Effet hover sur image */}
-//                     <div className="absolute inset-0 bg-gradient-to-t from-emerald-400/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+//                     <div className="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-emerald-400/10 via-transparent to-transparent group-hover:opacity-100" />
 //                   </div>
 
 //                   {/* Contenu */}
 //                   <div className="p-6">
 //                     <div className="flex items-start justify-between mb-4">
 //                       <div className="flex-1">
-//                         <h3 className="text-xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors">
+//                         <h3 className="mb-2 text-xl font-bold text-white transition-colors group-hover:text-emerald-300">
 //                           {feature.title}
 //                         </h3>
-//                         <p className="text-gray-400 text-sm">
+//                         <p className="text-sm text-gray-400">
 //                           {feature.description}
 //                         </p>
 //                       </div>
-//                       <ChevronRight className="h-5 w-5 text-gray-500 group-hover:text-emerald-400 transition-colors mt-1 flex-shrink-0" />
+//                       <ChevronRight className="flex-shrink-0 w-5 h-5 mt-1 text-gray-500 transition-colors group-hover:text-emerald-400" />
 //                     </div>
 
 //                     {/* Détails */}
 //                     <div className="space-y-3">
 //                       {feature.details.slice(0, 2).map((detail, i) => (
 //                         <div key={i} className="flex items-center gap-3">
-//                           <CheckCircle className="h-4 w-4 text-emerald-400 flex-shrink-0" />
+//                           <CheckCircle className="flex-shrink-0 w-4 h-4 text-emerald-400" />
 //                           <span className="text-sm text-gray-300">{detail}</span>
 //                         </div>
 //                       ))}
 //                       <div className="pt-3">
-//                         <span className="text-sm font-medium text-emerald-400 inline-flex items-center gap-1">
+//                         <span className="inline-flex items-center gap-1 text-sm font-medium text-emerald-400">
 //                           En savoir plus
-//                           <ArrowRight className="h-3 w-3" />
+//                           <ArrowRight className="w-3 h-3" />
 //                         </span>
 //                       </div>
 //                     </div>
 //                   </div>
 
 //                   {/* Effet hover border */}
-//                   <div className="absolute inset-0 border border-transparent group-hover:border-emerald-400/30 rounded-xl transition-all duration-500 pointer-events-none" />
+//                   <div className="absolute inset-0 transition-all duration-500 border border-transparent pointer-events-none group-hover:border-emerald-400/30 rounded-xl" />
 //                 </div>
 //               </motion.div>
 //             ))}
@@ -3840,9 +3840,9 @@
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="mt-16 bg-gray-800/50 backdrop-blur-sm rounded-xl p-8 border border-gray-700"
+//             className="p-8 mt-16 border border-gray-700 bg-gray-800/50 backdrop-blur-sm rounded-xl"
 //           >
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+//             <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
 //               {[
 //                 { value: "99%", label: "Satisfaction client", icon: Heart, color: "text-rose-400" },
 //                 { value: "24h", label: "Livraison express", icon: Truck, color: "text-blue-400" },
@@ -3858,10 +3858,10 @@
 //                   className="text-center group"
 //                 >
 //                   <div className={`text-2xl md:text-3xl font-bold ${stat.color} mb-2 flex items-center justify-center gap-2`}>
-//                     <stat.icon className="h-6 w-6" />
+//                     <stat.icon className="w-6 h-6" />
 //                     {stat.value}
 //                   </div>
-//                   <div className="text-sm text-gray-400 font-medium">{stat.label}</div>
+//                   <div className="text-sm font-medium text-gray-400">{stat.label}</div>
 //                 </motion.div>
 //               ))}
 //             </div>
@@ -3871,31 +3871,31 @@
 
 //       {/* Section: Processus Rigoureux */}
 //       <section className="py-20 bg-gradient-to-b from-gray-800 to-gray-900">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 20 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="text-center mb-16"
+//             className="mb-16 text-center"
 //           >
-//             <div className="inline-flex items-center gap-2 text-emerald-400 mb-4">
-//               <AwardIcon className="h-5 w-5" />
-//               <span className="font-semibold text-sm uppercase tracking-wider">Artisanat d'Excellence</span>
+//             <div className="inline-flex items-center gap-2 mb-4 text-emerald-400">
+//               <AwardIcon className="w-5 h-5" />
+//               <span className="text-sm font-semibold tracking-wider uppercase">Artisanat d'Excellence</span>
 //             </div>
-//             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+//             <h2 className="mb-6 text-3xl font-bold text-white md:text-4xl">
 //               Un processus{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">
 //                 d'excellence
 //               </span>
 //             </h2>
-//             <p className="text-gray-300 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-gray-300">
 //               Chaque étape de création reflète notre engagement pour une qualité irréprochable
 //             </p>
 //           </motion.div>
 
 //           {/* Timeline */}
 //           <div className="relative">
-//             <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-gradient-to-b from-transparent via-gray-600 to-transparent" />
+//             <div className="absolute hidden w-px h-full transform -translate-x-1/2 lg:block left-1/2 bg-gradient-to-b from-transparent via-gray-600 to-transparent" />
 
 //             <div className="space-y-24">
 //               {processSteps.map((step, index) => (
@@ -3915,9 +3915,9 @@
 //                       <div className="flex items-center gap-4 mb-8">
 //                         <div className={`relative w-14 h-14 rounded-full bg-gradient-to-r ${step.color} flex items-center justify-center shadow-xl`}>
 //                           <span className="text-xl font-bold text-white">{step.step}</span>
-//                           <div className="absolute inset-0 rounded-full border-2 border-white/20 animate-pulse" />
+//                           <div className="absolute inset-0 border-2 rounded-full border-white/20 animate-pulse" />
 //                         </div>
-//                         <div className="h-px flex-1 bg-gradient-to-r from-gray-600/50 to-transparent" />
+//                         <div className="flex-1 h-px bg-gradient-to-r from-gray-600/50 to-transparent" />
 //                       </div>
 
 //                       <div className="mb-8">
@@ -3929,7 +3929,7 @@
 //                             {step.title}
 //                           </h3>
 //                         </div>
-//                         <p className="text-gray-300 leading-relaxed">
+//                         <p className="leading-relaxed text-gray-300">
 //                           {step.description}
 //                         </p>
 //                       </div>
@@ -3938,7 +3938,7 @@
 //                         {step.features.map((feature, i) => (
 //                           <div key={i} className="flex items-center gap-3">
 //                             <div className={`w-2 h-2 rounded-full bg-gradient-to-r ${step.color}`} />
-//                             <span className="text-gray-200 font-medium">{feature}</span>
+//                             <span className="font-medium text-gray-200">{feature}</span>
 //                           </div>
 //                         ))}
 //                       </div>
@@ -3946,18 +3946,18 @@
 //                   </div>
 
 //                   {/* Image */}
-//                   <div className="flex-1 relative">
+//                   <div className="relative flex-1">
 //                     <motion.div
 //                       whileHover={{ scale: 1.02 }}
 //                       transition={{ duration: 0.3 }}
 //                       className="relative group"
 //                     >
 //                       <div className={`absolute -inset-4 rounded-3xl bg-gradient-to-r ${step.color} opacity-10 blur-xl group-hover:opacity-20 transition-opacity`} />
-//                       <div className="relative rounded-xl overflow-hidden shadow-2xl border border-gray-700">
+//                       <div className="relative overflow-hidden border border-gray-700 shadow-2xl rounded-xl">
 //                         <img
 //                           src={step.image}
 //                           alt={step.title}
-//                           className="w-full h-72 lg:h-80 object-cover group-hover:scale-105 transition-transform duration-700"
+//                           className="object-cover w-full transition-transform duration-700 h-72 lg:h-80 group-hover:scale-105"
 //                         />
 //                         <div className="absolute inset-0 bg-gradient-to-t from-gray-900/40 via-transparent to-transparent" />
 //                       </div>
@@ -3971,38 +3971,38 @@
 //       </section>
 
 //       {/* Section: Soins sur Mesure */}
-//       <section className="py-20 relative overflow-hidden bg-gradient-to-b from-gray-900 to-gray-800">
+//       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-gray-900 to-gray-800">
 //         {/* Éléments décoratifs */}
-//         <div className="absolute top-20 left-10 w-64 h-64 bg-emerald-500/5 rounded-full blur-3xl" />
-//         <div className="absolute bottom-20 right-10 w-80 h-80 bg-teal-500/5 rounded-full blur-3xl" />
+//         <div className="absolute w-64 h-64 rounded-full top-20 left-10 bg-emerald-500/5 blur-3xl" />
+//         <div className="absolute rounded-full bottom-20 right-10 w-80 h-80 bg-teal-500/5 blur-3xl" />
         
-//         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="relative px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 20 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="text-center mb-16"
+//             className="mb-16 text-center"
 //           >
-//             <div className="inline-flex items-center gap-2 bg-gray-800/50 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-gray-700">
-//               <Flower className="h-5 w-5 text-emerald-400" />
+//             <div className="inline-flex items-center gap-2 px-6 py-3 mb-6 border border-gray-700 rounded-full bg-gray-800/50 backdrop-blur-sm">
+//               <Flower className="w-5 h-5 text-emerald-400" />
 //               <span className="font-semibold text-gray-200">Collections Exclusives</span>
 //             </div>
             
-//             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-8">
+//             <h2 className="mb-8 text-3xl font-bold text-white md:text-4xl lg:text-5xl">
 //               Des soins{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">
 //                 sur mesure
 //               </span>
 //             </h2>
             
-//             <p className="text-gray-300 max-w-3xl mx-auto leading-relaxed">
+//             <p className="max-w-3xl mx-auto leading-relaxed text-gray-300">
 //               Découvrez nos collections spécialement formulées pour répondre 
 //               aux besoins spécifiques de chaque type de peau
 //             </p>
 //           </motion.div>
 
 //           {/* Grid des catégories */}
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
 //             {categories.map((category, index) => (
 //               <motion.div
 //                 key={category.name}
@@ -4010,12 +4010,12 @@
 //                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
 //                 viewport={{ once: true }}
 //                 transition={{ duration: 0.5, delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative h-full bg-gray-800 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 border border-gray-700">
+//                 <div className="relative h-full overflow-hidden transition-all duration-500 bg-gray-800 border border-gray-700 rounded-xl hover:shadow-2xl">
 //                   {/* Badge de quantité */}
-//                   <div className="absolute top-4 left-4 z-20">
-//                     <div className="bg-gray-900/90 backdrop-blur-sm rounded-full px-4 py-2 shadow-lg border border-gray-700">
+//                   <div className="absolute z-20 top-4 left-4">
+//                     <div className="px-4 py-2 border border-gray-700 rounded-full shadow-lg bg-gray-900/90 backdrop-blur-sm">
 //                       <span className="text-sm font-bold text-white">
 //                         {category.products} produits
 //                       </span>
@@ -4027,24 +4027,24 @@
 //                     <img
 //                       src={category.image}
 //                       alt={category.name}
-//                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
 //                       loading="lazy"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-gray-900/50 via-gray-900/20 to-transparent" />
                     
 //                     {/* Icon */}
 //                     <div className={`absolute bottom-4 left-4 w-12 h-12 rounded-xl bg-gradient-to-r ${category.color} flex items-center justify-center shadow-2xl`}>
-//                       <category.icon className="h-6 w-6 text-white" />
+//                       <category.icon className="w-6 h-6 text-white" />
 //                     </div>
 //                   </div>
 
 //                   {/* Contenu */}
 //                   <div className="p-6">
-//                     <h3 className="text-xl font-bold text-white mb-4 group-hover:text-emerald-300 transition-colors">
+//                     <h3 className="mb-4 text-xl font-bold text-white transition-colors group-hover:text-emerald-300">
 //                       {category.name}
 //                     </h3>
                     
-//                     <p className="text-gray-400 mb-6 leading-relaxed text-sm">
+//                     <p className="mb-6 text-sm leading-relaxed text-gray-400">
 //                       {category.description}
 //                     </p>
 
@@ -4054,7 +4054,7 @@
 //                         {category.features.map((feature, i) => (
 //                           <span
 //                             key={i}
-//                             className="px-3 py-1 bg-gray-900/50 rounded-full text-xs font-medium text-gray-300 border border-gray-700"
+//                             className="px-3 py-1 text-xs font-medium text-gray-300 border border-gray-700 rounded-full bg-gray-900/50"
 //                           >
 //                             {feature}
 //                           </span>
@@ -4064,15 +4064,15 @@
 
 //                     {/* CTA */}
 //                     <Link to={category.path}>
-//                       <div className="flex items-center justify-between p-4 bg-gray-900/30 rounded-lg group-hover:bg-emerald-500/10 transition-all duration-300 border border-gray-700 group-hover:border-emerald-400/30">
+//                       <div className="flex items-center justify-between p-4 transition-all duration-300 border border-gray-700 rounded-lg bg-gray-900/30 group-hover:bg-emerald-500/10 group-hover:border-emerald-400/30">
 //                         <div>
-//                           <div className="text-sm text-gray-400 mb-1">Découvrir</div>
+//                           <div className="mb-1 text-sm text-gray-400">Découvrir</div>
 //                           <div className="text-base font-bold text-white">
 //                             {category.name}
 //                           </div>
 //                         </div>
-//                         <div className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center shadow-md group-hover:bg-emerald-500 group-hover:text-white transition-colors duration-300">
-//                           <ArrowRight className="h-4 w-4" />
+//                         <div className="flex items-center justify-center w-10 h-10 transition-colors duration-300 bg-gray-800 rounded-full shadow-md group-hover:bg-emerald-500 group-hover:text-white">
+//                           <ArrowRight className="w-4 h-4" />
 //                         </div>
 //                       </div>
 //                     </Link>
@@ -4086,24 +4086,24 @@
 
 //       {/* Section: Best Sellers */}
 //       <section className="py-20 bg-gray-900">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <div className="inline-flex items-center gap-2 text-amber-400 mb-4">
-//               <Star className="h-5 w-5 fill-current" />
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <div className="inline-flex items-center gap-2 mb-4 text-amber-400">
+//               <Star className="w-5 h-5 fill-current" />
 //               <span className="font-semibold">Les Préférés</span>
 //             </div>
-//             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+//             <h2 className="mb-6 text-3xl font-bold text-white md:text-4xl">
 //               Nos{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-400">
 //                 Best-Sellers
 //               </span>
 //             </h2>
-//             <p className="text-gray-300 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-gray-300">
 //               Les produits que nos clientes adorent et recommandent
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 //             {featuredProducts.map((product, index) => (
 //               <motion.div
 //                 key={product.id}
@@ -4111,15 +4111,15 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative bg-gray-800 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 border border-gray-700">
+//                 <div className="relative overflow-hidden transition-all duration-500 bg-gray-800 border border-gray-700 rounded-xl hover:shadow-2xl">
 //                   {/* Badges */}
-//                   <div className="absolute top-4 left-4 z-10 flex gap-2">
+//                   <div className="absolute z-10 flex gap-2 top-4 left-4">
 //                     {product.badges.map((badge, i) => (
 //                       <span
 //                         key={i}
-//                         className="px-3 py-1 bg-gray-900/90 backdrop-blur-sm rounded-full text-xs font-semibold text-white border border-gray-700"
+//                         className="px-3 py-1 text-xs font-semibold text-white border border-gray-700 rounded-full bg-gray-900/90 backdrop-blur-sm"
 //                       >
 //                         {badge}
 //                       </span>
@@ -4131,14 +4131,14 @@
 //                     <img
 //                       src={product.image}
 //                       alt={product.name}
-//                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-gray-900/30 to-transparent" />
                     
 //                     {/* Rating */}
-//                     <div className="absolute bottom-4 right-4 bg-gray-900/90 backdrop-blur-sm rounded-full px-3 py-1 border border-gray-700">
+//                     <div className="absolute px-3 py-1 border border-gray-700 rounded-full bottom-4 right-4 bg-gray-900/90 backdrop-blur-sm">
 //                       <div className="flex items-center gap-1">
-//                         <Star className="h-4 w-4 text-amber-400 fill-current" />
+//                         <Star className="w-4 h-4 fill-current text-amber-400" />
 //                         <span className="font-bold text-white">{product.rating}</span>
 //                         <span className="text-xs text-gray-400">({product.reviews})</span>
 //                       </div>
@@ -4147,10 +4147,10 @@
 
 //                   {/* Content */}
 //                   <div className="p-6">
-//                     <div className="text-sm text-emerald-400 font-semibold mb-2">
+//                     <div className="mb-2 text-sm font-semibold text-emerald-400">
 //                       {product.category}
 //                     </div>
-//                     <h3 className="text-lg font-bold text-white mb-3">
+//                     <h3 className="mb-3 text-lg font-bold text-white">
 //                       {product.name}
 //                     </h3>
                     
@@ -4159,7 +4159,7 @@
 //                       {product.features.map((feature, i) => (
 //                         <span
 //                           key={i}
-//                           className="px-3 py-1 bg-gray-900/50 rounded-full text-xs text-gray-300 border border-gray-700"
+//                           className="px-3 py-1 text-xs text-gray-300 border border-gray-700 rounded-full bg-gray-900/50"
 //                         >
 //                           {feature}
 //                         </span>
@@ -4178,9 +4178,9 @@
 //                       </div>
 //                       <Button
 //                         variant="primary"
-//                         className="bg-gradient-to-r from-gray-700 to-gray-600 hover:from-gray-600 hover:to-gray-500 text-sm px-4 py-2"
+//                         className="px-4 py-2 text-sm bg-gradient-to-r from-gray-700 to-gray-600 hover:from-gray-600 hover:to-gray-500"
 //                       >
-//                         <ShoppingBag className="h-4 w-4 mr-2" />
+//                         <ShoppingBag className="w-4 h-4 mr-2" />
 //                         Ajouter
 //                       </Button>
 //                     </div>
@@ -4191,14 +4191,14 @@
 //           </div>
 
 //           {/* View all products */}
-//           <div className="text-center mt-12">
+//           <div className="mt-12 text-center">
 //             <Link to="/produits">
 //               <Button
 //                 variant="outline"
-//                 className="border border-gray-600 text-white hover:bg-gray-800 hover:border-gray-500 px-6 py-3"
+//                 className="px-6 py-3 text-white border border-gray-600 hover:bg-gray-800 hover:border-gray-500"
 //               >
 //                 Voir tous les produits
-//                 <ArrowRight className="ml-2 h-4 w-4" />
+//                 <ArrowRight className="w-4 h-4 ml-2" />
 //               </Button>
 //             </Link>
 //           </div>
@@ -4207,20 +4207,20 @@
 
 //       {/* Section: Testimonials */}
 //       <section className="py-20 bg-gradient-to-b from-gray-800 to-gray-900">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
-//             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
+//             <h2 className="mb-6 text-3xl font-bold text-white md:text-4xl">
 //               Ils{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">
 //                 Recommandent
 //               </span>
 //             </h2>
-//             <p className="text-gray-300 max-w-2xl mx-auto">
+//             <p className="max-w-2xl mx-auto text-gray-300">
 //               Les témoignages de notre communauté de clientes satisfaites
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
 //             {testimonials.map((testimonial, index) => (
 //               <motion.div
 //                 key={testimonial.name}
@@ -4230,9 +4230,9 @@
 //                 transition={{ delay: index * 0.2 }}
 //                 className="relative"
 //               >
-//                 <div className="bg-gray-800 rounded-xl p-6 hover:shadow-2xl transition-all duration-300 border border-gray-700 h-full">
+//                 <div className="h-full p-6 transition-all duration-300 bg-gray-800 border border-gray-700 rounded-xl hover:shadow-2xl">
 //                   {/* Quote icon */}
-//                   <div className="text-emerald-400/20 mb-6">
+//                   <div className="mb-6 text-emerald-400/20">
 //                     <svg className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
 //                       <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
 //                     </svg>
@@ -4241,23 +4241,23 @@
 //                   {/* Rating */}
 //                   <div className="flex mb-4">
 //                     {[...Array(testimonial.rating)].map((_, i) => (
-//                       <Star key={i} className="h-4 w-4 text-amber-400 fill-current mr-1" />
+//                       <Star key={i} className="w-4 h-4 mr-1 fill-current text-amber-400" />
 //                     ))}
 //                   </div>
                   
 //                   {/* Content */}
-//                   <p className="text-gray-300 mb-6 italic">
+//                   <p className="mb-6 italic text-gray-300">
 //                     "{testimonial.content}"
 //                   </p>
                   
 //                   {/* Author */}
 //                   <div className="flex items-center gap-4">
 //                     <div className="w-10 h-10 rounded-full overflow-hidden bg-gradient-to-r from-emerald-500 to-teal-500 p-0.5">
-//                       <div className="w-full h-full rounded-full bg-gray-800">
+//                       <div className="w-full h-full bg-gray-800 rounded-full">
 //                         <img
 //                           src={testimonial.avatar}
 //                           alt={testimonial.name}
-//                           className="w-full h-full object-cover rounded-full"
+//                           className="object-cover w-full h-full rounded-full"
 //                         />
 //                       </div>
 //                     </div>
@@ -4275,13 +4275,13 @@
 
 //       {/* Section: CTA Final */}
 //       <section className="py-20 bg-gradient-to-br from-gray-900 to-gray-950">
-//         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+//         <div className="max-w-6xl px-4 mx-auto text-center sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
 //           >
-//             <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
+//             <h2 className="mb-8 text-3xl font-bold text-white md:text-4xl">
 //               Prête à révéler{' '}
 //               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">
 //                 votre éclat
@@ -4289,17 +4289,17 @@
 //               {' '}?
 //             </h2>
             
-//             <p className="text-lg text-gray-300 mb-12 max-w-3xl mx-auto">
+//             <p className="max-w-3xl mx-auto mb-12 text-lg text-gray-300">
 //               Rejoignez des milliers de femmes qui ont déjà fait le choix 
 //               d'une beauté naturelle d'exception
 //             </p>
             
-//             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+//             <div className="flex flex-col justify-center gap-4 mb-12 sm:flex-row">
 //               <Link to="/produits">
 //                 <Button
-//                   className="bg-gradient-to-r from-gray-800 to-gray-700 hover:from-gray-700 hover:to-gray-600 text-white px-8 py-4 font-medium rounded-lg"
+//                   className="px-8 py-4 font-medium text-white rounded-lg bg-gradient-to-r from-gray-800 to-gray-700 hover:from-gray-700 hover:to-gray-600"
 //                 >
-//                   <ShoppingBag className="h-5 w-5 mr-2" />
+//                   <ShoppingBag className="w-5 h-5 mr-2" />
 //                   Découvrir la collection
 //                 </Button>
 //               </Link>
@@ -4307,16 +4307,16 @@
 //               <a href="https://wa.me/+2250701781701" target="_blank" rel="noopener noreferrer">
 //                 <Button
 //                   variant="outline"
-//                   className="border border-gray-600 text-white hover:bg-gray-800 hover:border-gray-500 px-8 py-4 font-medium rounded-lg"
+//                   className="px-8 py-4 font-medium text-white border border-gray-600 rounded-lg hover:bg-gray-800 hover:border-gray-500"
 //                 >
-//                   <MessageCircle className="h-5 w-5 mr-2" />
+//                   <MessageCircle className="w-5 h-5 mr-2" />
 //                   Discuter avec un expert
 //                 </Button>
 //               </a>
 //             </div>
             
 //             {/* Garanties */}
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto pt-12 border-t border-gray-800">
+//             <div className="grid max-w-4xl grid-cols-2 gap-6 pt-12 mx-auto border-t border-gray-800 md:grid-cols-4">
 //               {[
 //                 { icon: ShieldCheck, text: "Satisfait ou remboursé 30 jours", color: "text-emerald-400" },
 //                 { icon: Truck, text: "Livraison offerte dès 50€", color: "text-blue-400" },
@@ -4325,7 +4325,7 @@
 //               ].map((guarantee, index) => (
 //                 <div key={index} className="flex flex-col items-center">
 //                   <guarantee.icon className={`h-6 w-6 mb-3 ${guarantee.color}`} />
-//                   <span className="text-sm text-gray-400 text-center">{guarantee.text}</span>
+//                   <span className="text-sm text-center text-gray-400">{guarantee.text}</span>
 //                 </div>
 //               ))}
 //             </div>
@@ -4775,16 +4775,16 @@
 //       >
 //         <button
 //           onClick={onClose}
-//           className="absolute top-4 right-4 z-10 p-2 rounded-full bg-white hover:bg-gray-50 shadow-lg transition-colors border border-gray-200"
+//           className="absolute z-10 p-2 transition-colors bg-white border border-gray-200 rounded-full shadow-lg top-4 right-4 hover:bg-gray-50"
 //         >
-//           <X className="h-5 w-5 text-gray-700" />
+//           <X className="w-5 h-5 text-gray-700" />
 //         </button>
 
 //         <div className="h-64 overflow-hidden">
 //           <img
 //             src={feature.image}
 //             alt={feature.title}
-//             className="w-full h-full object-cover"
+//             className="object-cover w-full h-full"
 //           />
 //           <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
 //           <div className="absolute bottom-6 left-6">
@@ -4795,12 +4795,12 @@
 //         </div>
 
 //         <div className="p-8">
-//           <h3 className="text-2xl font-bold text-gray-900 mb-3">{feature.title}</h3>
-//           <p className="text-gray-600 mb-8 text-lg leading-relaxed">{feature.description}</p>
+//           <h3 className="mb-3 text-2xl font-bold text-gray-900">{feature.title}</h3>
+//           <p className="mb-8 text-lg leading-relaxed text-gray-600">{feature.description}</p>
 
 //           <div className="space-y-6">
 //             <div>
-//               <h4 className="font-semibold text-gray-900 mb-4 text-lg">Avantages Premium :</h4>
+//               <h4 className="mb-4 text-lg font-semibold text-gray-900">Avantages Premium :</h4>
 //               <div className="space-y-3">
 //                 {feature.details.map((detail, index) => (
 //                   <div key={index} className="flex items-start gap-3">
@@ -4812,7 +4812,7 @@
 //             </div>
 
 //             <div className="pt-6 border-t border-gray-200">
-//               <h4 className="font-semibold text-gray-900 mb-3">Notre Engagement :</h4>
+//               <h4 className="mb-3 font-semibold text-gray-900">Notre Engagement :</h4>
 //               <p className="text-gray-600">
 //                 Chez Petal, nous redéfinissons l'excellence en cosmétique naturelle avec une attention particulière aux détails, garantissant une expérience premium à chaque étape.
 //               </p>
@@ -4822,7 +4822,7 @@
 //           <div className="flex gap-4 mt-8">
 //             <Button 
 //               variant="outline" 
-//               className="flex-1 border-gray-300 text-gray-700 hover:bg-gray-50"
+//               className="flex-1 text-gray-700 border-gray-300 hover:bg-gray-50"
 //               onClick={onClose}
 //             >
 //               Fermer
@@ -4839,7 +4839,7 @@
 //   )
 
 //   return (
-//     <div className="min-h-screen bg-white overflow-hidden">
+//     <div className="min-h-screen overflow-hidden bg-white">
 //       {/* Carrousel Header */}
 //       <section className="relative h-screen overflow-hidden">
 //         {/* Carrousel */}
@@ -4862,7 +4862,7 @@
 //                 <img
 //                   src={slide.image}
 //                   alt={slide.title}
-//                   className="w-full h-full object-cover"
+//                   className="object-cover w-full h-full"
 //                   style={{ objectPosition: 'center center' }}
 //                   loading="eager"
 //                 />
@@ -4873,8 +4873,8 @@
 //               </div>
 
 //               {/* Contenu */}
-//               <div className="relative h-full flex items-center">
-//                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+//               <div className="relative flex items-center h-full">
+//                 <div className="w-full px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //                   <motion.div
 //                     initial={{ opacity: 0, y: 30 }}
 //                     animate={{ opacity: 1, y: 0 }}
@@ -4889,10 +4889,10 @@
 //                       className="inline-flex items-center gap-2.5 bg-white/95 backdrop-blur-md rounded-full px-5 py-2 mb-8 border border-white/30 shadow-lg"
 //                     >
 //                       <div className="relative">
-//                         <div className="w-2 h-2 bg-gradient-to-r from-emerald-400 to-emerald-600 rounded-full animate-pulse" />
-//                         <div className="absolute inset-0 w-2 h-2 bg-emerald-400 rounded-full animate-ping opacity-75" />
+//                         <div className="w-2 h-2 rounded-full bg-gradient-to-r from-emerald-400 to-emerald-600 animate-pulse" />
+//                         <div className="absolute inset-0 w-2 h-2 rounded-full opacity-75 bg-emerald-400 animate-ping" />
 //                       </div>
-//                       <span className="text-gray-800 font-semibold text-xs uppercase tracking-wider">
+//                       <span className="text-xs font-semibold tracking-wider text-gray-800 uppercase">
 //                         Collection Premium
 //                       </span>
 //                       <span className="px-2.5 py-0.5 bg-primary text-white text-[10px] font-bold rounded-full">
@@ -4905,7 +4905,7 @@
 //                       initial={{ opacity: 0, y: 25 }}
 //                       animate={{ opacity: 1, y: 0 }}
 //                       transition={{ delay: 0.7 }}
-//                       className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-4 sm:mb-6 leading-tight tracking-tight"
+//                       className="mb-4 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl sm:mb-6"
 //                     >
 //                       <span className="block mb-2 text-white drop-shadow-lg sm:drop-shadow-2xl">
 //                         {slide.title}
@@ -4924,7 +4924,7 @@
 //                       initial={{ opacity: 0 }}
 //                       animate={{ opacity: 1 }}
 //                       transition={{ delay: 0.9 }}
-//                       className="text-sm sm:text-base md:text-lg lg:text-xl text-white/90 sm:text-white/95 mb-6 sm:mb-8 md:mb-10 leading-relaxed max-w-xl font-light"
+//                       className="max-w-xl mb-6 text-sm font-light leading-relaxed sm:text-base md:text-lg lg:text-xl text-white/90 sm:text-white/95 sm:mb-8 md:mb-10"
 //                     >
 //                       {slide.subtitle}
 //                     </motion.p>
@@ -4940,7 +4940,7 @@
 //                         <motion.div
 //                           whileHover={{ scale: 1.05, y: -2 }}
 //                           whileTap={{ scale: 0.95 }}
-//                           className="group relative overflow-hidden"
+//                           className="relative overflow-hidden group"
 //                         >
 //                           <div className="relative px-4 py-2.5 sm:px-5 sm:py-3 md:px-6 md:py-3.5 bg-primary text-white font-medium sm:font-semibold text-xs sm:text-sm rounded-lg sm:rounded-xl shadow-lg sm:shadow-xl hover:shadow-xl sm:hover:shadow-2xl transition-all duration-500 hover:bg-primary/90">
 //                             <span className="relative z-10 flex items-center justify-center gap-2 sm:gap-2.5">
@@ -4961,7 +4961,7 @@
 //                           <div className="px-4 py-2.5 sm:px-5 sm:py-3 md:px-6 md:py-3.5 bg-white/95 backdrop-blur-md border border-white/30 hover:bg-white text-gray-800 font-medium sm:font-semibold text-xs sm:text-sm rounded-lg sm:rounded-xl shadow-md sm:shadow-lg hover:shadow-lg sm:hover:shadow-xl transition-all duration-300">
 //                             <div className="flex items-center justify-center gap-2 sm:gap-2.5">
 //                               <MessageCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-//                               <span className="hidden sm:inline tracking-wide">WhatsApp</span>
+//                               <span className="hidden tracking-wide sm:inline">WhatsApp</span>
 //                               <span className="sm:hidden">WA</span>
 //                             </div>
 //                           </div>
@@ -4976,7 +4976,7 @@
 //         </div>
 
 //         {/* Contrôles du carrousel sur les côtés - Petits boutons premium */}
-//         <div className="absolute inset-y-0 left-4 right-4 flex items-center justify-between z-10 pointer-events-none">
+//         <div className="absolute inset-y-0 z-10 flex items-center justify-between pointer-events-none left-4 right-4">
 //           <motion.button
 //             onClick={prevSlide}
 //             whileHover={{ scale: 1.1, x: -2 }}
@@ -4984,7 +4984,7 @@
 //             className="p-2.5 rounded-xl bg-white/95 backdrop-blur-md border border-white/30 hover:border-primary/30 hover:shadow-xl transition-all pointer-events-auto group"
 //             aria-label="Précédent"
 //           >
-//             <ChevronLeft className="h-4 w-4 text-gray-700 group-hover:text-primary transition-colors" />
+//             <ChevronLeft className="w-4 h-4 text-gray-700 transition-colors group-hover:text-primary" />
 //           </motion.button>
 
 //           <motion.button
@@ -4994,7 +4994,7 @@
 //             className="p-2.5 rounded-xl bg-white/95 backdrop-blur-md border border-white/30 hover:border-primary/30 hover:shadow-xl transition-all pointer-events-auto group"
 //             aria-label="Suivant"
 //           >
-//             <ChevronRightIcon className="h-4 w-4 text-gray-700 group-hover:text-primary transition-colors" />
+//             <ChevronRightIcon className="w-4 h-4 text-gray-700 transition-colors group-hover:text-primary" />
 //           </motion.button>
 //         </div>
 
@@ -5019,28 +5019,28 @@
 
 //       {/* Section: Best Sellers */}
 //       <section className="py-20 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
 //             <motion.div 
 //               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
 //               whileHover={{ scale: 1.05 }}
 //             >
-//               <Star className="h-4 w-4 text-amber-500 fill-current" />
-//               <span className="font-bold text-xs uppercase tracking-wider text-amber-700">Les Préférés</span>
+//               <Star className="w-4 h-4 fill-current text-amber-500" />
+//               <span className="text-xs font-bold tracking-wider uppercase text-amber-700">Les Préférés</span>
 //             </motion.div>
-//             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+//             <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
 //               <span className="block mb-2">Nos</span>
 //               <span className="block text-primary">
 //                 Best-Sellers
 //               </span>
 //             </h2>
 //             <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-//             <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+//             <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
 //               Les produits que nos clientes adorent et recommandent
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 //             {featuredProducts.map((product, index) => (
 //               <motion.div
 //                 key={product.id}
@@ -5048,15 +5048,15 @@
 //                 whileInView={{ opacity: 1, y: 0 }}
 //                 viewport={{ once: true }}
 //                 transition={{ delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 border border-gray-200">
+//                 <div className="relative overflow-hidden transition-all duration-500 bg-white border border-gray-200 shadow-lg rounded-xl hover:shadow-xl">
 //                   {/* Badges */}
-//                   <div className="absolute top-4 left-4 z-10 flex gap-2">
+//                   <div className="absolute z-10 flex gap-2 top-4 left-4">
 //                     {product.badges.map((badge, i) => (
 //                       <span
 //                         key={i}
-//                         className="px-3 py-1 bg-white/95 backdrop-blur-sm rounded-full text-xs font-semibold text-gray-800 border border-gray-200"
+//                         className="px-3 py-1 text-xs font-semibold text-gray-800 border border-gray-200 rounded-full bg-white/95 backdrop-blur-sm"
 //                       >
 //                         {badge}
 //                       </span>
@@ -5068,14 +5068,14 @@
 //                     <img
 //                       src={product.image}
 //                       alt={product.name}
-//                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent" />
                     
 //                     {/* Rating */}
-//                     <div className="absolute bottom-4 right-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 border border-gray-200">
+//                     <div className="absolute px-3 py-1 border border-gray-200 rounded-full bottom-4 right-4 bg-white/95 backdrop-blur-sm">
 //                       <div className="flex items-center gap-1">
-//                         <Star className="h-4 w-4 text-amber-400 fill-current" />
+//                         <Star className="w-4 h-4 fill-current text-amber-400" />
 //                         <span className="font-bold text-gray-900">{product.rating}</span>
 //                         <span className="text-xs text-gray-600">({product.reviews})</span>
 //                       </div>
@@ -5084,10 +5084,10 @@
 
 //                   {/* Content */}
 //                   <div className="p-6">
-//                     <div className="text-sm text-primary font-semibold mb-2">
+//                     <div className="mb-2 text-sm font-semibold text-primary">
 //                       {product.category}
 //                     </div>
-//                     <h3 className="text-lg font-bold text-gray-900 mb-3">
+//                     <h3 className="mb-3 text-lg font-bold text-gray-900">
 //                       {product.name}
 //                     </h3>
                     
@@ -5096,7 +5096,7 @@
 //                       {product.features.map((feature, i) => (
 //                         <span
 //                           key={i}
-//                           className="px-3 py-1 bg-gray-50 rounded-full text-xs text-gray-600 border border-gray-200"
+//                           className="px-3 py-1 text-xs text-gray-600 border border-gray-200 rounded-full bg-gray-50"
 //                         >
 //                           {feature}
 //                         </span>
@@ -5151,7 +5151,7 @@
 //           </div>
 
 //           {/* View all products */}
-//           <div className="text-center mt-12">
+//           <div className="mt-12 text-center">
 //             <Link to="/produits">
 //               <motion.div
 //                 whileHover={{ scale: 1.05, y: -2 }}
@@ -5159,11 +5159,11 @@
 //               >
 //                 <Button
 //                   variant="outline"
-//                   className="border-2 border-gray-300 text-gray-800 hover:bg-gray-50 hover:border-primary/30 px-6 py-3 font-semibold rounded-xl shadow-sm hover:shadow-md transition-all"
+//                   className="px-6 py-3 font-semibold text-gray-800 transition-all border-2 border-gray-300 shadow-sm hover:bg-gray-50 hover:border-primary/30 rounded-xl hover:shadow-md"
 //                 >
 //                   <span className="flex items-center gap-2">
 //                     Voir tous les produits
-//                     <ArrowRight className="h-4 w-4" />
+//                     <ArrowRight className="w-4 h-4" />
 //                   </span>
 //                 </Button>
 //               </motion.div>
@@ -5174,35 +5174,35 @@
 
 //       {/* Section: Processus Rigoureux */}
 //       <section className="py-20 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 20 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="text-center mb-16"
+//             className="mb-16 text-center"
 //           >
 //             <motion.div 
 //               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
 //               whileHover={{ scale: 1.05 }}
 //             >
-//               <AwardIcon className="h-4 w-4 text-primary" />
-//               <span className="font-bold text-xs uppercase tracking-wider text-primary">Artisanat d'Excellence</span>
+//               <AwardIcon className="w-4 h-4 text-primary" />
+//               <span className="text-xs font-bold tracking-wider uppercase text-primary">Artisanat d'Excellence</span>
 //             </motion.div>
-//             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+//             <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
 //               <span className="block mb-2">Un processus</span>
 //               <span className="block text-primary">
 //                 d'excellence
 //               </span>
 //             </h2>
 //             <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-//             <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+//             <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
 //               Chaque étape de création reflète notre engagement pour une qualité irréprochable
 //             </p>
 //           </motion.div>
 
 //           {/* Timeline */}
 //           <div className="relative">
-//             <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-gray-300" />
+//             <div className="absolute hidden w-px h-full transform -translate-x-1/2 bg-gray-300 lg:block left-1/2" />
 
 //             <div className="space-y-24">
 //               {processSteps.map((step, index) => (
@@ -5222,9 +5222,9 @@
 //                       <div className="flex items-center gap-4 mb-8">
 //                         <div className={`relative w-14 h-14 rounded-full bg-primary flex items-center justify-center shadow-lg`}>
 //                           <span className="text-xl font-bold text-white">{step.step}</span>
-//                           <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-pulse" />
+//                           <div className="absolute inset-0 border-2 rounded-full border-white/30 animate-pulse" />
 //                         </div>
-//                         <div className="h-px flex-1 bg-gray-300" />
+//                         <div className="flex-1 h-px bg-gray-300" />
 //                       </div>
 
 //                       <div className="mb-8">
@@ -5236,7 +5236,7 @@
 //                             {step.title}
 //                           </h3>
 //                         </div>
-//                         <p className="text-gray-600 leading-relaxed">
+//                         <p className="leading-relaxed text-gray-600">
 //                           {step.description}
 //                         </p>
 //                       </div>
@@ -5245,7 +5245,7 @@
 //                         {step.features.map((feature, i) => (
 //                           <div key={i} className="flex items-center gap-3">
 //                             <div className={`w-2 h-2 rounded-full bg-primary`} />
-//                             <span className="text-gray-700 font-medium">{feature}</span>
+//                             <span className="font-medium text-gray-700">{feature}</span>
 //                           </div>
 //                         ))}
 //                       </div>
@@ -5253,18 +5253,18 @@
 //                   </div>
 
 //                   {/* Image */}
-//                   <div className="flex-1 relative">
+//                   <div className="relative flex-1">
 //                     <motion.div
 //                       whileHover={{ scale: 1.02 }}
 //                       transition={{ duration: 0.3 }}
 //                       className="relative group"
 //                     >
 //                       <div className={`absolute -inset-4 rounded-3xl bg-gradient-to-r ${step.color} opacity-10 blur-xl group-hover:opacity-20 transition-opacity`} />
-//                       <div className="relative rounded-xl overflow-hidden shadow-xl border border-gray-200">
+//                       <div className="relative overflow-hidden border border-gray-200 shadow-xl rounded-xl">
 //                         <img
 //                           src={step.image}
 //                           alt={step.title}
-//                           className="w-full h-72 lg:h-80 object-cover group-hover:scale-105 transition-transform duration-700"
+//                           className="object-cover w-full transition-transform duration-700 h-72 lg:h-80 group-hover:scale-105"
 //                         />
 //                         <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
 //                       </div>
@@ -5278,27 +5278,27 @@
 //       </section>
 
 //       {/* Section: Soins sur Mesure */}
-//       <section className="py-20 relative overflow-hidden bg-white">
+//       <section className="relative py-20 overflow-hidden bg-white">
 //         {/* Éléments décoratifs */}
-//         <div className="absolute top-20 left-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
-//         <div className="absolute bottom-20 right-10 w-80 h-80 bg-emerald-500/5 rounded-full blur-3xl" />
+//         <div className="absolute w-64 h-64 rounded-full top-20 left-10 bg-primary/5 blur-3xl" />
+//         <div className="absolute rounded-full bottom-20 right-10 w-80 h-80 bg-emerald-500/5 blur-3xl" />
         
-//         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+//         <div className="relative px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 20 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="text-center mb-16"
+//             className="mb-16 text-center"
 //           >
 //             <motion.div 
 //               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
 //               whileHover={{ scale: 1.05 }}
 //             >
-//               <Flower className="h-4 w-4 text-primary" />
-//               <span className="font-bold text-xs uppercase tracking-wider text-primary">Collections Exclusives</span>
+//               <Flower className="w-4 h-4 text-primary" />
+//               <span className="text-xs font-bold tracking-wider uppercase text-primary">Collections Exclusives</span>
 //             </motion.div>
             
-//             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-8 leading-tight tracking-tight">
+//             <h2 className="mb-8 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
 //               <span className="block mb-2">Des soins</span>
 //               <span className="block text-primary">
 //                 sur mesure
@@ -5306,14 +5306,14 @@
 //             </h2>
 //             <div className="w-24 h-0.5 bg-primary mx-auto mb-6" />
             
-//             <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed font-light text-lg">
+//             <p className="max-w-3xl mx-auto text-lg font-light leading-relaxed text-gray-600">
 //               Découvrez nos collections spécialement formulées pour répondre 
 //               aux besoins spécifiques de chaque type de peau
 //             </p>
 //           </motion.div>
 
 //           {/* Grid des catégories */}
-//           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
 //             {categories.map((category, index) => (
 //               <motion.div
 //                 key={category.name}
@@ -5321,32 +5321,32 @@
 //                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
 //                 viewport={{ once: true }}
 //                 transition={{ duration: 0.5, delay: index * 0.1 }}
-//                 className="group relative"
+//                 className="relative group"
 //               >
-//                 <div className="relative h-full bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 group">
+//                 <div className="relative h-full overflow-hidden transition-all duration-500 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl group">
 //                   {/* Image */}
 //                   <div className="relative h-64 overflow-hidden">
 //                     <img
 //                       src={category.image}
 //                       alt={category.name}
-//                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+//                       className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
 //                       loading="lazy"
 //                     />
 //                     <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-black/10 to-transparent" />
                     
 //                     {/* Icon moderne */}
-//                     <div className="absolute bottom-6 left-6 w-14 h-14 rounded-2xl bg-white/95 backdrop-blur-md flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300">
+//                     <div className="absolute flex items-center justify-center transition-transform duration-300 shadow-xl bottom-6 left-6 w-14 h-14 rounded-2xl bg-white/95 backdrop-blur-md group-hover:scale-110">
 //                       <category.icon className="h-7 w-7 text-primary" />
 //                     </div>
 //                   </div>
 
 //                   {/* Contenu */}
 //                   <div className="p-6">
-//                     <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+//                     <h3 className="mb-3 text-xl font-bold text-gray-900 transition-colors group-hover:text-primary">
 //                       {category.name}
 //                     </h3>
                     
-//                     <p className="text-gray-600 mb-5 leading-relaxed text-sm">
+//                     <p className="mb-5 text-sm leading-relaxed text-gray-600">
 //                       {category.description}
 //                     </p>
 
@@ -5366,15 +5366,15 @@
 
 //                     {/* CTA moderne */}
 //                     <Link to={category.path}>
-//                       <div className="flex items-center justify-between p-4 bg-gradient-to-r from-primary/5 to-secondary/5 rounded-xl group-hover:from-primary/10 group-hover:to-secondary/10 transition-all duration-300 border border-primary/10 group-hover:border-primary/30">
+//                       <div className="flex items-center justify-between p-4 transition-all duration-300 border bg-gradient-to-r from-primary/5 to-secondary/5 rounded-xl group-hover:from-primary/10 group-hover:to-secondary/10 border-primary/10 group-hover:border-primary/30">
 //                         <div>
-//                           <div className="text-sm font-semibold text-primary mb-1">Découvrir</div>
+//                           <div className="mb-1 text-sm font-semibold text-primary">Découvrir</div>
 //                           <div className="text-sm text-gray-600">
 //                             Voir la collection
 //                           </div>
 //                         </div>
-//                         <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center shadow-md group-hover:bg-primary group-hover:text-white transition-all duration-300 group-hover:scale-110">
-//                           <ArrowRight className="h-4 w-4" />
+//                         <div className="flex items-center justify-center w-10 h-10 transition-all duration-300 bg-white shadow-md rounded-xl group-hover:bg-primary group-hover:text-white group-hover:scale-110">
+//                           <ArrowRight className="w-4 h-4" />
 //                         </div>
 //                       </div>
 //                     </Link>
@@ -5388,8 +5388,8 @@
 
 //       {/* Features Section avec images */}
 //       <section className="py-20 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
 //             <motion.div
 //               initial={{ opacity: 0, y: 20 }}
 //               whileInView={{ opacity: 1, y: 0 }}
@@ -5399,17 +5399,17 @@
 //                 className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
 //                 whileHover={{ scale: 1.05 }}
 //               >
-//                 <Crown className="h-4 w-4 text-primary" />
-//                 <span className="font-bold text-xs uppercase tracking-widest text-primary">Excellence Premium</span>
+//                 <Crown className="w-4 h-4 text-primary" />
+//                 <span className="text-xs font-bold tracking-widest uppercase text-primary">Excellence Premium</span>
 //               </motion.div>
-//               <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+//               <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
 //                 <span className="block mb-2">L'Art de la</span>
 //                 <span className="block text-primary">
 //                   Beauté Naturelle
 //                 </span>
 //               </h2>
 //               <div className="w-24 h-0.5 bg-primary mx-auto mb-6" />
-//               <p className="text-gray-600 max-w-2xl mx-auto text-lg font-light leading-relaxed">
+//               <p className="max-w-2xl mx-auto text-lg font-light leading-relaxed text-gray-600">
 //                 Découvrez notre engagement premium pour votre beauté et bien-être
 //               </p>
 //             </motion.div>
@@ -5419,7 +5419,7 @@
 //           <div className="relative">
 //             <div 
 //               ref={scrollContainerRef}
-//               className="overflow-x-auto overflow-y-visible scrollbar-hide pb-4 -mx-4 px-4 scroll-smooth"
+//               className="px-4 pb-4 -mx-4 overflow-x-auto overflow-y-visible scrollbar-hide scroll-smooth"
 //               onScroll={(e) => {
 //                 const container = e.currentTarget
 //                 const cardWidth = container.querySelector('.feature-card')?.clientWidth || 0
@@ -5442,7 +5442,7 @@
 //                     className="group relative flex-shrink-0 feature-card w-[85vw] sm:w-[380px] lg:w-[420px]"
 //                   >
 //                     <div 
-//                       className="relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 cursor-pointer h-full transform hover:-translate-y-2"
+//                       className="relative h-full overflow-hidden transition-all duration-500 transform bg-white border border-gray-100 shadow-lg cursor-pointer rounded-2xl hover:shadow-2xl hover:-translate-y-2"
 //                       onClick={() => setActiveFeature(index)}
 //                     >
 //                       {/* Image */}
@@ -5450,7 +5450,7 @@
 //                         <img
 //                           src={feature.image}
 //                           alt={feature.title}
-//                           className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700"
+//                           className="object-cover object-center w-full h-full transition-transform duration-700 group-hover:scale-110"
 //                           loading="lazy"
 //                         />
 //                         <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent" />
@@ -5461,21 +5461,21 @@
 //                         </div>
 
 //                         {/* Effet hover sur image */}
-//                         <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+//                         <div className="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent group-hover:opacity-100" />
 //                       </div>
 
 //                       {/* Contenu */}
 //                       <div className="p-5">
 //                         <div className="flex items-start justify-between mb-3">
 //                           <div className="flex-1">
-//                             <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+//                             <h3 className="mb-2 text-lg font-bold text-gray-900 transition-colors group-hover:text-primary">
 //                               {feature.title}
 //                             </h3>
-//                             <p className="text-gray-600 text-xs leading-relaxed line-clamp-2">
+//                             <p className="text-xs leading-relaxed text-gray-600 line-clamp-2">
 //                               {feature.description}
 //                             </p>
 //                           </div>
-//                           <ChevronRight className="h-4 w-4 text-gray-400 group-hover:text-primary transition-colors mt-1 flex-shrink-0" />
+//                           <ChevronRight className="flex-shrink-0 w-4 h-4 mt-1 text-gray-400 transition-colors group-hover:text-primary" />
 //                         </div>
 
 //                         {/* Détails */}
@@ -5487,16 +5487,16 @@
 //                             </div>
 //                           ))}
 //                           <div className="pt-2">
-//                             <span className="text-xs font-medium text-primary inline-flex items-center gap-1">
+//                             <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
 //                               En savoir plus
-//                               <ArrowRight className="h-3 w-3" />
+//                               <ArrowRight className="w-3 h-3" />
 //                             </span>
 //                           </div>
 //                         </div>
 //                       </div>
 
 //                       {/* Effet hover border */}
-//                       <div className="absolute inset-0 border border-transparent group-hover:border-primary/20 rounded-2xl transition-all duration-500 pointer-events-none" />
+//                       <div className="absolute inset-0 transition-all duration-500 border border-transparent pointer-events-none group-hover:border-primary/20 rounded-2xl" />
 //                     </div>
 //                   </motion.div>
 //                 ))}
@@ -5535,9 +5535,9 @@
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
 //             viewport={{ once: true }}
-//             className="mt-16 bg-white rounded-xl p-8 border border-gray-200 shadow-sm"
+//             className="p-8 mt-16 bg-white border border-gray-200 shadow-sm rounded-xl"
 //           >
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+//             <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
 //               {[
 //                 { value: "99%", label: "Satisfaction client", icon: Heart, color: "text-pink-500" },
 //                 { value: "24h", label: "Livraison express", icon: Truck, color: "text-blue-500" },
@@ -5553,10 +5553,10 @@
 //                   className="text-center group"
 //                 >
 //                   <div className={`text-2xl md:text-3xl font-bold ${stat.color} mb-2 flex items-center justify-center gap-2`}>
-//                     <stat.icon className="h-6 w-6" />
+//                     <stat.icon className="w-6 h-6" />
 //                     {stat.value}
 //                   </div>
-//                   <div className="text-sm text-gray-600 font-medium">{stat.label}</div>
+//                   <div className="text-sm font-medium text-gray-600">{stat.label}</div>
 //                 </motion.div>
 //               ))}
 //             </div>
@@ -5566,28 +5566,28 @@
 
 //       {/* Section: Testimonials */}
 //       <section className="py-20 bg-white">
-//         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//           <div className="text-center mb-16">
+//         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+//           <div className="mb-16 text-center">
 //             <motion.div
 //               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
 //               whileHover={{ scale: 1.05 }}
 //             >
-//               <Heart className="h-4 w-4 text-primary fill-current" />
-//               <span className="font-bold text-xs uppercase tracking-wider text-primary">Témoignages</span>
+//               <Heart className="w-4 h-4 fill-current text-primary" />
+//               <span className="text-xs font-bold tracking-wider uppercase text-primary">Témoignages</span>
 //             </motion.div>
-//             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+//             <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
 //               <span className="block mb-2">Ils</span>
 //               <span className="block text-primary">
 //                 Recommandent
 //               </span>
 //             </h2>
 //             <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-//             <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+//             <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
 //               Les témoignages de notre communauté de clientes satisfaites
 //             </p>
 //           </div>
 
-//           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+//           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
 //             {testimonials.map((testimonial, index) => (
 //               <motion.div
 //                 key={testimonial.name}
@@ -5597,9 +5597,9 @@
 //                 transition={{ delay: index * 0.2 }}
 //                 className="relative"
 //               >
-//                 <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-200 h-full">
+//                 <div className="h-full p-6 transition-all duration-300 bg-white border border-gray-200 shadow-lg rounded-xl hover:shadow-xl">
 //                   {/* Quote icon */}
-//                   <div className="text-primary/20 mb-6">
+//                   <div className="mb-6 text-primary/20">
 //                     <svg className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
 //                       <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
 //                     </svg>
@@ -5608,23 +5608,23 @@
 //                   {/* Rating */}
 //                   <div className="flex mb-4">
 //                     {[...Array(testimonial.rating)].map((_, i) => (
-//                       <Star key={i} className="h-4 w-4 text-amber-400 fill-current mr-1" />
+//                       <Star key={i} className="w-4 h-4 mr-1 fill-current text-amber-400" />
 //                     ))}
 //                   </div>
                   
 //                   {/* Content */}
-//                   <p className="text-gray-700 mb-6 italic">
+//                   <p className="mb-6 italic text-gray-700">
 //                     "{testimonial.content}"
 //                   </p>
                   
 //                     {/* Author */}
 //                   <div className="flex items-center gap-4">
 //                     <div className="w-10 h-10 rounded-full overflow-hidden bg-primary p-0.5">
-//                       <div className="w-full h-full rounded-full bg-white">
+//                       <div className="w-full h-full bg-white rounded-full">
 //                         <img
 //                           src={testimonial.avatar}
 //                           alt={testimonial.name}
-//                           className="w-full h-full object-cover rounded-full"
+//                           className="object-cover w-full h-full rounded-full"
 //                         />
 //                       </div>
 //                     </div>
@@ -5642,7 +5642,7 @@
 
 //       {/* Section: CTA Final */}
 //       <section className="py-20 bg-gray-900">
-//         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+//         <div className="max-w-6xl px-4 mx-auto text-center sm:px-6 lg:px-8">
 //           <motion.div
 //             initial={{ opacity: 0, y: 30 }}
 //             whileInView={{ opacity: 1, y: 0 }}
@@ -5657,10 +5657,10 @@
 //                 className="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-sm rounded-full px-5 py-2 mb-6 border border-white/20"
 //                 whileHover={{ scale: 1.05 }}
 //               >
-//                 <Sparkle className="h-4 w-4 text-white" />
-//                 <span className="font-bold text-xs uppercase tracking-wider text-white">Rejoignez-nous</span>
+//                 <Sparkle className="w-4 h-4 text-white" />
+//                 <span className="text-xs font-bold tracking-wider text-white uppercase">Rejoignez-nous</span>
 //               </motion.div>
-//               <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-8 leading-tight tracking-tight">
+//               <h2 className="mb-8 text-4xl font-extrabold leading-tight tracking-tight text-white md:text-5xl">
 //                 <span className="block mb-2">Prête à révéler</span>
 //                 <span className="block text-white">
 //                   votre éclat
@@ -5668,23 +5668,23 @@
 //                 <span className="block mt-2">?</span>
 //               </h2>
 //               <div className="w-24 h-0.5 bg-white/50 mx-auto mb-8" />
-//               <p className="text-lg text-gray-200 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
+//               <p className="max-w-3xl mx-auto mb-12 text-lg font-light leading-relaxed text-gray-200">
 //                 Rejoignez des milliers de femmes qui ont déjà fait le choix 
 //                 d'une beauté naturelle d'exception
 //               </p>
 //             </motion.div>
             
-//             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
+//             <div className="flex flex-col justify-center gap-3 mb-12 sm:flex-row">
 //               <Link to="/produits">
 //                 <motion.div
 //                   whileHover={{ scale: 1.05, y: -2 }}
 //                   whileTap={{ scale: 0.95 }}
 //                 >
 //                   <Button
-//                     className="bg-primary hover:bg-primary/90 text-white px-6 py-3 font-semibold text-sm rounded-xl shadow-xl hover:shadow-2xl transition-all"
+//                     className="px-6 py-3 text-sm font-semibold text-white transition-all shadow-xl bg-primary hover:bg-primary/90 rounded-xl hover:shadow-2xl"
 //                   >
 //                     <span className="flex items-center gap-2">
-//                       <ShoppingBag className="h-4 w-4" />
+//                       <ShoppingBag className="w-4 h-4" />
 //                       Découvrir la collection
 //                     </span>
 //                   </Button>
@@ -5698,10 +5698,10 @@
 //                 >
 //                   <Button
 //                     variant="outline"
-//                     className="border-2 border-gray-600 text-white hover:bg-gray-800/50 hover:border-gray-400 px-6 py-3 font-semibold text-sm rounded-xl shadow-lg hover:shadow-xl transition-all"
+//                     className="px-6 py-3 text-sm font-semibold text-white transition-all border-2 border-gray-600 shadow-lg hover:bg-gray-800/50 hover:border-gray-400 rounded-xl hover:shadow-xl"
 //                   >
 //                     <span className="flex items-center gap-2">
-//                       <MessageCircle className="h-4 w-4" />
+//                       <MessageCircle className="w-4 h-4" />
 //                       Discuter avec un expert
 //                     </span>
 //                   </Button>
@@ -5710,7 +5710,7 @@
 //             </div>
             
 //             {/* Garanties */}
-//             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto pt-12 border-t border-gray-800">
+//             <div className="grid max-w-4xl grid-cols-2 gap-6 pt-12 mx-auto border-t border-gray-800 md:grid-cols-4">
 //               {[
 //                 { icon: ShieldCheck, text: "Satisfait ou remboursé 30 jours", color: "text-emerald-400" },
 //                 { icon: Truck, text: "Livraison offerte dès 50€", color: "text-blue-400" },
@@ -5719,7 +5719,7 @@
 //               ].map((guarantee, index) => (
 //                 <div key={index} className="flex flex-col items-center">
 //                   <guarantee.icon className={`h-6 w-6 mb-3 ${guarantee.color}`} />
-//                   <span className="text-sm text-gray-400 text-center">{guarantee.text}</span>
+//                   <span className="text-sm text-center text-gray-400">{guarantee.text}</span>
 //                 </div>
 //               ))}
 //             </div>
@@ -5937,21 +5937,21 @@ const Lightbox: React.FC<{
         initial={{ scale: 0.8, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.8, opacity: 0 }}
-        className="relative max-w-7xl mx-auto px-4 w-full h-full flex items-center justify-center"
+        className="relative flex items-center justify-center w-full h-full px-4 mx-auto max-w-7xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Bouton fermer */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 z-10 p-3 bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700 backdrop-blur-sm rounded-full transition-all shadow-xl border-2 border-white/20 hover:scale-110 active:scale-95"
+          className="absolute z-10 p-3 transition-all border-2 rounded-full shadow-xl top-4 right-4 bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700 backdrop-blur-sm border-white/20 hover:scale-110 active:scale-95"
           aria-label="Fermer"
         >
-          <X className="h-6 w-6 text-white drop-shadow-lg" />
+          <X className="w-6 h-6 text-white drop-shadow-lg" />
         </button>
 
         {/* Média principal (image ou vidéo) */}
         <div
-          className="relative w-full h-full flex items-center justify-center"
+          className="relative flex items-center justify-center w-full h-full"
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
@@ -5994,23 +5994,23 @@ const Lightbox: React.FC<{
           <>
             <button
               onClick={onPrev}
-              className="absolute left-4 top-1/2 -translate-y-1/2 p-4 bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 backdrop-blur-sm rounded-full transition-all z-10 shadow-2xl border-2 border-white/20 hover:scale-110 active:scale-95"
+              className="absolute z-10 p-4 transition-all -translate-y-1/2 border-2 rounded-full shadow-2xl left-4 top-1/2 bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 backdrop-blur-sm border-white/20 hover:scale-110 active:scale-95"
               aria-label="Image précédente"
             >
-              <ChevronLeft className="h-7 w-7 text-white drop-shadow-lg" />
+              <ChevronLeft className="text-white h-7 w-7 drop-shadow-lg" />
             </button>
             <button
               onClick={onNext}
-              className="absolute right-4 top-1/2 -translate-y-1/2 p-4 bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 backdrop-blur-sm rounded-full transition-all z-10 shadow-2xl border-2 border-white/20 hover:scale-110 active:scale-95"
+              className="absolute z-10 p-4 transition-all -translate-y-1/2 border-2 rounded-full shadow-2xl right-4 top-1/2 bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 backdrop-blur-sm border-white/20 hover:scale-110 active:scale-95"
               aria-label="Image suivante"
             >
-              <ChevronRightIcon className="h-7 w-7 text-white drop-shadow-lg" />
+              <ChevronRightIcon className="text-white h-7 w-7 drop-shadow-lg" />
             </button>
           </>
         )}
 
         {/* Indicateur */}
-        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+        <div className="absolute z-10 flex gap-2 -translate-x-1/2 bottom-4 left-1/2">
           {media.map((_, index) => (
             <button
               key={index}
@@ -6358,7 +6358,7 @@ export const HomePage: React.FC = () => {
       id: "best-seller-2",
       name: "Elixir de papaye précieuse ",
       category: "Soin Corps Luxe",
-      price: 9000,
+      price: 10000,
       originalPrice: 13500,
       rating: 4.8,
       reviews: 296,
@@ -6371,7 +6371,7 @@ export const HomePage: React.FC = () => {
       id: "best-seller-3",
       name: "Duo hibiscus(bissap)",
       category: "Soin corp Expert",
-      price: 15000 ,
+      price: 16000 ,
       originalPrice: 22000,
       rating: 4.7,
       reviews: 374,
@@ -6445,16 +6445,16 @@ export const HomePage: React.FC = () => {
       >
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 z-10 p-2 rounded-full bg-white hover:bg-gray-50 shadow-lg transition-colors border border-gray-200"
+          className="absolute z-10 p-2 transition-colors bg-white border border-gray-200 rounded-full shadow-lg top-4 right-4 hover:bg-gray-50"
         >
-          <X className="h-5 w-5 text-gray-700" />
+          <X className="w-5 h-5 text-gray-700" />
         </button>
 
         <div className="h-64 overflow-hidden">
           <img
             src={feature.image}
             alt={feature.title}
-            className="w-full h-full object-cover"
+            className="object-cover w-full h-full"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
           <div className="absolute bottom-6 left-6">
@@ -6465,12 +6465,12 @@ export const HomePage: React.FC = () => {
         </div>
 
         <div className="p-8">
-          <h3 className="text-2xl font-bold text-gray-900 mb-3">{feature.title}</h3>
-          <p className="text-gray-600 mb-8 text-lg leading-relaxed">{feature.description}</p>
+          <h3 className="mb-3 text-2xl font-bold text-gray-900">{feature.title}</h3>
+          <p className="mb-8 text-lg leading-relaxed text-gray-600">{feature.description}</p>
 
           <div className="space-y-6">
             <div>
-              <h4 className="font-semibold text-gray-900 mb-4 text-lg">Avantages Premium :</h4>
+              <h4 className="mb-4 text-lg font-semibold text-gray-900">Avantages Premium :</h4>
               <div className="space-y-3">
                 {feature.details.map((detail, index) => (
                   <div key={index} className="flex items-start gap-3">
@@ -6482,7 +6482,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="pt-6 border-t border-gray-200">
-              <h4 className="font-semibold text-gray-900 mb-3">Notre Engagement :</h4>
+              <h4 className="mb-3 font-semibold text-gray-900">Notre Engagement :</h4>
               <p className="text-gray-600">
                 Chez Petal, nous redéfinissons l'excellence en cosmétique naturelle avec une attention particulière aux détails, garantissant une expérience premium à chaque étape.
               </p>
@@ -6492,7 +6492,7 @@ export const HomePage: React.FC = () => {
           <div className="flex gap-4 mt-8">
             <Button 
               variant="outline" 
-              className="flex-1 border-gray-300 text-gray-700 hover:bg-gray-50"
+              className="flex-1 text-gray-700 border-gray-300 hover:bg-gray-50"
               onClick={onClose}
             >
               Fermer
@@ -6516,7 +6516,7 @@ export const HomePage: React.FC = () => {
         keywords="cosmétiques bio, soins naturels, beauté naturelle, produits cosmétiques Côte d'Ivoire, soins visage bio, soins corps naturels, cosmétiques premium, produits beauté bio, soins éclat, crèmes hydratantes naturelles"
         url={`${baseUrl}/`}
       />
-      <div className="min-h-screen bg-white overflow-hidden">
+      <div className="min-h-screen overflow-hidden bg-white">
         {/* Carrousel Header */}
         <section className="relative h-screen overflow-hidden">
         {/* Carrousel */}
@@ -6540,7 +6540,7 @@ export const HomePage: React.FC = () => {
         <img
           src={slide.image}
           alt={slide.title}
-          className="w-full h-full object-cover"
+          className="object-cover w-full h-full"
           style={{ objectPosition: 'center center' }}
           loading="eager"
         />
@@ -6555,8 +6555,8 @@ export const HomePage: React.FC = () => {
       </div>
 
       {/* Contenu */}
-      <div className="relative h-full flex items-center">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div className="relative flex items-center h-full">
+        <div className="w-full px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -6572,12 +6572,12 @@ export const HomePage: React.FC = () => {
                 className="relative"
               >
                 {/* Conteneur texte avec fond noir pour contraste */}
-                <div className="bg-black/70 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10">
+                <div className="p-6 border bg-black/70 backdrop-blur-sm rounded-2xl sm:p-8 border-white/10">
                   <motion.h1
                     initial={{ opacity: 0, y: 25 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.7 }}
-                    className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-6 leading-tight tracking-tight text-center"
+                    className="mb-6 text-2xl font-bold leading-tight tracking-tight text-center text-white sm:text-3xl md:text-4xl"
                   >
                     {index === 0 ? (
                       <div className="space-y-2">
@@ -6585,14 +6585,14 @@ export const HomePage: React.FC = () => {
                           <WritingAnimation 
                             text="comprendre"
                             delay={0.5}
-                            className="text-white block mb-2"
+                            className="block mb-2 text-white"
                           />
                         </div>
                         <div className="text-2xl sm:text-3xl">
                           <WritingAnimation 
                             text="aimer"
                             delay={1.5}
-                            className="text-white block mb-2"
+                            className="block mb-2 text-white"
                           />
                         </div>
                         <div className="text-xl sm:text-2xl">
@@ -6604,16 +6604,16 @@ export const HomePage: React.FC = () => {
                         </div>
                       </div>
                     ) : (
-                      <div className="text-xl sm:text-2xl md:text-3xl leading-relaxed">
+                      <div className="text-xl leading-relaxed sm:text-2xl md:text-3xl">
                         <WritingAnimation 
                           text="DES SOINS DOUX,"
                           delay={0.5}
-                          className="text-white block mb-3"
+                          className="block mb-3 text-white"
                         />
                         <WritingAnimation 
                           text="À BASE D'INGRÉDIENTS"
                           delay={2}
-                          className="text-white block mb-3"
+                          className="block mb-3 text-white"
                         />
                         <WritingAnimation 
                           text="NATURELS"
@@ -6642,17 +6642,17 @@ export const HomePage: React.FC = () => {
                 className="relative"
               >
                 {/* Conteneur texte avec fond noir pour contraste */}
-                <div className="bg-black/70 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10">
+                <div className="p-6 border bg-black/70 backdrop-blur-sm rounded-2xl sm:p-8 border-white/10">
                   <motion.h1
                     initial={{ opacity: 0, y: 25 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.7 }}
-                    className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4 leading-tight tracking-tight text-center"
+                    className="mb-4 text-2xl font-bold leading-tight tracking-tight text-center text-white sm:text-3xl md:text-4xl"
                   >
                     <WritingAnimation 
                       text="Soins Sur Mesure"
                       delay={0.5}
-                      className="text-white block mb-4"
+                      className="block mb-4 text-white"
                     />
                   </motion.h1>
 
@@ -6660,7 +6660,7 @@ export const HomePage: React.FC = () => {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 2 }}
-                    className="text-white/90 text-sm sm:text-base text-center mb-6 leading-relaxed"
+                    className="mb-6 text-sm leading-relaxed text-center text-white/90 sm:text-base"
                   >
                     <WritingAnimation 
                       text="Des programmes personnalisés adaptés à vos besoins spécifiques"
@@ -6685,7 +6685,7 @@ export const HomePage: React.FC = () => {
                   initial={{ opacity: 0, y: 25 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.7 }}
-                  className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-4 sm:mb-6 leading-tight tracking-tight"
+                  className="mb-4 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl sm:mb-6"
                 >
                   <span className="block mb-2 text-white drop-shadow-lg sm:drop-shadow-2xl">
                     {slide.title}
@@ -6702,7 +6702,7 @@ export const HomePage: React.FC = () => {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.9 }}
-                  className="text-sm sm:text-base md:text-lg lg:text-xl text-white/90 sm:text-white/95 mb-6 sm:mb-8 md:mb-10 leading-relaxed max-w-xl font-light"
+                  className="max-w-xl mb-6 text-sm font-light leading-relaxed sm:text-base md:text-lg lg:text-xl text-white/90 sm:text-white/95 sm:mb-8 md:mb-10"
                 >
                   {slide.subtitle}
                 </motion.p>
@@ -6724,7 +6724,7 @@ export const HomePage: React.FC = () => {
                 <motion.div
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
-                  className="group relative overflow-hidden"
+                  className="relative overflow-hidden group"
                 >
                   <div className="relative px-4 py-2.5 sm:px-5 sm:py-3 md:px-6 md:py-3.5 bg-primary text-white font-medium sm:font-semibold text-xs sm:text-sm rounded-lg sm:rounded-xl shadow-lg sm:shadow-xl hover:shadow-xl sm:hover:shadow-2xl transition-all duration-500 hover:bg-primary/90">
                     <span className="relative z-10 flex items-center justify-center gap-2 sm:gap-2.5">
@@ -6745,7 +6745,7 @@ export const HomePage: React.FC = () => {
                   <div className="px-4 py-2.5 sm:px-5 sm:py-3 md:px-6 md:py-3.5 bg-white/95 backdrop-blur-md border border-white/30 hover:bg-white text-gray-800 font-medium sm:font-semibold text-xs sm:text-sm rounded-lg sm:rounded-xl shadow-md sm:shadow-lg hover:shadow-lg sm:hover:shadow-xl transition-all duration-300">
                     <div className="flex items-center justify-center gap-2 sm:gap-2.5">
                       <MessageCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
-                      <span className="hidden sm:inline tracking-wide">WhatsApp</span>
+                      <span className="hidden tracking-wide sm:inline">WhatsApp</span>
                       <span className="sm:hidden">WA</span>
                     </div>
                   </div>
@@ -6761,7 +6761,7 @@ export const HomePage: React.FC = () => {
 
 
         {/* Contrôles du carrousel sur les côtés - Petits boutons premium */}
-        <div className="absolute inset-y-0 left-4 right-4 flex items-center justify-between z-10 pointer-events-none">
+        <div className="absolute inset-y-0 z-10 flex items-center justify-between pointer-events-none left-4 right-4">
           <motion.button
             onClick={prevSlide}
             whileHover={{ scale: 1.1, x: -2 }}
@@ -6769,7 +6769,7 @@ export const HomePage: React.FC = () => {
             className="p-2.5 rounded-xl bg-white/95 backdrop-blur-md border border-white/30 hover:border-primary/30 hover:shadow-xl transition-all pointer-events-auto group"
             aria-label="Précédent"
           >
-            <ChevronLeft className="h-4 w-4 text-gray-700 group-hover:text-primary transition-colors" />
+            <ChevronLeft className="w-4 h-4 text-gray-700 transition-colors group-hover:text-primary" />
           </motion.button>
 
           <motion.button
@@ -6779,7 +6779,7 @@ export const HomePage: React.FC = () => {
             className="p-2.5 rounded-xl bg-white/95 backdrop-blur-md border border-white/30 hover:border-primary/30 hover:shadow-xl transition-all pointer-events-auto group"
             aria-label="Suivant"
           >
-            <ChevronRightIcon className="h-4 w-4 text-gray-700 group-hover:text-primary transition-colors" />
+            <ChevronRightIcon className="w-4 h-4 text-gray-700 transition-colors group-hover:text-primary" />
           </motion.button>
         </div>
 
@@ -6804,28 +6804,28 @@ export const HomePage: React.FC = () => {
 
       {/* Section: Best Sellers */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+          <div className="mb-16 text-center">
             <motion.div 
               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
               whileHover={{ scale: 1.05 }}
             >
-              <Star className="h-4 w-4 text-amber-500 fill-current" />
-              <span className="font-bold text-xs uppercase tracking-wider text-amber-700">Les Préférés</span>
+              <Star className="w-4 h-4 fill-current text-amber-500" />
+              <span className="text-xs font-bold tracking-wider uppercase text-amber-700">Les Préférés</span>
             </motion.div>
-            <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+            <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
               <span className="block mb-2">Nos</span>
               <span className="block text-primary">
                 Best-Sellers
               </span>
             </h2>
             <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-            <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+            <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
               Les produits que nos clientes adorent et recommandent
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:gap-12 gap-6">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 md:gap-12">
             {featuredProducts.map((product, index) => (
               <motion.div
                 key={product.id}
@@ -6833,15 +6833,15 @@ export const HomePage: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="group relative"
+                className="relative group"
               >
-                <div className="relative bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 border border-gray-200">
+                <div className="relative overflow-hidden transition-all duration-500 bg-white border border-gray-200 shadow-lg rounded-xl hover:shadow-xl">
                   {/* Badges */}
-                  <div className="absolute top-4 left-4 z-10 flex gap-2">
+                  <div className="absolute z-10 flex gap-2 top-4 left-4">
                     {product.badges.map((badge, i) => (
                       <span
                         key={i}
-                        className="px-3 py-1 bg-white/95 backdrop-blur-sm rounded-full text-xs font-semibold text-gray-800 border border-gray-200"
+                        className="px-3 py-1 text-xs font-semibold text-gray-800 border border-gray-200 rounded-full bg-white/95 backdrop-blur-sm"
                       >
                         {badge}
                       </span>
@@ -6849,18 +6849,18 @@ export const HomePage: React.FC = () => {
                   </div>
 
                   {/* Image */}
-                  <div className="relative h-96 overflow-hidden">
+                  <div className="relative overflow-hidden h-96">
                     <img
                       src={product.image}
                       alt={product.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                      className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent" />
                     
                     {/* Rating */}
-                    <div className="absolute bottom-4 right-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 border border-gray-200">
+                    <div className="absolute px-3 py-1 border border-gray-200 rounded-full bottom-4 right-4 bg-white/95 backdrop-blur-sm">
                       <div className="flex items-center gap-1">
-                        <Star className="h-4 w-4 text-amber-400 fill-current" />
+                        <Star className="w-4 h-4 fill-current text-amber-400" />
                         <span className="font-bold text-gray-900">{product.rating}</span>
                         <span className="text-xs text-gray-600">({product.reviews})</span>
                       </div>
@@ -6869,10 +6869,10 @@ export const HomePage: React.FC = () => {
 
                   {/* Content */}
                   <div className="p-6">
-                    <div className="text-sm text-primary font-semibold mb-2">
+                    <div className="mb-2 text-sm font-semibold text-primary">
                       {product.category}
                     </div>
-                    <h3 className="text-lg font-bold text-gray-900 mb-3">
+                    <h3 className="mb-3 text-lg font-bold text-gray-900">
                       {product.name}
                     </h3>
                     
@@ -6881,7 +6881,7 @@ export const HomePage: React.FC = () => {
                       {product.features.map((feature, i) => (
                         <span
                           key={i}
-                          className="px-3 py-1 bg-gray-50 rounded-full text-xs text-gray-600 border border-gray-200"
+                          className="px-3 py-1 text-xs text-gray-600 border border-gray-200 rounded-full bg-gray-50"
                         >
                           {feature}
                         </span>
@@ -6936,7 +6936,7 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* View all products */}
-          <div className="text-center mt-12">
+          <div className="mt-12 text-center">
             <Link to="/produits">
               <motion.div
                 whileHover={{ scale: 1.05, y: -2 }}
@@ -6944,11 +6944,11 @@ export const HomePage: React.FC = () => {
               >
                 <Button
                   variant="outline"
-                  className="border-2 border-gray-300 text-gray-800 hover:bg-gray-50 hover:border-primary/30 px-6 py-3 font-semibold rounded-xl shadow-sm hover:shadow-md transition-all"
+                  className="px-6 py-3 font-semibold text-gray-800 transition-all border-2 border-gray-300 shadow-sm hover:bg-gray-50 hover:border-primary/30 rounded-xl hover:shadow-md"
                 >
                   <span className="flex items-center gap-2">
                     Voir tous les produits
-                    <ArrowRight className="h-4 w-4" />
+                    <ArrowRight className="w-4 h-4" />
                   </span>
                 </Button>
               </motion.div>
@@ -6959,35 +6959,35 @@ export const HomePage: React.FC = () => {
 
       {/* Section: Processus Rigoureux */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="mb-16 text-center"
           >
             <motion.div 
               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
               whileHover={{ scale: 1.05 }}
             >
-              <AwardIcon className="h-4 w-4 text-primary" />
-              <span className="font-bold text-xs uppercase tracking-wider text-primary">Artisanat d'Excellence</span>
+              <AwardIcon className="w-4 h-4 text-primary" />
+              <span className="text-xs font-bold tracking-wider uppercase text-primary">Artisanat d'Excellence</span>
             </motion.div>
-            <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+            <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
               <span className="block mb-2">Un processus</span>
               <span className="block text-primary">
                 d'excellence
               </span>
             </h2>
             <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-            <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+            <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
               Chaque étape de création reflète notre engagement pour une qualité irréprochable
             </p>
           </motion.div>
 
           {/* Timeline */}
           <div className="relative">
-            <div className="hidden lg:block absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-gray-300" />
+            <div className="absolute hidden w-px h-full transform -translate-x-1/2 bg-gray-300 lg:block left-1/2" />
 
             <div className="space-y-24">
               {processSteps.map((step, index) => (
@@ -7007,9 +7007,9 @@ export const HomePage: React.FC = () => {
                       <div className="flex items-center gap-4 mb-8">
                         <div className={`relative w-14 h-14 rounded-full bg-primary flex items-center justify-center shadow-lg`}>
                           <span className="text-xl font-bold text-white">{step.step}</span>
-                          <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-pulse" />
+                          <div className="absolute inset-0 border-2 rounded-full border-white/30 animate-pulse" />
                         </div>
-                        <div className="h-px flex-1 bg-gray-300" />
+                        <div className="flex-1 h-px bg-gray-300" />
                       </div>
 
                       <div className="mb-8">
@@ -7021,7 +7021,7 @@ export const HomePage: React.FC = () => {
                             {step.title}
                           </h3>
                         </div>
-                        <p className="text-gray-600 leading-relaxed">
+                        <p className="leading-relaxed text-gray-600">
                           {step.description}
                         </p>
                       </div>
@@ -7030,7 +7030,7 @@ export const HomePage: React.FC = () => {
                         {step.features.map((feature, i) => (
                           <div key={i} className="flex items-center gap-3">
                             <div className={`w-2 h-2 rounded-full bg-primary`} />
-                            <span className="text-gray-700 font-medium">{feature}</span>
+                            <span className="font-medium text-gray-700">{feature}</span>
                           </div>
                         ))}
                       </div>
@@ -7038,18 +7038,18 @@ export const HomePage: React.FC = () => {
                   </div>
 
                   {/* Image */}
-                  <div className="flex-1 relative">
+                  <div className="relative flex-1">
                     <motion.div
                       whileHover={{ scale: 1.02 }}
                       transition={{ duration: 0.3 }}
                       className="relative group"
                     >
                       <div className={`absolute -inset-4 rounded-3xl bg-gradient-to-r ${step.color} opacity-10 blur-xl group-hover:opacity-20 transition-opacity`} />
-                      <div className="relative rounded-xl overflow-hidden shadow-xl border border-gray-200">
+                      <div className="relative overflow-hidden border border-gray-200 shadow-xl rounded-xl">
                         <img
                           src={step.image}
                           alt={step.title}
-                          className="w-full h-72 lg:h-80 object-cover group-hover:scale-105 transition-transform duration-700"
+                          className="object-cover w-full transition-transform duration-700 h-72 lg:h-80 group-hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
                       </div>
@@ -7063,27 +7063,27 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* Section: Soins sur Mesure */}
-      <section className="py-20 relative overflow-hidden bg-white">
+      <section className="relative py-20 overflow-hidden bg-white">
         {/* Éléments décoratifs */}
-        <div className="absolute top-20 left-10 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
-        <div className="absolute bottom-20 right-10 w-80 h-80 bg-emerald-500/5 rounded-full blur-3xl" />
+        <div className="absolute w-64 h-64 rounded-full top-20 left-10 bg-primary/5 blur-3xl" />
+        <div className="absolute rounded-full bottom-20 right-10 w-80 h-80 bg-emerald-500/5 blur-3xl" />
         
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="mb-16 text-center"
           >
             <motion.div 
               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
               whileHover={{ scale: 1.05 }}
             >
-              <Flower className="h-4 w-4 text-primary" />
-              <span className="font-bold text-xs uppercase tracking-wider text-primary">Collections Exclusives</span>
+              <Flower className="w-4 h-4 text-primary" />
+              <span className="text-xs font-bold tracking-wider uppercase text-primary">Collections Exclusives</span>
             </motion.div>
             
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-8 leading-tight tracking-tight">
+            <h2 className="mb-8 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
               <span className="block mb-2">Des soins</span>
               <span className="block text-primary">
                 sur mesure
@@ -7091,14 +7091,14 @@ export const HomePage: React.FC = () => {
             </h2>
             <div className="w-24 h-0.5 bg-primary mx-auto mb-6" />
             
-            <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed font-light text-lg">
+            <p className="max-w-3xl mx-auto text-lg font-light leading-relaxed text-gray-600">
               Découvrez nos collections spécialement formulées pour répondre 
               aux besoins spécifiques de chaque type de peau
             </p>
           </motion.div>
 
           {/* Grid des catégories */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {categories.map((category, index) => (
               <motion.div
                 key={category.name}
@@ -7106,32 +7106,32 @@ export const HomePage: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="group relative"
+                className="relative group"
               >
-                <div className="relative h-full bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 group">
+                <div className="relative h-full overflow-hidden transition-all duration-500 bg-white border border-gray-100 shadow-lg rounded-2xl hover:shadow-2xl group">
                   {/* Image */}
                   <div className="relative h-64 overflow-hidden">
                     <img
                       src={category.image}
                       alt={category.name}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                      className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
                       loading="lazy"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-black/10 to-transparent" />
                     
                     {/* Icon moderne */}
-                    <div className="absolute bottom-6 left-6 w-14 h-14 rounded-2xl bg-white/95 backdrop-blur-md flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300">
+                    <div className="absolute flex items-center justify-center transition-transform duration-300 shadow-xl bottom-6 left-6 w-14 h-14 rounded-2xl bg-white/95 backdrop-blur-md group-hover:scale-110">
                       <category.icon className="h-7 w-7 text-primary" />
                     </div>
                   </div>
 
                   {/* Contenu */}
                   <div className="p-6">
-                    <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors">
+                    <h3 className="mb-3 text-xl font-bold text-gray-900 transition-colors group-hover:text-primary">
                       {category.name}
                     </h3>
                     
-                    <p className="text-gray-600 mb-5 leading-relaxed text-sm">
+                    <p className="mb-5 text-sm leading-relaxed text-gray-600">
                       {category.description}
                     </p>
 
@@ -7151,15 +7151,15 @@ export const HomePage: React.FC = () => {
 
                     {/* CTA moderne */}
                     <Link to={category.path}>
-                      <div className="flex items-center justify-between p-4 bg-gradient-to-r from-primary/5 to-secondary/5 rounded-xl group-hover:from-primary/10 group-hover:to-secondary/10 transition-all duration-300 border border-primary/10 group-hover:border-primary/30">
+                      <div className="flex items-center justify-between p-4 transition-all duration-300 border bg-gradient-to-r from-primary/5 to-secondary/5 rounded-xl group-hover:from-primary/10 group-hover:to-secondary/10 border-primary/10 group-hover:border-primary/30">
                         <div>
-                          <div className="text-sm font-semibold text-primary mb-1">Découvrir</div>
+                          <div className="mb-1 text-sm font-semibold text-primary">Découvrir</div>
                           <div className="text-sm text-gray-600">
                             Voir la collection
                           </div>
                         </div>
-                        <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center shadow-md group-hover:bg-primary group-hover:text-white transition-all duration-300 group-hover:scale-110">
-                          <ArrowRight className="h-4 w-4" />
+                        <div className="flex items-center justify-center w-10 h-10 transition-all duration-300 bg-white shadow-md rounded-xl group-hover:bg-primary group-hover:text-white group-hover:scale-110">
+                          <ArrowRight className="w-4 h-4" />
                         </div>
                       </div>
                     </Link>
@@ -7173,8 +7173,8 @@ export const HomePage: React.FC = () => {
 
       {/* Features Section avec images */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+          <div className="mb-16 text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -7184,17 +7184,17 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
                 whileHover={{ scale: 1.05 }}
               >
-                <Crown className="h-4 w-4 text-primary" />
-                <span className="font-bold text-xs uppercase tracking-widest text-primary">Excellence Premium</span>
+                <Crown className="w-4 h-4 text-primary" />
+                <span className="text-xs font-bold tracking-widest uppercase text-primary">Excellence Premium</span>
               </motion.div>
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+              <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
                 <span className="block mb-2">L'Art de la</span>
                 <span className="block text-primary">
                   Beauté Naturelle
                 </span>
               </h2>
               <div className="w-24 h-0.5 bg-primary mx-auto mb-6" />
-              <p className="text-gray-600 max-w-2xl mx-auto text-lg font-light leading-relaxed">
+              <p className="max-w-2xl mx-auto text-lg font-light leading-relaxed text-gray-600">
                 Découvrez notre engagement premium pour votre beauté et bien-être
               </p>
             </motion.div>
@@ -7204,7 +7204,7 @@ export const HomePage: React.FC = () => {
           <div className="relative">
             <div 
               ref={scrollContainerRef}
-              className="overflow-x-auto overflow-y-visible scrollbar-hide pb-4 -mx-4 px-4 scroll-smooth"
+              className="px-4 pb-4 -mx-4 overflow-x-auto overflow-y-visible scrollbar-hide scroll-smooth"
               onScroll={(e) => {
                 const container = e.currentTarget
                 const cardWidth = container.querySelector('.feature-card')?.clientWidth || 0
@@ -7227,7 +7227,7 @@ export const HomePage: React.FC = () => {
                     className="group relative flex-shrink-0 feature-card w-[85vw] sm:w-[380px] lg:w-[420px]"
                   >
                     <div 
-                      className="relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 cursor-pointer h-full transform hover:-translate-y-2"
+                      className="relative h-full overflow-hidden transition-all duration-500 transform bg-white border border-gray-100 shadow-lg cursor-pointer rounded-2xl hover:shadow-2xl hover:-translate-y-2"
                       onClick={() => setActiveFeature(index)}
                     >
                       {/* Image */}
@@ -7235,7 +7235,7 @@ export const HomePage: React.FC = () => {
                         <img
                           src={feature.image}
                           alt={feature.title}
-                          className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700"
+                          className="object-cover object-center w-full h-full transition-transform duration-700 group-hover:scale-110"
                           loading="lazy"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent" />
@@ -7246,21 +7246,21 @@ export const HomePage: React.FC = () => {
                         </div>
 
                         {/* Effet hover sur image */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                        <div className="absolute inset-0 transition-opacity duration-300 opacity-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent group-hover:opacity-100" />
                       </div>
 
                       {/* Contenu */}
                       <div className="p-5">
                         <div className="flex items-start justify-between mb-3">
                           <div className="flex-1">
-                            <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            <h3 className="mb-2 text-lg font-bold text-gray-900 transition-colors group-hover:text-primary">
                               {feature.title}
                             </h3>
-                            <p className="text-gray-600 text-xs leading-relaxed line-clamp-2">
+                            <p className="text-xs leading-relaxed text-gray-600 line-clamp-2">
                               {feature.description}
                             </p>
                           </div>
-                          <ChevronRight className="h-4 w-4 text-gray-400 group-hover:text-primary transition-colors mt-1 flex-shrink-0" />
+                          <ChevronRight className="flex-shrink-0 w-4 h-4 mt-1 text-gray-400 transition-colors group-hover:text-primary" />
                         </div>
 
                         {/* Détails */}
@@ -7272,16 +7272,16 @@ export const HomePage: React.FC = () => {
                             </div>
                           ))}
                           <div className="pt-2">
-                            <span className="text-xs font-medium text-primary inline-flex items-center gap-1">
+                            <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
                               En savoir plus
-                              <ArrowRight className="h-3 w-3" />
+                              <ArrowRight className="w-3 h-3" />
                             </span>
                           </div>
                         </div>
                       </div>
 
                       {/* Effet hover border */}
-                      <div className="absolute inset-0 border border-transparent group-hover:border-primary/20 rounded-2xl transition-all duration-500 pointer-events-none" />
+                      <div className="absolute inset-0 transition-all duration-500 border border-transparent pointer-events-none group-hover:border-primary/20 rounded-2xl" />
                     </div>
                   </motion.div>
                 ))}
@@ -7320,9 +7320,9 @@ export const HomePage: React.FC = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-16 bg-white rounded-xl p-8 border border-gray-200 shadow-sm"
+            className="p-8 mt-16 bg-white border border-gray-200 shadow-sm rounded-xl"
           >
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
               {[
                 { value: "99%", label: "Satisfaction client", icon: Heart, color: "text-pink-500" },
                 { value: "24h", label: "Livraison express", icon: Truck, color: "text-blue-500" },
@@ -7338,10 +7338,10 @@ export const HomePage: React.FC = () => {
                   className="text-center group"
                 >
                   <div className={`text-2xl md:text-3xl font-bold ${stat.color} mb-2 flex items-center justify-center gap-2`}>
-                    <stat.icon className="h-6 w-6" />
+                    <stat.icon className="w-6 h-6" />
                     {stat.value}
                   </div>
-                  <div className="text-sm text-gray-600 font-medium">{stat.label}</div>
+                  <div className="text-sm font-medium text-gray-600">{stat.label}</div>
                 </motion.div>
               ))}
             </div>
@@ -7351,8 +7351,8 @@ export const HomePage: React.FC = () => {
 
       {/* Section: Clients Satisfaits - Galerie */}
       <section className="py-20 bg-gradient-to-b from-white to-gray-50/30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+          <div className="mb-16 text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -7362,24 +7362,24 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
                 whileHover={{ scale: 1.05 }}
               >
-                <ImageIcon className="h-4 w-4 text-primary" />
-                <span className="font-bold text-xs uppercase tracking-wider text-primary">Galerie</span>
+                <ImageIcon className="w-4 h-4 text-primary" />
+                <span className="text-xs font-bold tracking-wider uppercase text-primary">Galerie</span>
               </motion.div>
-              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+              <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
                 <span className="block mb-2">Nos Clients</span>
                 <span className="block text-primary">
                   Satisfaits
                 </span>
               </h2>
               <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-              <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+              <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
                 Découvrez les résultats authentiques de nos produits naturels
               </p>
             </motion.div>
           </div>
 
           {/* Galerie d'images */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
             {[
               { id: 1, src: avant, alt: "Avant", type: "image" },
               { id: 2, src: apres, alt: "Après", type: "image" },
@@ -7394,7 +7394,7 @@ export const HomePage: React.FC = () => {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="group relative aspect-square overflow-hidden rounded-xl cursor-pointer"
+                className="relative overflow-hidden cursor-pointer group aspect-square rounded-xl"
                 onClick={() => {
                   setLightboxIndex(index)
                   setLightboxOpen(true)
@@ -7403,7 +7403,7 @@ export const HomePage: React.FC = () => {
                 {item.type === "video" ? (
                   <video
                     src={item.src}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
                     muted
                     loop
                     playsInline
@@ -7412,18 +7412,18 @@ export const HomePage: React.FC = () => {
                   <img
                     src={item.src}
                     alt={item.alt}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
                     loading="lazy"
                   />
                 )}
                 {/* Overlay au survol */}
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                <div className="absolute inset-0 flex items-center justify-center transition-all duration-300 bg-black/0 group-hover:bg-black/40">
                   <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileHover={{ opacity: 1, scale: 1 }}
-                    className="p-3 bg-white/90 backdrop-blur-sm rounded-full"
+                    className="p-3 rounded-full bg-white/90 backdrop-blur-sm"
                   >
-                    <ZoomIn className="h-5 w-5 text-gray-900" />
+                    <ZoomIn className="w-5 h-5 text-gray-900" />
                   </motion.div>
                 </div>
               </motion.div>
@@ -7447,28 +7447,28 @@ export const HomePage: React.FC = () => {
 
       {/* Section: Testimonials */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
+        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+          <div className="mb-16 text-center">
             <motion.div
               className="inline-flex items-center gap-2.5 bg-primary/10 rounded-full px-5 py-2 mb-6 border border-primary/20"
               whileHover={{ scale: 1.05 }}
             >
-              <Heart className="h-4 w-4 text-primary fill-current" />
-              <span className="font-bold text-xs uppercase tracking-wider text-primary">Témoignages</span>
+              <Heart className="w-4 h-4 fill-current text-primary" />
+              <span className="text-xs font-bold tracking-wider uppercase text-primary">Témoignages</span>
             </motion.div>
-            <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
+            <h2 className="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl">
               <span className="block mb-2">Ils</span>
               <span className="block text-primary">
                 Recommandent
               </span>
             </h2>
             <div className="w-20 h-0.5 bg-primary mx-auto mb-6" />
-            <p className="text-gray-600 max-w-2xl mx-auto font-light leading-relaxed">
+            <p className="max-w-2xl mx-auto font-light leading-relaxed text-gray-600">
               Les témoignages de notre communauté de clientes satisfaites
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {testimonials.map((testimonial, index) => (
               <motion.div
                 key={testimonial.name}
@@ -7478,9 +7478,9 @@ export const HomePage: React.FC = () => {
                 transition={{ delay: index * 0.2 }}
                 className="relative"
               >
-                <div className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-200 h-full">
+                <div className="h-full p-6 transition-all duration-300 bg-white border border-gray-200 shadow-lg rounded-xl hover:shadow-xl">
                   {/* Quote icon */}
-                  <div className="text-primary/20 mb-6">
+                  <div className="mb-6 text-primary/20">
                     <svg className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
                     </svg>
@@ -7489,23 +7489,23 @@ export const HomePage: React.FC = () => {
                   {/* Rating */}
                   <div className="flex mb-4">
                     {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 text-amber-400 fill-current mr-1" />
+                      <Star key={i} className="w-4 h-4 mr-1 fill-current text-amber-400" />
                     ))}
                   </div>
                   
                   {/* Content */}
-                  <p className="text-gray-700 mb-6 italic">
+                  <p className="mb-6 italic text-gray-700">
                     "{testimonial.content}"
                   </p>
                   
                     {/* Author */}
                   <div className="flex items-center gap-4">
                     {/* <div className="w-10 h-10 rounded-full overflow-hidden bg-primary p-0.5">
-                      <div className="w-full h-full rounded-full bg-white">
+                      <div className="w-full h-full bg-white rounded-full">
                         <img
                           src={testimonial.avatar}
                           alt={testimonial.name}
-                          className="w-full h-full object-cover rounded-full"
+                          className="object-cover w-full h-full rounded-full"
                         />
                       </div>
                     </div> */}
@@ -7523,7 +7523,7 @@ export const HomePage: React.FC = () => {
 
       {/* Section: CTA Final */}
       <section className="py-20 bg-gray-900">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-6xl px-4 mx-auto text-center sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -7538,10 +7538,10 @@ export const HomePage: React.FC = () => {
                 className="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-sm rounded-full px-5 py-2 mb-6 border border-white/20"
                 whileHover={{ scale: 1.05 }}
               >
-                <Sparkle className="h-4 w-4 text-white" />
-                <span className="font-bold text-xs uppercase tracking-wider text-white">Rejoignez-nous</span>
+                <Sparkle className="w-4 h-4 text-white" />
+                <span className="text-xs font-bold tracking-wider text-white uppercase">Rejoignez-nous</span>
               </motion.div>
-              <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-8 leading-tight tracking-tight">
+              <h2 className="mb-8 text-4xl font-extrabold leading-tight tracking-tight text-white md:text-5xl">
                 <span className="block mb-2">Prête à révéler</span>
                 <span className="block text-white">
                   votre éclat
@@ -7549,23 +7549,23 @@ export const HomePage: React.FC = () => {
                 <span className="block mt-2">?</span>
               </h2>
               <div className="w-24 h-0.5 bg-white/50 mx-auto mb-8" />
-              <p className="text-lg text-gray-200 mb-12 max-w-3xl mx-auto font-light leading-relaxed">
+              <p className="max-w-3xl mx-auto mb-12 text-lg font-light leading-relaxed text-gray-200">
                 Rejoignez des milliers de femmes qui ont déjà fait le choix 
                 d'une beauté naturelle d'exception
               </p>
             </motion.div>
             
-            <div className="flex flex-col sm:flex-row gap-3 justify-center mb-12">
+            <div className="flex flex-col justify-center gap-3 mb-12 sm:flex-row">
               <Link to="/produits">
                 <motion.div
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                 >
                   <Button
-                    className="bg-primary hover:bg-primary/90 text-white px-6 py-3 font-semibold text-sm rounded-xl shadow-xl hover:shadow-2xl transition-all"
+                    className="px-6 py-3 text-sm font-semibold text-white transition-all shadow-xl bg-primary hover:bg-primary/90 rounded-xl hover:shadow-2xl"
                   >
                     <span className="flex items-center gap-2">
-                      <ShoppingBag className="h-4 w-4" />
+                      <ShoppingBag className="w-4 h-4" />
                       Découvrir la collection
                     </span>
                   </Button>
@@ -7579,10 +7579,10 @@ export const HomePage: React.FC = () => {
                 >
                   <Button
                     variant="outline"
-                    className="border-2 border-gray-600 text-white hover:bg-gray-800/50 hover:border-gray-400 px-6 py-3 font-semibold text-sm rounded-xl shadow-lg hover:shadow-xl transition-all"
+                    className="px-6 py-3 text-sm font-semibold text-white transition-all border-2 border-gray-600 shadow-lg hover:bg-gray-800/50 hover:border-gray-400 rounded-xl hover:shadow-xl"
                   >
                     <span className="flex items-center gap-2">
-                      <MessageCircle className="h-4 w-4" />
+                      <MessageCircle className="w-4 h-4" />
                       Discuter avec un expert
                     </span>
                   </Button>
@@ -7591,16 +7591,16 @@ export const HomePage: React.FC = () => {
             </div>
             
             {/* Garanties */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto pt-12 border-t border-gray-800">
+            <div className="grid max-w-4xl grid-cols-2 gap-6 pt-12 mx-auto border-t border-gray-800 md:grid-cols-4">
               {[
                 { icon: ShieldCheck, text: "Satisfait ou remboursé 30 jours", color: "text-emerald-400" },
-                { icon: Truck, text: "Livraison offerte dès 60000 FCFA", color: "text-blue-400" },
+                { icon: Truck, text: "Livraison offerte dès 100000 FCFA", color: "text-blue-400" },
                 { icon: Shield, text: "Paiement 100% sécurisé", color: "text-purple-400" },
                 { icon: Users, text: "Support premium 7j/7", color: "text-pink-400" }
               ].map((guarantee, index) => (
                 <div key={index} className="flex flex-col items-center">
                   <guarantee.icon className={`h-6 w-6 mb-3 ${guarantee.color}`} />
-                  <span className="text-sm text-gray-400 text-center">{guarantee.text}</span>
+                  <span className="text-sm text-center text-gray-400">{guarantee.text}</span>
                 </div>
               ))}
             </div>
